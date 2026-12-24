@@ -3,6 +3,7 @@ title: Insulin Types
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Lantus and Humalog labeling (DailyMed; accessed December 2026)
   - ADA Standards of Care in Diabetes
   - FDA insulin product labeling
   - NICE NG17 Type 1 diabetes in adults (accessed December 2026)
@@ -25,6 +26,16 @@ region: global
 | Premixed | 70/30, 75/25, 50/50 | Varies | Dual | Up to ~24 h |
 
 **UK: insulin detemir (Levemir) FlexPen and Penfill are being discontinued from the end of December 2026.** Do not start it; switch current users with their diabetes team. Check availability elsewhere.
+
+## Contraindications
+During hypoglycemia; hypersensitivity to the product.
+
+## Warnings (US labels)
+- **Hypoglycemia** is the most common serious effect and can be fatal. Check glucose more often after any change of dose, product, meal pattern, activity, or renal or liver function.
+- **Hypokalemia**, especially with IV insulin: monitor potassium in those at risk.
+- **With pioglitazone or rosiglitazone:** fluid retention and heart failure.
+- **Rotate injection sites.** Lumpy areas absorb poorly; moving suddenly to normal skin can cause hypoglycemia.
+- **Glargine: never IV or in a pump; do not mix or dilute.**
 
 ## Safety rules
 - Always write **"units"** in full — never "U" or "IU" ([unsafe abbreviations](../../clinical-reference/unsafe-abbreviations.md)).

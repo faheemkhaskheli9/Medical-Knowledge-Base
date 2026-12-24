@@ -3,6 +3,7 @@ title: Salbutamol (albuterol)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - FDA Ventolin HFA labeling (DailyMed; accessed December 2026)
   - Global Initiative for Asthma (GINA) 2024
   - FDA albuterol labeling; BNF Salbutamol
 region: global
@@ -26,6 +27,14 @@ Use a **spacer** with MDIs, especially in children and during attacks.
 - Preferred reliever for adults/adolescents: as-needed low-dose **ICS-formoterol** (GINA Track 1).
 - Needing a reliever on > 2 days per week or night waking = poorly controlled asthma — review treatment.
 - High SABA use (≥ 3 canisters/year) is linked to severe exacerbations and asthma death.
+
+## Contraindications
+Hypersensitivity to any ingredient.
+
+## Warnings (US label)
+- **Paradoxical bronchospasm:** breathing worse straight after a dose → stop and get urgent help.
+- Fatalities reported with excessive use. Needing more than usual means asthma is worsening.
+- Caution: heart disease, arrhythmia, hyperthyroidism, diabetes, seizures. Non-selective beta-blockers block its effect.
 
 ## Adverse effects
 Tremor, palpitations, tachycardia, headache, hypokalemia (high doses).

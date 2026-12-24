@@ -3,6 +3,8 @@ title: Valproate (sodium valproate, valproic acid)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - Epilim SmPC (emc, UK; accessed December 2026)
+  - FDA Depakote labeling (DailyMed; accessed December 2026)
   - MHRA Drug Safety Updates on valproate (2018, 2024)
   - EMA PRAC valproate recommendations (2018, 2024)
   - FDA valproate labeling (boxed warnings)
@@ -19,9 +21,15 @@ region: global
 ## Dosing (epilepsy, adult — specialist-initiated)
 Start ~10–15 mg/kg/day in divided doses; increase gradually; usual maintenance 20–30 mg/kg/day. Typical trough level 50–100 mg/L (correlates poorly with effect).
 
+## Contraindications
+- Liver disease or significant liver dysfunction (UK: also a family history of severe liver dysfunction); **POLG mitochondrial disorders**; **urea cycle disorders**; hypersensitivity; porphyria (UK).
+- **Pregnancy.** US: contraindicated for migraine prevention in pregnancy and in women who could become pregnant without effective contraception. UK: contraindicated in pregnancy, and in women of childbearing potential under 55, unless two specialists agree nothing else works or is tolerated and (if not pregnant) the Pregnancy Prevention Programme is followed.
+
 ## Boxed warnings / serious risks
 - **Hepatotoxicity** — highest in children < 2 years, polytherapy, and mitochondrial disease (POLG mutations — contraindicated).
-- **Pancreatitis**.
+- **Pancreatitis**, sometimes fatal.
+- Suicidal thoughts; bleeding from low platelets (dose-related); DRESS and severe skin reactions.
+- **With topiramate:** hyperammonemia and encephalopathy. New confusion or vomiting → check ammonia.
 - Teratogenicity (above). Possible risk with paternal exposure under review — inform male patients.
 - Hyperammonemia (with/without encephalopathy), thrombocytopenia, weight gain, tremor, hair loss.
 

@@ -1353,6 +1353,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zestril labeling (DailyMed; accessed December 2026)",
     "FDA labeling (lisinopril, ramipril, enalapril)",
     "BNF ACE inhibitors",
     "KDIGO 2024 CKD Guideline"
@@ -1360,6 +1361,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ace-inhibitors.md",
    "sections": [
     "Typical adult dosing (hypertension)",
+    "Boxed warning (US label)",
     "Contraindications",
     "Adverse effects",
     "Monitoring",
@@ -1432,6 +1434,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA allopurinol labeling (DailyMed; accessed December 2026)",
     "ACR 2020 Guideline for the Management of Gout",
     "BSR 2017 / EULAR 2016 gout recommendations",
     "FDA allopurinol labeling",
@@ -1440,6 +1443,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/allopurinol.md",
    "sections": [
     "Dosing (adult, oral, once daily)",
+    "Contraindications",
     "Warnings",
     "Interactions",
     "Adverse effects",
@@ -1519,12 +1523,15 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Amlodipine/valsartan 10 mg/160 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA amlodipine labeling (DailyMed; accessed December 2026)",
     "FDA amlodipine labeling",
     "BNF Amlodipine"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amlodipine.md",
    "sections": [
     "Dosing",
+    "Contraindications",
     "Cautions",
     "Adverse effects",
     "Interactions",
@@ -1566,12 +1573,15 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Clozaril SmPC (emc, UK; accessed December 2026)",
+    "FDA haloperidol, Seroquel and Clozaril labeling (DailyMed; accessed December 2026)",
     "FDA antipsychotic labeling (boxed warning in dementia)",
     "NICE CG178 Psychosis and schizophrenia in adults",
     "Maudsley Prescribing Guidelines"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/antipsychotics.md",
    "sections": [
+    "Contraindications",
     "Boxed warning",
     "Key adverse effects by drug (relative)",
     "Emergencies",
@@ -1696,12 +1706,14 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zithromax labeling (DailyMed; accessed December 2026)",
     "FDA azithromycin labeling; FDA Drug Safety Communication 2013 (QT)",
     "CDC STI Treatment Guidelines 2021"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azithromycin.md",
    "sections": [
     "Dosing (adult)",
+    "Contraindications",
     "Warnings",
     "Interactions",
     "Pregnancy / lactation"
@@ -1997,6 +2009,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Ciprofloxacin 250 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA Cipro labeling (DailyMed; accessed December 2026)",
     "FDA fluoroquinolone labeling and Drug Safety Communications (2016, 2018)",
     "MHRA fluoroquinolone restrictions (2019, 2024)"
    ],
@@ -2004,6 +2018,7 @@
    "sections": [
     "Dosing (adult, oral)",
     "Reserve for when alternatives are unsuitable",
+    "Contraindications",
     "Serious adverse effects (boxed warning)",
     "Interactions",
     "Special populations"
@@ -2187,6 +2202,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Prednesol 5 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA prednisone labeling (DailyMed; accessed December 2026)",
     "BNF Corticosteroids, general use",
     "Society for Endocrinology Steroid Emergency Card guidance (2020)",
     "ACR 2022 Glucocorticoid-Induced Osteoporosis Guideline"
@@ -2197,6 +2214,7 @@
     "Use",
     "When to taper (BNF — gradual withdrawal advised if any)",
     "Adrenal insufficiency risk",
+    "Contraindications",
     "Adverse effects",
     "Prevention"
    ]
@@ -2433,6 +2451,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Doxycycline 100 mg SmPC (emc, UK; accessed December 2026)",
     "FDA doxycycline labeling",
     "CDC STI Treatment Guidelines 2021; CDC Yellow Book (malaria prophylaxis)",
     "AAP Red Book (short courses in young children)"
@@ -2441,6 +2460,7 @@
    "sections": [
     "Dosing (adult)",
     "How to take",
+    "Contraindications",
     "Warnings",
     "Pregnancy / lactation",
     "Interactions"
@@ -2786,6 +2806,8 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Furosemide 20 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA furosemide labeling (DailyMed; accessed December 2026)",
     "FDA furosemide labeling (DailyMed)",
     "BNF furosemide monograph",
     "ESC 2021 Heart Failure Guideline"
@@ -2794,6 +2816,7 @@
    "sections": [
     "Dosing (adult)",
     "Contraindications",
+    "Boxed warning (US label)",
     "Adverse effects",
     "Interactions",
     "Monitoring",
@@ -2811,6 +2834,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Neurontin and Lyrica labeling (DailyMed; accessed December 2026)",
     "FDA gabapentin and pregabalin labeling; FDA Drug Safety Communication 2019 (respiratory depression)",
     "MHRA Drug Safety Update 2019 (reclassification as Schedule 3 controlled drugs) and 2022 (pregabalin in pregnancy)",
     "NICE CG173 Neuropathic pain"
@@ -2818,6 +2842,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gabapentinoids.md",
    "sections": [
     "Dosing (adult, oral, normal renal function)",
+    "Contraindications",
     "Warnings",
     "Adverse effects",
     "Interactions",
@@ -3026,6 +3051,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Lantus and Humalog labeling (DailyMed; accessed December 2026)",
     "ADA Standards of Care in Diabetes",
     "FDA insulin product labeling",
     "NICE NG17 Type 1 diabetes in adults (accessed December 2026)",
@@ -3034,6 +3060,8 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/insulin.md",
    "sections": [
     "Action profiles (subcutaneous, approximate)",
+    "Contraindications",
+    "Warnings (US labels)",
     "Safety rules",
     "Hypoglycemia",
     "Storage",
@@ -3133,6 +3161,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Keppra labeling (DailyMed; accessed December 2026)",
     "FDA levetiracetam labeling",
     "NICE NG217 Epilepsies",
     "UK Epilepsy and Pregnancy Register / MHRA 2021 antiepileptic safety review"
@@ -3141,6 +3170,7 @@
    "sections": [
     "Dosing (adult, oral or IV)",
     "Renal adjustment (renally cleared)",
+    "Contraindications",
     "Adverse effects",
     "Advantages",
     "Pregnancy"
@@ -3184,6 +3214,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Eltroxin SmPC (emc, UK; accessed December 2026)",
+    "FDA Synthroid labeling (DailyMed; accessed December 2026)",
     "American Thyroid Association 2014 Hypothyroidism Guideline",
     "ATA 2017 Thyroid Disease in Pregnancy Guideline",
     "FDA levothyroxine labeling"
@@ -3193,6 +3225,7 @@
     "Dosing (adult hypothyroidism)",
     "How to take",
     "Pregnancy",
+    "Contraindications",
     "Warnings",
     "Interactions"
    ]
@@ -3316,6 +3349,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Metabet SR SmPC (emc, UK; accessed December 2026)",
+    "FDA metformin labeling (DailyMed; accessed December 2026)",
     "FDA metformin labeling (2016 renal update)",
     "ADA Standards of Care in Diabetes",
     "ACR Manual on Contrast Media"
@@ -3325,6 +3360,7 @@
     "Dosing (adult, immediate release)",
     "Renal function (eGFR, mL/min/1.73 m²)",
     "Iodinated contrast",
+    "Contraindications",
     "Warnings",
     "Adverse effects"
    ]
@@ -3590,6 +3626,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Omeprazole 10 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA omeprazole labeling (DailyMed; accessed December 2026)",
     "FDA omeprazole labeling",
     "ACG 2022 GERD Guideline",
     "ACG 2024 H. pylori Guideline"
@@ -3598,6 +3636,7 @@
    "sections": [
     "Dosing (adult)",
     "Red flags needing endoscopy/referral",
+    "Contraindications",
     "Long-term risks",
     "Interactions"
    ]
@@ -3724,6 +3763,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA acetaminophen injection labeling (DailyMed; accessed December 2026)",
     "FDA acetaminophen labeling (DailyMed)",
     "BNF Paracetamol monograph",
     "Rumack-Matthew nomogram"
@@ -3731,6 +3771,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/paracetamol.md",
    "sections": [
     "Dosing",
+    "Contraindications",
     "Key warnings",
     "Overdose",
     "Pregnancy / lactation"
@@ -3992,6 +4033,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Ventolin HFA labeling (DailyMed; accessed December 2026)",
     "Global Initiative for Asthma (GINA) 2024",
     "FDA albuterol labeling; BNF Salbutamol"
    ],
@@ -3999,6 +4041,8 @@
    "sections": [
     "Dosing (metered-dose inhaler, 100 mcg/puff; US labels 90 mcg/actuation)",
     "Key guidance (GINA)",
+    "Contraindications",
+    "Warnings (US label)",
     "Adverse effects",
     "Emergency signs"
    ]
@@ -4583,6 +4627,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Epilim SmPC (emc, UK; accessed December 2026)",
+    "FDA Depakote labeling (DailyMed; accessed December 2026)",
     "MHRA Drug Safety Updates on valproate (2018, 2024)",
     "EMA PRAC valproate recommendations (2018, 2024)",
     "FDA valproate labeling (boxed warnings)"
@@ -4590,6 +4636,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/valproate.md",
    "sections": [
     "Dosing (epilepsy, adult — specialist-initiated)",
+    "Contraindications",
     "Boxed warnings / serious risks",
     "Major interactions",
     "Monitoring"

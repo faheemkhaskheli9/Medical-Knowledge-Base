@@ -3,6 +3,7 @@ title: Allopurinol
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA allopurinol labeling (DailyMed; accessed December 2026)
   - ACR 2020 Guideline for the Management of Gout
   - BSR 2017 / EULAR 2016 gout recommendations
   - FDA allopurinol labeling
@@ -23,9 +24,13 @@ region: global
 
 "Start low, go slow" lowers the risk of hypersensitivity and flares; doses above eGFR-based limits are acceptable when titrated slowly with monitoring (ACR 2020).
 
+## Contraindications
+Previous hypersensitivity to allopurinol. Never restart after a serious rash.
+
 ## Warnings
 - **Severe cutaneous reactions** (SJS/TEN, DRESS / allopurinol hypersensitivity syndrome), mostly in the first months. **Stop at the first sign of rash.**
 - **HLA-B\*58:01** carries a much higher risk. ACR 2020 recommends testing before starting in people of Southeast Asian (e.g. Han Chinese, Korean, Thai) or African American ancestry; carriers should not receive allopurinol. See [pharmacogenomics](../../pharmacogenomics/gene-drug-pairs.md).
+- Kidney injury, liver injury and bone-marrow suppression are also label warnings.
 - Starting can trigger flares: give prophylaxis (colchicine, NSAID or low-dose prednisolone) for 3–6 months.
 - Do not stop it during an acute flare if already taking it; you may start it during a flare with prophylaxis.
 

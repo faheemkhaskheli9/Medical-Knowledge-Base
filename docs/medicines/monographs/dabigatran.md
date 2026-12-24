@@ -44,6 +44,7 @@ region: global (US and EU renal cut-offs and reduced-dose criteria differ)
 | P-gp inducers (e.g. rifampicin/rifampin, St John's wort) | Lower dabigatran levels — avoid |
 | Dronedarone or systemic ketoconazole (P-gp inhibitors) in AF with CrCl 30–50 mL/min | FDA: reduce to 75 mg twice daily |
 | P-gp inhibitors with AF and CrCl < 30 mL/min | FDA: avoid co-administration |
+| P-gp inhibitors with DVT/PE treatment or prevention and CrCl < 50 mL/min | FDA: avoid co-administration |
 | Verapamil | EU/UK: reduced dose (110 mg twice daily) in AF |
 | Antiplatelets, NSAIDs, other anticoagulants | Additive bleeding risk |
 

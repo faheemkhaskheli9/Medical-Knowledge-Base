@@ -3,6 +3,7 @@ title: Gabapentin and pregabalin (gabapentinoids)
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Neurontin and Lyrica labeling (DailyMed; accessed December 2026)
   - FDA gabapentin and pregabalin labeling; FDA Drug Safety Communication 2019 (respiratory depression)
   - MHRA Drug Safety Update 2019 (reclassification as Schedule 3 controlled drugs) and 2022 (pregabalin in pregnancy)
   - NICE CG173 Neuropathic pain
@@ -20,6 +21,9 @@ region: global
 | Pregabalin (neuropathic pain, generalized anxiety) | 150 mg/day in 2–3 divided doses | Increase after 3–7 days; max 600 mg/day |
 
 **Renally cleared — reduce dose when CrCl < 60 mL/min** (check label table). Older adults: start lower.
+
+## Contraindications
+Hypersensitivity to the drug (angioedema reported with pregabalin).
 
 ## Warnings
 - **Respiratory depression** with opioids, benzodiazepines or other CNS depressants, in older adults, and in COPD (FDA 2019). Opioid + gabapentinoid increases opioid-overdose death risk.

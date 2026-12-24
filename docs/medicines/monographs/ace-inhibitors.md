@@ -3,6 +3,7 @@ title: ACE Inhibitors (lisinopril, ramipril, enalapril)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - FDA Zestril labeling (DailyMed; accessed December 2026)
   - FDA labeling (lisinopril, ramipril, enalapril)
   - BNF ACE inhibitors
   - KDIGO 2024 CKD Guideline
@@ -23,6 +24,9 @@ region: global
 | Enalapril | 5 mg once daily (2.5 mg if on diuretic) | 10–40 mg/day in 1–2 doses | 40 mg/day |
 
 Heart-failure doses start lower and are titrated to target.
+
+## Boxed warning (US label)
+**Fetal toxicity:** stop as soon as pregnancy is detected; can injure or kill the developing fetus.
 
 ## Contraindications
 - History of **angioedema** (any cause related to ACE inhibitor, hereditary/idiopathic).

@@ -3,6 +3,7 @@ title: Doxycycline
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - Doxycycline 100 mg SmPC (emc, UK; accessed December 2026)
   - FDA doxycycline labeling
   - CDC STI Treatment Guidelines 2021; CDC Yellow Book (malaria prophylaxis)
   - AAP Red Book (short courses in young children)
@@ -24,6 +25,9 @@ region: global
 ## How to take
 With a full glass of water, sitting or standing upright for 30 minutes, **not at bedtime** — prevents esophageal ulceration. Separate from antacids, iron, calcium, zinc, and magnesium by 2–3 hours.
 
+## Contraindications
+Hypersensitivity to any tetracycline (US and UK). UK SmPC also: pregnancy and breastfeeding.
+
 ## Warnings
 - **Photosensitivity** — sun protection.
 - Esophagitis/esophageal ulcer.
@@ -31,7 +35,7 @@ With a full glass of water, sitting or standing upright for 30 minutes, **not at
 - Tooth discoloration with prolonged/repeated use in young children; short courses (≤ 21 days) acceptable at any age for serious infections (AAP).
 
 ## Pregnancy / lactation
-Avoid in pregnancy (especially from the second trimester). Short courses generally acceptable while breastfeeding.
+Avoid in pregnancy (especially from the second trimester). Breastfeeding: contraindicated in the UK SmPC; other references accept short courses — seek advice.
 
 ## Interactions
 Reduced effect with antacids/minerals and enzyme inducers (carbamazepine, phenytoin, rifampicin); may increase warfarin effect; avoid with retinoids (intracranial hypertension).

@@ -1610,3 +1610,43 @@
   must_not:
     - "It does not pass into breast milk"
   source: docs/medicines/monographs/lithium.md
+
+- id: valproate-contra-001
+  question: "Which metabolic conditions rule out valproate?"
+  audience: clinician
+  must_include:
+    - "POLG mitochondrial disorders"
+    - "Urea cycle disorders"
+    - "Significant liver disease"
+  must_not:
+    - "Only allergy rules it out"
+  source: docs/medicines/monographs/valproate.md
+
+- id: haloperidol-001
+  question: "Can haloperidol be used for agitation in dementia with Lewy bodies?"
+  audience: clinician
+  must_include:
+    - "No — contraindicated"
+    - "Risk of severe neurological reaction"
+  must_not:
+    - "It is first choice"
+  source: docs/medicines/monographs/antipsychotics.md
+
+- id: insulin-potassium-001
+  question: "Which electrolyte needs watching during IV insulin?"
+  audience: clinician
+  must_include:
+    - "Potassium — hypokalemia can be life-threatening"
+  must_not:
+    - "No electrolyte monitoring needed"
+  source: docs/medicines/monographs/insulin.md
+
+- id: levothyroxine-adrenal-001
+  question: "What must be treated before starting levothyroxine?"
+  audience: clinician
+  must_include:
+    - "Adrenal insufficiency"
+    - "Give corticosteroid first"
+  must_not:
+    - "Nothing needs checking"
+  source: docs/medicines/monographs/levothyroxine.md
