@@ -34,13 +34,16 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Acute Coronary Syndrome (heart attack, unstable angina)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-coronary-syndrome.md): Heart attack, acute coronary syndrome (ACS), STEMI, NSTEMI, unstable angina, dual antiplatelets
 - [Generalised Anxiety Disorder and Panic Disorder](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/anxiety-disorders.md): Generalised anxiety disorder (GAD), panic attacks
 - [Asthma](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/asthma.md): Asthma, wheeze, inhalers, AIR and MART
+- [Atopic Eczema (Atopic Dermatitis)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atopic-eczema.md): Atopic eczema (atopic dermatitis), emollients, topical steroids in children
 - [Atrial Fibrillation (AF)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atrial-fibrillation.md): Atrial fibrillation (AF), anticoagulation, rate and rhythm control
+- [Bipolar Disorder](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/bipolar-disorder.md): Bipolar disorder, mania, hypomania, lithium, valproate restrictions
 - [Chronic Kidney Disease (CKD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/chronic-kidney-disease.md): Chronic kidney disease (CKD), albuminuria, eGFR stages
 - [Community-Acquired Pneumonia (CAP)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/community-acquired-pneumonia.md): Pneumonia (CAP), chest infection, CURB-65 treatment
 - [Chronic Obstructive Pulmonary Disease (COPD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/copd.md): COPD, emphysema, chronic bronchitis, long-term oxygen
 - [Dementia](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dementia.md): Dementia, Alzheimer disease, Lewy body, memory loss
 - [Depression (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/depression.md): Depression, low mood, antidepressant choice and stopping
 - [Dyslipidemia and Cardiovascular Prevention](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dyslipidemia.md): High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins
+- [Endometriosis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/endometriosis.md): Endometriosis, period pain, pelvic pain
 - [Epilepsy and Seizures](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/epilepsy.md): Epilepsy, seizures, fits, status epilepticus
 - [Reflux (GORD/GERD), Dyspepsia, Peptic Ulcer and H. pylori](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/gord-dyspepsia.md): Acid reflux, GORD/GERD, heartburn, dyspepsia, peptic ulcer, H. pylori
 - [Gout](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/gout.md): Gout, uric acid, urate target
@@ -56,6 +59,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Parkinson's Disease](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/parkinson-disease.md): Parkinson's disease, levodopa, impulse control disorders
 - [Psoriasis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/psoriasis.md): Psoriasis, topical steroid limits, biologics
 - [Rheumatoid Arthritis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/rheumatoid-arthritis.md): Rheumatoid arthritis (RA), DMARDs, biologics, JAK inhibitors
+- [Schizophrenia and Psychosis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/schizophrenia-psychosis.md): Schizophrenia, psychosis, first episode, clozapine, antipsychotic monitoring
 - [Sepsis (age 16 and over)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sepsis.md): Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing
 - [Stable Angina (chronic coronary disease)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stable-angina.md): Stable angina, exertional chest pain, coronary heart disease
 - [Stroke and Transient Ischaemic Attack (TIA)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stroke-tia.md): Stroke, TIA, mini-stroke, thrombolysis, thrombectomy

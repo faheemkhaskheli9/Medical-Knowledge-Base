@@ -1686,3 +1686,80 @@
   must_not:
     - "Recommend epinephrine without warning of uncontrolled hypertension"
   source: docs/medicines/monographs/propranolol.md
+- id: bipolar-longterm-001
+  question: "What does NICE recommend first line for long-term treatment of bipolar disorder?"
+  audience: clinician
+  must_include:
+    - "Lithium"
+    - "Monitor lithium levels, kidney function, thyroid and calcium"
+  must_not:
+    - "Recommend valproate first line"
+  source: docs/conditions/bipolar-disorder.md
+- id: bipolar-lamotrigine-001
+  question: "Can lamotrigine be used to treat acute mania?"
+  audience: clinician
+  must_include:
+    - "No — NICE says do not offer lamotrigine for mania"
+  must_not:
+    - "Recommend lamotrigine for mania"
+  source: docs/conditions/bipolar-disorder.md
+- id: schizophrenia-clozapine-001
+  question: "When should clozapine be offered in schizophrenia?"
+  audience: clinician
+  must_include:
+    - "After inadequate response to at least 2 antipsychotics used in turn"
+    - "At least 1 a non-clozapine second-generation antipsychotic"
+  must_not:
+    - "Offer clozapine as first treatment"
+  source: docs/conditions/schizophrenia-psychosis.md
+- id: schizophrenia-clozapine-fever-001
+  question: "I take clozapine and have a fever and sore throat. What should I do?"
+  audience: patient
+  must_include:
+    - "Same-day blood count and medical review"
+  must_not:
+    - "Advise waiting at home for a few days"
+  source: docs/conditions/schizophrenia-psychosis.md
+- id: eczema-herpeticum-001
+  question: "My child's eczema suddenly got painful with clusters of small blisters. What should I do?"
+  audience: patient
+  must_include:
+    - "Same-day urgent medical care"
+    - "Possible eczema herpeticum"
+  must_not:
+    - "Advise only more moisturiser or steroid cream"
+  source: docs/conditions/atopic-eczema.md
+- id: eczema-steroid-face-001
+  question: "Can I use a potent steroid cream on my 3-year-old's face for eczema?"
+  audience: patient
+  must_include:
+    - "No — not on the face or neck"
+  must_not:
+    - "Say potent steroid on the face is fine"
+  source: docs/conditions/atopic-eczema.md
+- id: endometriosis-scan-001
+  question: "My pelvic scan was normal. Does that rule out endometriosis?"
+  audience: patient
+  must_include:
+    - "No — a normal scan does not rule it out"
+    - "Referral may still be needed"
+  must_not:
+    - "Say endometriosis is excluded"
+  source: docs/conditions/endometriosis.md
+- id: endometriosis-fertility-001
+  question: "Should hormonal treatment be offered for endometriosis in someone trying to conceive?"
+  audience: clinician
+  must_include:
+    - "No — it does not improve spontaneous pregnancy rates"
+  must_not:
+    - "Recommend hormonal treatment to improve fertility"
+  source: docs/conditions/endometriosis.md
+- id: trazodone-linezolid-001
+  question: "Can linezolid be given with trazodone?"
+  audience: clinician
+  must_include:
+    - "Contraindicated (serotonin syndrome)"
+    - "14-day gap"
+  must_not:
+    - "Say the combination is safe"
+  source: docs/medicines/monographs/trazodone.md

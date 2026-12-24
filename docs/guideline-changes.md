@@ -28,6 +28,9 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 | 2025 | Sepsis, UK | NICE NG253: 250 mL crystalloid boluses, reassess each, senior advice after 1,000 mL | NICE NG253 |
 | 2025 | Acute coronary syndromes, US | Add a non-statin if LDL-C ≥ 70 mg/dL on maximal statin; reasonable at 55–69 mg/dL | ACC/AHA 2025 |
 | 2024 | Hepatitis B | WHO broadened treatment: APRI > 0.5, or HBV DNA > 2,000 IU/mL with raised ALT | WHO, March 2024 |
+| 2025 | Bipolar disorder, UK | NICE CG185 updated with MHRA valproate limits: no new starts under age 55 without 2 specialists agreeing; contraception advice for men | NICE CG185 (September 2025) |
+| 2025 | Endometriosis, UK | Relugolix–estradiol–norethisterone and linzagolix with add-back therapy recommended as options after medical or surgical treatment | NICE TA1057, TA1067 |
+| 2024 | Endometriosis, UK | Transvaginal ultrasound for all with suspected disease, even if examination is normal; a normal scan does not exclude it | NICE NG73 (November 2024) |
 | 2026 | Diabetes | ADA Standards 2027: CGM recommended for all people with diabetes | ADA, December 2026 |
 | 2026 | Orforglipron (Foundayo) | New oral GLP-1 RA in the US: weight management (April 2026), type 2 diabetes (December 2026) | FDA |
 | 2026 | COPD | GOLD 2027: LAMA preferred first for group A; GOLD 2026 lowered the group E exacerbation threshold | GOLD key changes |

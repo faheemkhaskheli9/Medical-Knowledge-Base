@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 190,
+ "page_count": 194,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -250,6 +250,29 @@
    ]
   },
   {
+   "path": "docs/conditions/atopic-eczema.md",
+   "title": "Atopic Eczema (Atopic Dermatitis)",
+   "topics": [
+    "Atopic eczema (atopic dermatitis), emollients, topical steroids in children"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE, children under 12); adult treatment and US guidance were not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG57 Atopic eczema in under 12s (last updated 22 September 2025; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atopic-eczema.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (child)",
+    "Red flags / when to refer",
+    "Management (NICE CG57, under 12)",
+    "Food allergy",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/atrial-fibrillation.md",
    "title": "Atrial Fibrillation (AF)",
    "topics": [
@@ -273,6 +296,31 @@
     "1. Stroke prevention",
     "2. Rate control (first line for most)",
     "3. Rhythm control",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/bipolar-disorder.md",
+   "title": "Bipolar Disorder",
+   "topics": [
+    "Bipolar disorder, mania, hypomania, lithium, valproate restrictions"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); US and other guidance differs and was not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG185 Bipolar disorder (last updated 2 September 2025; accessed December 2026)",
+    "DSM-5-TR duration criteria (from general knowledge, not checked against the manual)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/bipolar-disorder.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NICE CG185, adults, secondary care)",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -430,6 +478,30 @@
     "Management",
     "Monitoring and follow-up",
     "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/endometriosis.md",
+   "title": "Endometriosis",
+   "topics": [
+    "Endometriosis, period pain, pelvic pain"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); US and other guidance differs and was not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG73 Endometriosis (last updated 11 November 2024; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/endometriosis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NICE NG73)",
+    "Special populations",
+    "Monitoring and follow-up",
     "Patient information"
    ]
   },
@@ -814,6 +886,31 @@
     "Diagnosis (NG100)",
     "Red flags / when to refer",
     "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/schizophrenia-psychosis.md",
+   "title": "Schizophrenia and Psychosis",
+   "topics": [
+    "Schizophrenia, psychosis, first episode, clozapine, antipsychotic monitoring"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); US and other guidance differs and was not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG178 Psychosis and schizophrenia in adults (last updated 4 September 2026; accessed December 2026)",
+    "DSM-5-TR duration criteria (from general knowledge, not checked against the manual)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/schizophrenia-psychosis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NICE CG178, adults)",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -3522,6 +3619,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Singulair labeling (openFDA; accessed December 2026)",
     "FDA montelukast (Singulair) labeling; FDA Drug Safety Communication 2020 (boxed warning, neuropsychiatric events)",
     "BNF / BNFc montelukast monograph",
     "GINA Global Strategy for Asthma Management and Prevention (current report)"
@@ -3881,6 +3979,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Actos (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA pioglitazone (Actos) labeling (DailyMed / accessdata.fda.gov), including boxed warning (congestive heart failure)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pioglitazone.md",
@@ -4314,6 +4413,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA tamsulosin capsules labeling (openFDA; accessed December 2026)",
     "FDA tamsulosin (Flomax) labeling",
     "BNF tamsulosin hydrochloride monograph; UK SmPC (tamsulosin modified-release capsules)",
     "NICE CG97 Lower urinary tract symptoms in men: management (updated 2015)"
@@ -4367,6 +4467,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA terbinafine tablets (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA Lamisil (terbinafine hydrochloride) tablets labeling (accessdata.fda.gov, 2012, 2017 and 2019 revisions)",
     "FDA generic terbinafine tablets labeling (DailyMed)"
    ],
@@ -4557,6 +4658,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA trazodone tablets labeling (openFDA; accessed December 2026)",
     "FDA trazodone hydrochloride tablets labeling (DailyMed / accessdata.fda.gov), including boxed warning"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/trazodone.md",

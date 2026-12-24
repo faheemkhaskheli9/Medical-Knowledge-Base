@@ -21,7 +21,7 @@ No packages or API keys are needed. Agents should read [`AGENTS.md`](AGENTS.md) 
 
 ## Status
 
-- 124 drug monographs and 34 condition pages, plus reference pages.
+- 124 drug monographs and 38 condition pages, plus reference pages.
 - Clinical pages are marked `pending clinical review`: **no licensed clinician has checked them yet**. Verify doses and thresholds in a current label or guideline.
 - Recent changes: [guideline change log](docs/guideline-changes.md).
 
@@ -47,8 +47,8 @@ No packages or API keys are needed. Agents should read [`AGENTS.md`](AGENTS.md) 
 
 ## Roadmap — what else to include
 
-- [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source. 34 done — see `docs/conditions/`.
-- [ ] **More conditions** — e.g. bipolar disorder, schizophrenia, eczema, endometriosis, malaria, dengue, and treatment of individual cancers.
+- [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source. 38 done — see `docs/conditions/`.
+- [ ] **More conditions** — e.g. malaria, dengue, adult eczema, and treatment of individual cancers.
 - [ ] **Clinician review** — sign-off for every page marked `pending clinical review`.
 - [ ] **More monographs** — continue with the top 200 prescribed drugs (gaps include other antiretrovirals and biologics, JAK inhibitors, dopamine agonists, cancer medicines).
 - [x] **Antimicrobial stewardship** — empiric therapy by infection site, local resistance caveats.

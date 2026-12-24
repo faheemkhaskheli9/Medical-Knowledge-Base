@@ -35,12 +35,14 @@ Serious hypersensitivity. Not recommended on dialysis (no established benefit), 
 - **Fournier's gangrene** (necrotizing fasciitis of the perineum) — rare, urgent.
 - Volume depletion and hypotension, especially with loop diuretics and in older adults.
 - An initial small eGFR dip after starting is expected and is not a reason to stop on its own.
-- Canagliflozin: lower-limb amputation signal in CANVAS.
+- Lower-limb amputation: signal with canagliflozin (CANVAS); the US empagliflozin label also carries a warning. Check feet; act early on ulcers or infection.
+- Urine glucose tests will be positive — do not use them to monitor control.
 
 ## Interactions
 | Drug | Effect |
 |------|--------|
 | Insulin, sulfonylureas | Hypoglycemia — consider reducing their dose when starting |
+| [Lithium](lithium.md) | Lithium levels may fall — monitor more often when starting or changing dose |
 | Loop and thiazide diuretics | Volume depletion, hypotension |
 
 ## Adverse effects
