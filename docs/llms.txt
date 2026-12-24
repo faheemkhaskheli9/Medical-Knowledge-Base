@@ -41,6 +41,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Community-Acquired Pneumonia (CAP)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/community-acquired-pneumonia.md): Pneumonia (CAP), chest infection, CURB-65 treatment
 - [Chronic Obstructive Pulmonary Disease (COPD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/copd.md): COPD, emphysema, chronic bronchitis, long-term oxygen
 - [Dementia](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dementia.md): Dementia, Alzheimer disease, Lewy body, memory loss
+- [Dengue](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dengue.md): Dengue, warning signs, NS1, fluids, no NSAIDs
 - [Depression (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/depression.md): Depression, low mood, antidepressant choice and stopping
 - [Dyslipidemia and Cardiovascular Prevention](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dyslipidemia.md): High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins
 - [Endometriosis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/endometriosis.md): Endometriosis, period pain, pelvic pain
@@ -54,6 +55,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Hypertension (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypertension.md): Hypertension
 - [Hypothyroidism (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md): Hypothyroidism, underactive thyroid, TSH
 - [Inflammatory Bowel Disease (Crohn's disease and ulcerative colitis)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/inflammatory-bowel-disease.md): Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis
+- [Malaria](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/malaria.md): Malaria, fever after travel, artesunate, artemether-lumefantrine, G6PD, prophylaxis
 - [Migraine and Other Headaches](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/migraine.md): Migraine, headache types, cluster, medication-overuse headache
 - [Osteoporosis and Fragility Fracture](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoporosis.md): Osteoporosis, fragility fracture, FRAX, DXA
 - [Parkinson's Disease](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/parkinson-disease.md): Parkinson's disease, levodopa, impulse control disorders

@@ -13,6 +13,8 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Falciparum malaria, artemether–lumefantrine | CDC extended the course from 3 days (6 doses) to **5 days (10 doses)** in August 2026; the FDA label still gives 3 days | CDC (search summary) |
+| 2025 | Dengue and other arboviral diseases | First WHO global guideline: no NSAIDs at any severity; no corticosteroids in non-severe disease | WHO July 2025 (search summary) |
 | 2026 | Ovarian cancer referral, UK | NICE NG12 replaced the single CA125 cut-off with age-based thresholds; do not rely on CA125 alone at age ≤ 39 | NICE NG12 (2026 update) |
 | 2026 | HIV first-line, US | Dolutegravir/lamivudine recommended regardless of baseline viral load | DHHS, September 2026 (published summaries) |
 | 2026 | HIV treatment, WHO | Dolutegravir-based treatment confirmed as preferred for initial and later regimens | WHO, January 2026 (published summary) |

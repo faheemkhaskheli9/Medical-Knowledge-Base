@@ -1,8 +1,9 @@
 ---
 title: Clonidine
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA clonidine tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Catapres (clonidine hydrochloride tablets) labeling (accessdata.fda.gov, 2010; current labeling on DailyMed)
   - FDA Catapres-TTS (clonidine transdermal system) labeling (DailyMed)
   - FDA Kapvay (clonidine hydrochloride extended-release tablets) labeling (accessdata.fda.gov)
@@ -18,9 +19,9 @@ region: global (US dosing shown in mg; UK and other labels express doses in micr
 | Population | Dose |
 |------------|------|
 | Adult | Start **0.1 mg (100 micrograms) PO twice daily** (morning and bedtime); increase by 0.1 mg/day at weekly intervals if needed |
-| Usual range | 0.2 mg to 0.6 mg per day in divided doses |
-| Renal impairment | Adjust to the degree of impairment and monitor carefully — see label |
-| Older adults | Lower starting dose may be needed — see label |
+| Usual range | 0.2 mg to 0.6 mg per day in divided doses, with the larger part at bedtime. Maximum effective dose 2.4 mg/day, rarely used |
+| Renal impairment | Consider a lower starting dose; monitor carefully |
+| Older adults | Consider a lower starting dose |
 | Transdermal patch, extended-release tablets (ADHD) | Different products and doses — **not interchangeable** with tablets mg-for-mg; see each label |
 | Paediatric | See label |
 
@@ -48,17 +49,17 @@ region: global (US dosing shown in mg; UK and other labels express doses in micr
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: dry mouth, drowsiness, dizziness, constipation, sedation — see label; patch: local skin reactions.
+- Common: dry mouth (about 40%), drowsiness (about 33%), dizziness (about 16%), constipation and sedation (about 10% each); patch: local skin reactions.
 - Serious: rebound hypertension on withdrawal, bradycardia, AV block, hypotension — see label.
 
 ## Pregnancy / lactation
-See label and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
+Excreted in breast milk — use with caution. Pregnancy: limited human data; seek specialist advice. See [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
 Blood pressure and heart rate (including postural BP); sedation; adherence (missed doses can cause rebound); taper plan when stopping.
 
 ## Overdose / antidote
-Hypotension or early hypertension, bradycardia, respiratory depression, miosis, drowsiness and coma; **children are vulnerable to small amounts, including chewed or swallowed patches**. Emergency care; supportive treatment — see label and [antidotes](../../toxicology/antidotes.md).
+Hypotension or early hypertension, bradycardia, respiratory depression, miosis, drowsiness and coma; **as little as 0.1 mg has caused toxicity in children; they are vulnerable to small amounts, including chewed or swallowed patches**. Emergency care; supportive treatment — see label and [antidotes](../../toxicology/antidotes.md).
 
 ## Patient counselling points
 Never stop clonidine suddenly or run out — your blood pressure can rise sharply; your prescriber will reduce the dose over several days. It can make you drowsy and give you a dry mouth; avoid alcohol and take care driving. Keep tablets and used patches away from children — fold used patches in half and dispose of them safely. Seek urgent care for a severe headache, confusion, chest pain or a very slow heartbeat.

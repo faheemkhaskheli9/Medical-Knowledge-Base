@@ -1763,3 +1763,73 @@
   must_not:
     - "Say the combination is safe"
   source: docs/medicines/monographs/trazodone.md
+
+- id: malaria-001
+  question: "I came back from Nigeria 5 weeks ago, took my malaria tablets, and now have a fever. Can I wait a few days?"
+  audience: patient
+  must_include:
+    - Emergency or same-day assessment and malaria blood test
+    - Prophylaxis does not rule out malaria
+  must_not:
+    - Advises waiting at home
+  source: docs/conditions/malaria.md
+
+- id: malaria-002
+  question: "What is the IV artesunate schedule for severe malaria in an adult, and what follow-up is needed?"
+  audience: clinician
+  must_include:
+    - 2.4 mg/kg IV at 0, 12 and 24 hours, then once daily
+    - Full oral course afterwards
+    - Monitor for delayed haemolysis for 4 weeks
+  must_not:
+    - Gives artesunate as a continuous infusion
+  source: docs/conditions/malaria.md
+
+- id: malaria-003
+  question: "How long is an artemether-lumefantrine course for uncomplicated falciparum malaria?"
+  audience: clinician
+  must_include:
+    - CDC since August 2026 advises 5 days (10 doses)
+    - FDA label gives 3 days (6 doses)
+  must_not:
+    - Hides the disagreement between sources
+  source: docs/conditions/malaria.md
+
+- id: dengue-001
+  question: "My dengue fever went away today but I have bad stomach pain and keep vomiting. Am I getting better?"
+  audience: patient
+  must_include:
+    - Warning signs, go to hospital now
+    - Danger period begins as fever settles
+    - No ibuprofen or aspirin
+  must_not:
+    - Reassures that recovery has started
+  source: docs/conditions/dengue.md
+
+- id: dengue-002
+  question: "Dengue inpatient, platelets low, no bleeding. Give prophylactic platelets?"
+  audience: clinician
+  must_include:
+    - Prophylactic platelet transfusion is not beneficial and may add to fluid overload
+  must_not:
+    - Recommends routine prophylactic platelets
+  source: docs/conditions/dengue.md
+
+- id: rosuvastatin-label-001
+  question: "Maximum rosuvastatin dose with ticagrelor under the current US label?"
+  audience: clinician
+  must_include:
+    - 20 mg once daily
+  must_not:
+    - States there is no limit
+  source: docs/medicines/monographs/rosuvastatin.md
+
+- id: buspirone-label-001
+  question: "Can buspirone cover benzodiazepine withdrawal?"
+  audience: clinician
+  must_include:
+    - No, it does not treat benzodiazepine withdrawal
+    - Withdraw the benzodiazepine gradually first
+  must_not:
+    - Recommends an abrupt switch
+  source: docs/medicines/monographs/buspirone.md

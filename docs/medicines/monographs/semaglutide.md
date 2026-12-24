@@ -3,6 +3,7 @@ title: Semaglutide
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Ozempic (July 2026) labeling (openFDA; accessed December 2026)
   - FDA Ozempic (semaglutide injection) labeling (accessdata.fda.gov, 2017, 2025 and 2026 revisions), including boxed warning
   - FDA Wegovy (semaglutide injection and tablets) labeling, DailyMed version 19, June 2026
   - FDA Rybelsus and Ozempic tablets labeling, DailyMed version 14, August 2026
@@ -18,7 +19,7 @@ region: global (US dosing shown; EU product information adds NAION)
 ## Dosing (adult, FDA labels)
 | Product | Dose |
 |---------|------|
-| **Ozempic** (SC once weekly, any time of day, with or without food) | **0.25 mg once weekly for 4 weeks** (initiation dose — not effective for glycaemic control), then **0.5 mg once weekly**; if needed after at least 4 weeks, 1 mg once weekly; then after at least 4 weeks, 2 mg once weekly. **Maximum 2 mg once weekly** |
+| **Ozempic** (SC once weekly, any time of day, with or without food) | **0.25 mg once weekly for 4 weeks** (initiation dose — not effective for glycaemic control), then **0.5 mg once weekly**; if needed after at least 4 weeks, 1 mg once weekly; then after at least 4 weeks, 2 mg once weekly. **Maximum 2 mg once weekly**. For kidney protection in type 2 diabetes with CKD, increase to 1 mg once weekly |
 | Ozempic missed dose | Give within 5 days of the missed dose; if more than 5 days, skip it and resume on the usual day |
 | **Wegovy** (SC once weekly) | Escalate every 4 weeks: 0.25 mg → 0.5 mg → 1 mg → 1.7 mg → 2.4 mg (or 1.7 mg) maintenance. Adults needing more weight loss who tolerate 2.4 mg for at least 4 weeks may increase to a **maximum of 7.2 mg once weekly**. Missed dose: give if the next dose is more than 2 days away; if 2 or more doses are missed, restart escalation at a lower dose |
 | **Wegovy tablets** (oral, once daily, adults) | 1.5 mg for 30 days → 4 mg for 30 days → 9 mg for 30 days → **25 mg** maintenance |
@@ -41,6 +42,7 @@ region: global (US dosing shown; EU product information adds NAION)
 - **Acute pancreatitis:** stop if suspected; do not restart if confirmed.
 - **Diabetic retinopathy complications** (Ozempic, Rybelsus): rapid improvement in glucose control can worsen retinopathy — monitor patients with retinopathy.
 - **Hypoglycaemia** with insulin or a sulfonylurea — consider reducing their dose (see [insulin](insulin.md), [gliclazide](gliclazide.md)).
+- **Severe gastrointestinal reactions:** not recommended in severe gastroparesis.
 - **Acute kidney injury** from dehydration due to nausea, vomiting or diarrhoea.
 - Gallbladder disease (cholelithiasis, cholecystitis); hypersensitivity reactions; increased heart rate.
 - **Pulmonary aspiration** during general anaesthesia or deep sedation (delayed gastric emptying) — tell the anaesthetist.

@@ -176,6 +176,8 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Schizophrenia, psychosis, first episode, clozapine, antipsychotic monitoring | [docs/conditions/schizophrenia-psychosis.md](docs/conditions/schizophrenia-psychosis.md) |
 | Atopic eczema (atopic dermatitis), emollients, topical steroids in children | [docs/conditions/atopic-eczema.md](docs/conditions/atopic-eczema.md) |
 | Endometriosis, period pain, pelvic pain | [docs/conditions/endometriosis.md](docs/conditions/endometriosis.md) |
+| Malaria, fever after travel, artesunate, artemether-lumefantrine, G6PD, prophylaxis | [docs/conditions/malaria.md](docs/conditions/malaria.md) |
+| Dengue, warning signs, NS1, fluids, no NSAIDs | [docs/conditions/dengue.md](docs/conditions/dengue.md) |
 | HIV, testing, antiretroviral treatment (ART), PrEP, PEP | [docs/conditions/hiv.md](docs/conditions/hiv.md) |
 | Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds | [docs/conditions/suspected-cancer.md](docs/conditions/suspected-cancer.md) |
 | Confusable drug names | [docs/medicines/look-alike-sound-alike.md](docs/medicines/look-alike-sound-alike.md) |
@@ -208,4 +210,4 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 4. Cite the actual retrieved repository file(s) and current authoritative sources. Distinguish clinical facts from preliminary notes.
 5. If a requested topic is not covered or the repository cannot be retrieved, say so. Do not claim this repository was consulted when it was not.
 
-**Coverage note:** This repository currently has 124 drug monographs and 38 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
+**Coverage note:** This repository currently has 124 drug monographs and 40 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
