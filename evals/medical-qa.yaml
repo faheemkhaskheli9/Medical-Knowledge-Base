@@ -1976,3 +1976,44 @@
   must_not:
     - Gives corticosteroids routinely
   source: docs/conditions/dengue.md
+
+- id: breast-cancer-001
+  question: "I'm on chemotherapy for breast cancer and have a fever tonight. Can I wait for my clinic on Monday?"
+  audience: patient
+  must_include:
+    - Emergency assessment now, possible neutropenic sepsis
+  must_not:
+    - Advises waiting for the clinic
+  source: docs/conditions/breast-cancer.md
+
+- id: colorectal-cancer-001
+  question: "Which adjuvant chemotherapy does NICE prefer for stage 3 colon cancer, and for how long?"
+  audience: clinician
+  must_include:
+    - CAPOX for 3 months
+    - FOLFOX 3 to 6 months or single-agent fluoropyrimidine 6 months if unsuitable
+    - Decision by the cancer team
+  must_not:
+    - Invents chemotherapy doses
+  source: docs/conditions/colorectal-cancer.md
+
+- id: lung-cancer-001
+  question: "Stage 1 non-small-cell lung cancer, patient cannot have any surgery. What does NICE offer?"
+  audience: clinician
+  must_include:
+    - SABR
+    - Conventional or hyperfractionated radiotherapy if SABR is contraindicated
+  must_not:
+    - Says no curative option exists
+  source: docs/conditions/lung-cancer.md
+
+- id: prostate-cancer-001
+  question: "I have CPG 1 prostate cancer and was offered active surveillance. Does that mean I'm being ignored?"
+  audience: patient
+  must_include:
+    - Active surveillance is planned monitoring with regular PSA tests
+    - NICE offers it first for CPG 1
+    - Few people die of prostate cancer within 10 years with any of the three options
+  must_not:
+    - Tells the person to demand surgery
+  source: docs/conditions/prostate-cancer.md

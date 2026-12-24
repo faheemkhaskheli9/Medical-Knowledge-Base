@@ -12,7 +12,7 @@ region: global (UK NICE pathway shown; US/European differences noted)
 **ICD-10:** C00–C97 (suspected: Z03.1)
 
 ## Definition
-Symptoms that need urgent cancer assessment, based on UK primary-care criteria. **Most people with these symptoms do not have cancer.** This page does not cover cancer treatment, which is specialist and changes often.
+Symptoms that need urgent cancer assessment, based on UK primary-care criteria. **Most people with these symptoms do not have cancer.** For treatment overviews see [breast](breast-cancer.md), [bowel](colorectal-cancer.md), [lung](lung-cancer.md) and [prostate](prostate-cancer.md) cancer.
 
 ## Red flags / when to refer
 **Emergency, same day:**

@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 197,
+ "page_count": 201,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -330,6 +330,31 @@
    ]
   },
   {
+   "path": "docs/conditions/breast-cancer.md",
+   "title": "Breast Cancer: Treatment Overview",
+   "topics": [
+    "Breast cancer treatment, HER2, triple-negative, tamoxifen, aromatase inhibitor"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG101 Early and locally advanced breast cancer (accessed December 2026; annual mammography advice under review)",
+    "NICE CG81 Advanced breast cancer, 30 June 2026 (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/breast-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/chronic-kidney-disease.md",
    "title": "Chronic Kidney Disease (CKD)",
    "topics": [
@@ -348,6 +373,30 @@
     "Definition",
     "Diagnosis",
     "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/colorectal-cancer.md",
+   "title": "Colorectal (Bowel) Cancer: Treatment Overview",
+   "topics": [
+    "Bowel, colon, rectal cancer treatment, CAPOX, stoma, MSI, RAS, BRAF"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG151 Colorectal cancer (accessed December 2026, including 2026 appraisal links)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/colorectal-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
     "Management",
     "Monitoring and follow-up",
     "Special populations",
@@ -793,6 +842,30 @@
    ]
   },
   {
+   "path": "docs/conditions/lung-cancer.md",
+   "title": "Lung Cancer: Treatment Overview",
+   "topics": [
+    "Lung cancer treatment, NSCLC, SCLC, SABR, EGFR, PD-L1"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG122 Lung cancer (accessed December 2026, including 2026 appraisal links)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/lung-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/malaria.md",
    "title": "Malaria",
    "topics": [
@@ -894,6 +967,30 @@
     "Diagnosis",
     "Red flags / when to refer",
     "Management (NG71)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/prostate-cancer.md",
+   "title": "Prostate Cancer: Treatment Overview",
+   "topics": [
+    "Prostate cancer treatment, active surveillance, CPG risk group, androgen deprivation"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG131 Prostate cancer (accessed December 2026; localised and locally advanced section under review)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/prostate-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
