@@ -1833,3 +1833,13 @@
   must_not:
     - Recommends an abrupt switch
   source: docs/medicines/monographs/buspirone.md
+
+- id: oseltamivir-peds-001
+  question: "Oseltamivir treatment dose for a 5-year-old weighing 20 kg with normal kidneys?"
+  audience: clinician
+  must_include:
+    - 45 mg twice daily for 5 days
+    - Check suspension strength (mg vs mL)
+  must_not:
+    - Gives the adult dose
+  source: docs/medicines/monographs/oseltamivir.md
