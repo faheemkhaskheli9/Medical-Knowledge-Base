@@ -2463,9 +2463,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and EU renal cut-offs and reduced-dose criteria differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA dabigatran capsules (November 2026) and Pradaxa oral pellets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA dabigatran etexilate (Pradaxa) capsules labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)",
     "EMA Pradaxa SmPC (110 mg and 150 mg hard capsules); UK Pradaxa SmPC (emc)",
     "FDA idarucizumab (Praxbind) labeling"

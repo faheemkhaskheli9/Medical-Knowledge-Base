@@ -1,8 +1,9 @@
 ---
 title: Dabigatran
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA dabigatran capsules (November 2026) and Pradaxa oral pellets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA dabigatran etexilate (Pradaxa) capsules labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)
   - EMA Pradaxa SmPC (110 mg and 150 mg hard capsules); UK Pradaxa SmPC (emc)
   - FDA idarucizumab (Praxbind) labeling
@@ -24,6 +25,7 @@ region: global (US and EU renal cut-offs and reduced-dose criteria differ)
 
 - **Renal:** dabigatran is mainly renally cleared, so renal function drives dosing. FDA: no dosing recommendation for DVT/PE treatment or prophylaxis at CrCl ≤ 30 mL/min or on dialysis, and none for AF at CrCl < 15 mL/min or on dialysis. **EU/UK SmPC: contraindicated at CrCl < 30 mL/min.** Use Cockcroft-Gault CrCl ([formulas](../../clinical-reference/formulas.md); [renal and hepatic dosing](../../special-populations/renal-hepatic.md)).
 - **Capsules:** swallow whole with a full glass of water. Do **not** break, chew or empty the capsule — this increases exposure and bleeding risk.
+- Oral pellets (US, 3 months to under 12 years): dosed by weight, and also by age under 2 years; avoid if eGFR is below 50 mL/min/1.73 m²; do not give with milk products or through a feeding tube.
 - Children: weight-based per label, after at least 5 days of parenteral anticoagulation — specialist use. Pellets, granules and capsules are **not interchangeable mg for mg**; do not combine dosage forms.
 
 ## Contraindications
