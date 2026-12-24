@@ -1569,3 +1569,44 @@
   must_not:
     - "Yes, twice daily"
   source: docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md
+
+- id: tramadol-001
+  question: "Maximum daily tramadol dose for an 82-year-old?"
+  audience: clinician
+  must_include:
+    - "300 mg per day over age 75 (US label)"
+    - "Lower with severe renal impairment"
+  must_not:
+    - "400 mg per day is fine at any age"
+  source: docs/medicines/monographs/opioids.md
+
+- id: apixaban-002
+  question: "Can I stop apixaban for a while because I feel well?"
+  audience: patient
+  must_include:
+    - "Do not stop without speaking to your prescriber"
+    - "Stopping raises stroke and clot risk"
+  must_not:
+    - "It is safe to stop when you feel well"
+  source: docs/medicines/monographs/apixaban.md
+
+- id: methotrexate-contraception-001
+  question: "How long after stopping methotrexate should pregnancy be avoided?"
+  audience: clinician
+  must_include:
+    - "6 months after the last dose for women"
+    - "3 months after the last dose for men"
+  must_not:
+    - "No waiting period is needed"
+  source: docs/medicines/monographs/methotrexate.md
+
+- id: lithium-breastfeeding-001
+  question: "Can lithium be used while breastfeeding?"
+  audience: clinician
+  must_include:
+    - "Contraindicated in the UK SmPC"
+    - "Toxicity reported in breastfed infants"
+    - "Specialist advice"
+  must_not:
+    - "It does not pass into breast milk"
+  source: docs/medicines/monographs/lithium.md

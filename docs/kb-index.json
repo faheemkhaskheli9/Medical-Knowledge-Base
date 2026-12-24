@@ -1590,12 +1590,15 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Apixaban 2.5 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA Eliquis labeling (DailyMed; accessed December 2026)",
     "FDA apixaban (Eliquis) labeling",
     "EHRA Practical Guide on NOACs/DOACs"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/apixaban.md",
    "sections": [
     "Dosing (adult)",
+    "Boxed warnings (US label)",
     "Do not use",
     "Interactions",
     "Reversal",
@@ -2320,6 +2323,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Lanoxin labeling (DailyMed); Digoxin 125 microgram and Cordarone X SmPCs (emc, UK; accessed December 2026)",
     "FDA digoxin labeling",
     "BNF digoxin monograph",
     "ESC 2021 Heart Failure Guideline; ESC 2024 Atrial Fibrillation Guideline"
@@ -3204,6 +3208,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA lithium carbonate labeling (DailyMed); Priadel SmPC (emc, UK; accessed December 2026)",
     "NICE CG185 Bipolar disorder",
     "BNF Lithium; NPSA lithium safety alert",
     "FDA lithium labeling"
@@ -3211,6 +3216,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lithium.md",
    "sections": [
     "Levels",
+    "Contraindications",
     "Toxicity (usually > 1.5 mmol/L, can occur within range)",
     "Major interactions (raise lithium levels)",
     "Monitoring",
@@ -3334,6 +3340,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Methotrexate tablets US labeling (DailyMed) and Methotrexate Orion SmPC (emc, UK; accessed December 2026)",
     "FDA methotrexate tablet labeling (boxed warning)",
     "BNF methotrexate monograph; MHRA/NPSA advice on once-weekly dosing",
     "BSR/BHPR 2017 guideline for the prescription and monitoring of non-biologic DMARDs"
@@ -3632,6 +3639,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Codeine phosphate 30 mg, morphine oral solution and tramadol SmPCs (emc, UK; accessed December 2026)",
+    "FDA labeling for morphine ER, OxyContin and tramadol (DailyMed; accessed December 2026)",
     "CDC Clinical Practice Guideline for Prescribing Opioids for Pain (2022)",
     "FDA opioid labeling and boxed warnings",
     "BNF Opioid analgesics; Faculty of Pain Medicine Opioids Aware"
@@ -3640,6 +3649,7 @@
    "sections": [
     "Starting doses — opioid-naive adults (oral, immediate release)",
     "Approximate oral morphine equivalents",
+    "Contraindications (US and UK labels)",
     "Boxed warnings / key risks",
     "Safe prescribing (CDC 2022)",
     "Side-effect management",
@@ -4625,6 +4635,8 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Warfarin 5 mg SmPC (emc, UK; accessed December 2026)",
+    "FDA Jantoven labeling (DailyMed; accessed December 2026)",
     "FDA warfarin labeling",
     "CHEST antithrombotic guidelines",
     "ACC/AHA valvular heart disease guideline"
@@ -4632,6 +4644,8 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/warfarin.md",
    "sections": [
     "Target INR",
+    "Contraindications",
+    "Warnings / boxed warning",
     "Major interactions",
     "Reversal",
     "Pregnancy"
