@@ -52,7 +52,7 @@ UK IV renal reduction (Cyklokapron SmPC): serum creatinine 120–249 µmol/L: 10
 | Drug | Effect |
 |------|--------|
 | Combined hormonal contraceptives | Thrombosis — contraindicated with oral TXA (FDA) |
-| Tissue plasminogen activators ([alteplase](alteplase.md)) | Each may reduce the effect of the other |
+| Tissue plasminogen activators (e.g. alteplase) | Each may reduce the effect of the other |
 | Factor IX complex, anti-inhibitor coagulant complex | Thrombosis risk |
 | All-trans retinoic acid (tretinoin, for APL) | Procoagulant effect may worsen |
 
