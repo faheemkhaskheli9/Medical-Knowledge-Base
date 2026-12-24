@@ -1,6 +1,7 @@
 ---
 title: Adult Lab Reference Ranges
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - Typical adult ranges from standard clinical references; ranges vary by laboratory
 region: global

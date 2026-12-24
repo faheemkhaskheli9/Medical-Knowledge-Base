@@ -1,6 +1,7 @@
 ---
 title: Major Drug–Drug Interactions
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - FDA labeling for listed drugs
   - Stockley's Drug Interactions

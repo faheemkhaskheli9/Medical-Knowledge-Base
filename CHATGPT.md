@@ -49,6 +49,7 @@ Do not upload patient-identifiable data to this public repository.
 
 - [AGENTS.md](AGENTS.md) — medical-answering rules.
 - [KB-INDEX.md](KB-INDEX.md) — topic-to-file directory.
+- [docs/llms.txt](docs/llms.txt) and [docs/kb-index.json](docs/kb-index.json) — machine-readable page lists.
 - [docs/sources.md](docs/sources.md) — evidence hierarchy.
 - [docs/integrations/](docs/integrations/) — optional live-source integrations and APIs.
 

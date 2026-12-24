@@ -1,6 +1,7 @@
 ---
 title: High-Alert Medications
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - ISMP List of High-Alert Medications in Acute Care Settings
   - ISMP List of High-Alert Medications in Community/Ambulatory Care

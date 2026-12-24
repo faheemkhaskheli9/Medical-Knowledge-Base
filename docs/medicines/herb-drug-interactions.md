@@ -1,6 +1,7 @@
 ---
 title: Herb, Supplement, and Food–Drug Interactions
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - NIH National Center for Complementary and Integrative Health (NCCIH)
   - Stockley's Herbal Medicines Interactions

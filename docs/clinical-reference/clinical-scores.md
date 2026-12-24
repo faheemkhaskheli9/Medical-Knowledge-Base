@@ -1,13 +1,15 @@
 ---
 title: Clinical Scores
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
+reviewed_by: pending clinical review
 sources:
   - Lip GY et al. Chest 2010 (CHA2DS2-VASc)
   - 2024 ESC Atrial Fibrillation Guidelines (CHA2DS2-VA)
   - 2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline
   - Pisters R et al. Chest 2010 (HAS-BLED)
   - Lim WS et al. Thorax 2003 (CURB-65)
-  - Singer M et al. JAMA 2016 (Sepsis-3, qSOFA); Surviving Sepsis Campaign 2021
+  - Singer M et al. JAMA 2016 (Sepsis-3, qSOFA); Surviving Sepsis Campaign 2026
+  - Royal College of Physicians. National Early Warning Score (NEWS) 2, 2017
   - Teasdale G, Jennett B. Lancet 1974 (GCS)
   - Wells PS et al. Thromb Haemost 2000 (Wells PE)
 region: global
@@ -47,7 +49,28 @@ Score ≥ 3 = high bleeding risk → correct modifiable factors and review more 
 | 3–5 | High (15–40%) | Hospital; consider ICU at 4–5 |
 
 ## qSOFA
-1 point each: respiratory rate ≥ 22, altered mentation, SBP ≤ 100 mmHg. Score ≥ 2 = higher risk of poor outcome. Surviving Sepsis Campaign 2021 recommends **against** using qSOFA alone as a sepsis screening tool.
+1 point each: respiratory rate ≥ 22, altered mentation, SBP ≤ 100 mmHg. Score ≥ 2 = higher risk of poor outcome. Surviving Sepsis Campaign 2026 (as in 2021) prefers NEWS/NEWS2, MEWS or SIRS over qSOFA as a single sepsis screening tool.
+
+## NEWS2 — acute illness in adults (≥ 16 years, not pregnant)
+| Parameter | 3 | 2 | 1 | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|---|---|---|
+| Respiratory rate (/min) | ≤ 8 | | 9–11 | 12–20 | | 21–24 | ≥ 25 |
+| SpO₂ scale 1 (%) | ≤ 91 | 92–93 | 94–95 | ≥ 96 | | | |
+| SpO₂ scale 2 (%)* | ≤ 83 | 84–85 | 86–87 | 88–92, or ≥ 93 on air | 93–94 on O₂ | 95–96 on O₂ | ≥ 97 on O₂ |
+| Air or oxygen | | Oxygen | | Air | | | |
+| Systolic BP (mmHg) | ≤ 90 | 91–100 | 101–110 | 111–219 | | | ≥ 220 |
+| Pulse (/min) | ≤ 40 | | 41–50 | 51–90 | 91–110 | 111–130 | ≥ 131 |
+| Consciousness | | | | Alert | | | New confusion, V, P or U |
+| Temperature (°C) | ≤ 35.0 | | 35.1–36.0 | 36.1–38.0 | 38.1–39.0 | ≥ 39.1 | |
+
+*Scale 2 only for confirmed hypercapnic respiratory failure with a prescribed target of 88–92%.
+
+| Total | Response |
+|---|---|
+| 0–4 | Low — ward-based response |
+| 3 in any single parameter | Urgent ward-based review |
+| 5–6 | Urgent review; think sepsis |
+| ≥ 7 | Emergency review by a critical-care-capable team |
 
 ## Glasgow Coma Scale (GCS)
 | Eye (E) | Verbal (V) | Motor (M) |

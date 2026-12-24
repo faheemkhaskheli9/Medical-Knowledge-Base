@@ -3,6 +3,7 @@ title: Paracetamol (acetaminophen)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - FDA acetaminophen injection labeling (DailyMed; accessed December 2026)
   - FDA acetaminophen labeling (DailyMed)
   - BNF Paracetamol monograph
   - Rumack-Matthew nomogram
@@ -24,8 +25,14 @@ region: global
 
 Minimum interval 4 hours. IV dosing differs by weight — check product label.
 
+## Contraindications
+Hypersensitivity. IV product (US label): severe liver impairment or severe active liver disease.
+
 ## Key warnings
 - **Hepatotoxicity** in overdose; many combination products (cold/flu, opioid combinations) contain paracetamol — count the total.
+- US prescription products carry a **boxed liver-toxicity warning**.
+- Rare severe skin reactions (SJS/TEN): stop for any rash with blistering.
+- Regular use can raise INR with warfarin.
 - Overdose may be asymptomatic for the first 24 h.
 
 ## Overdose

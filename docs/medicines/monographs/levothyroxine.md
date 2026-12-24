@@ -3,6 +3,8 @@ title: Levothyroxine
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - Eltroxin SmPC (emc, UK; accessed December 2026)
+  - FDA Synthroid labeling (DailyMed; accessed December 2026)
   - American Thyroid Association 2014 Hypothyroidism Guideline
   - ATA 2017 Thyroid Disease in Pregnancy Guideline
   - FDA levothyroxine labeling
@@ -27,6 +29,10 @@ On an empty stomach, 30–60 minutes before breakfast (or at bedtime ≥ 3 h aft
 
 ## Pregnancy
 Requirements rise early in pregnancy — on confirmation, increase dose (commonly ~20–30%, e.g. 2 extra doses per week) and check TSH every 4 weeks in the first half of pregnancy. Untreated hypothyroidism harms fetal development.
+
+## Contraindications
+- **Uncorrected adrenal insufficiency** (US and UK).
+- UK SmPC also: thyrotoxicosis; starting during acute myocardial infarction, myocarditis or pancarditis; hypersensitivity.
 
 ## Warnings
 - Not for weight loss (US boxed warning) — toxic at high doses.

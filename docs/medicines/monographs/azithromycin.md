@@ -3,6 +3,7 @@ title: Azithromycin
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - FDA Zithromax labeling (DailyMed; accessed December 2026)
   - FDA azithromycin labeling; FDA Drug Safety Communication 2013 (QT)
   - CDC STI Treatment Guidelines 2021
 region: global
@@ -21,9 +22,12 @@ region: global
 
 Long tissue half-life — short courses give prolonged effect.
 
+## Contraindications
+Hypersensitivity to any macrolide or ketolide; previous jaundice or liver dysfunction with azithromycin.
+
 ## Warnings
 - **QT prolongation and torsades** — caution with QT-prolonging drugs, hypokalemia, hypomagnesemia, bradycardia, known long QT.
-- *C. difficile*, hepatotoxicity (rare).
+- *C. difficile*, hepatotoxicity (rare). May worsen **myasthenia gravis**. Some studies found a small short-term rise in cardiovascular death.
 - Infantile hypertrophic pyloric stenosis in neonates.
 - Resistance: widespread pneumococcal and *Mycoplasma* macrolide resistance in some regions.
 

@@ -7,7 +7,7 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Question or task | Files to retrieve |
 |---|---|
 | All medical questions, clinical answer rules, source quality | [AGENTS.md](AGENTS.md), [docs/sources.md](docs/sources.md), [docs/guidelines/answering-protocol.md](docs/guidelines/answering-protocol.md) |
-| Symptoms, triage, urgent warning signs | [docs/guidelines/red-flags.md](docs/guidelines/red-flags.md) |
+| Symptoms, triage, urgent warning signs: chest pain, breathlessness, face droop, severe headache, bleeding, fever in infants, sepsis, meningitis | [docs/guidelines/red-flags.md](docs/guidelines/red-flags.md) |
 | Medication safety and high-risk drug classes | [docs/medicines/high-alert-medications.md](docs/medicines/high-alert-medications.md) |
 | Major drug interactions | [docs/interactions/major-interactions.md](docs/interactions/major-interactions.md) |
 | Paracetamol/acetaminophen | [docs/medicines/monographs/paracetamol.md](docs/medicines/monographs/paracetamol.md) |
@@ -114,6 +114,26 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Clonidine, central alpha-2 agonists, rebound hypertension on withdrawal, beta-blocker sequencing, mg vs micrograms, child poisoning | [docs/medicines/monographs/clonidine.md](docs/medicines/monographs/clonidine.md) |
 | Semaglutide (Ozempic, Wegovy, Rybelsus), GLP-1 receptor agonists, dose escalation, thyroid C-cell boxed warning, pancreatitis, NAION, aspiration with anaesthesia | [docs/medicines/monographs/semaglutide.md](docs/medicines/monographs/semaglutide.md) |
 | Phenoxymethylpenicillin (penicillin V), acute sore throat, NICE NG84 dosing, penicillin allergy, methotrexate interaction | [docs/medicines/monographs/phenoxymethylpenicillin.md](docs/medicines/monographs/phenoxymethylpenicillin.md) |
+| Budesonide/formoterol (Symbicort), ICS/LABA inhaler, MART and AIR | [docs/medicines/monographs/budesonide-formoterol.md](docs/medicines/monographs/budesonide-formoterol.md) |
+| Tiotropium (Spiriva), LAMA | [docs/medicines/monographs/tiotropium.md](docs/medicines/monographs/tiotropium.md) |
+| Fluticasone/umeclidinium/vilanterol (Trelegy), triple inhaler | [docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md](docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md) |
+| Epinephrine/adrenaline (EpiPen), anaphylaxis dosing | [docs/medicines/monographs/epinephrine.md](docs/medicines/monographs/epinephrine.md) |
+| Glyceryl trinitrate/nitroglycerin (GTN), angina relief | [docs/medicines/monographs/glyceryl-trinitrate.md](docs/medicines/monographs/glyceryl-trinitrate.md) |
+| Isoniazid (INH), pyridoxine, hepatitis boxed warning | [docs/medicines/monographs/isoniazid.md](docs/medicines/monographs/isoniazid.md) |
+| Rifampicin/rifampin, enzyme inducer interactions | [docs/medicines/monographs/rifampicin.md](docs/medicines/monographs/rifampicin.md) |
+| Pyrazinamide, first-line TB | [docs/medicines/monographs/pyrazinamide.md](docs/medicines/monographs/pyrazinamide.md) |
+| Ethambutol, optic neuritis | [docs/medicines/monographs/ethambutol.md](docs/medicines/monographs/ethambutol.md) |
+| Tenofovir (Viread, TDF, TAF), hepatitis B and HIV | [docs/medicines/monographs/tenofovir.md](docs/medicines/monographs/tenofovir.md) |
+| Entecavir (Baraclude), hepatitis B | [docs/medicines/monographs/entecavir.md](docs/medicines/monographs/entecavir.md) |
+| Denosumab (Prolia), osteoporosis | [docs/medicines/monographs/denosumab.md](docs/medicines/monographs/denosumab.md) |
+| Sofosbuvir/velpatasvir (Epclusa), hepatitis C | [docs/medicines/monographs/sofosbuvir-velpatasvir.md](docs/medicines/monographs/sofosbuvir-velpatasvir.md) |
+| Glecaprevir/pibrentasvir (Mavyret/Maviret), hepatitis C | [docs/medicines/monographs/glecaprevir-pibrentasvir.md](docs/medicines/monographs/glecaprevir-pibrentasvir.md) |
+| Levodopa/carbidopa (Sinemet, co-careldopa) | [docs/medicines/monographs/levodopa-carbidopa.md](docs/medicines/monographs/levodopa-carbidopa.md) |
+| Azathioprine (Imuran), TPMT, allopurinol interaction | [docs/medicines/monographs/azathioprine.md](docs/medicines/monographs/azathioprine.md) |
+| Mesalazine/mesalamine (Lialda, Asacol, Pentasa) | [docs/medicines/monographs/mesalazine.md](docs/medicines/monographs/mesalazine.md) |
+| Adalimumab (Humira), TNF inhibitor | [docs/medicines/monographs/adalimumab.md](docs/medicines/monographs/adalimumab.md) |
+| Dolutegravir (Tivicay), HIV | [docs/medicines/monographs/dolutegravir.md](docs/medicines/monographs/dolutegravir.md) |
+| Bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy), HIV | [docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md](docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md) |
 | New drug content format | [docs/medicines/_template.md](docs/medicines/_template.md), [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Pregnancy and breastfeeding | [docs/special-populations/pregnancy-lactation.md](docs/special-populations/pregnancy-lactation.md) |
 | Children and adolescents | [docs/special-populations/pediatrics.md](docs/special-populations/pediatrics.md) |
@@ -122,32 +142,66 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Lab measurements and typical reference intervals | [docs/clinical-reference/lab-reference-ranges.md](docs/clinical-reference/lab-reference-ranges.md) |
 | Hypertension | [docs/conditions/hypertension.md](docs/conditions/hypertension.md) |
 | Type 2 diabetes, hypoglycemia, sick-day rules | [docs/conditions/type-2-diabetes.md](docs/conditions/type-2-diabetes.md) |
+| Asthma, wheeze, inhalers, AIR and MART | [docs/conditions/asthma.md](docs/conditions/asthma.md) |
+| COPD, emphysema, chronic bronchitis, long-term oxygen | [docs/conditions/copd.md](docs/conditions/copd.md) |
+| Pneumonia (CAP), chest infection, CURB-65 treatment | [docs/conditions/community-acquired-pneumonia.md](docs/conditions/community-acquired-pneumonia.md) |
+| Urinary tract infection (UTI), cystitis, pyelonephritis, bacteriuria | [docs/conditions/urinary-tract-infection.md](docs/conditions/urinary-tract-infection.md) |
+| Depression, low mood, antidepressant choice and stopping | [docs/conditions/depression.md](docs/conditions/depression.md) |
+| Atrial fibrillation (AF), anticoagulation, rate and rhythm control | [docs/conditions/atrial-fibrillation.md](docs/conditions/atrial-fibrillation.md) |
+| Heart failure, HFrEF, HFpEF, NT-proBNP | [docs/conditions/heart-failure.md](docs/conditions/heart-failure.md) |
+| Chronic kidney disease (CKD), albuminuria, eGFR stages | [docs/conditions/chronic-kidney-disease.md](docs/conditions/chronic-kidney-disease.md) |
+| High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins | [docs/conditions/dyslipidemia.md](docs/conditions/dyslipidemia.md) |
+| Stroke, TIA, mini-stroke, thrombolysis, thrombectomy | [docs/conditions/stroke-tia.md](docs/conditions/stroke-tia.md) |
+| Hypothyroidism, underactive thyroid, TSH | [docs/conditions/hypothyroidism.md](docs/conditions/hypothyroidism.md) |
+| Heart attack, acute coronary syndrome (ACS), STEMI, NSTEMI, unstable angina, dual antiplatelets | [docs/conditions/acute-coronary-syndrome.md](docs/conditions/acute-coronary-syndrome.md) |
+| Stable angina, exertional chest pain, coronary heart disease | [docs/conditions/stable-angina.md](docs/conditions/stable-angina.md) |
+| Epilepsy, seizures, fits, status epilepticus | [docs/conditions/epilepsy.md](docs/conditions/epilepsy.md) |
+| Migraine, headache types, cluster, medication-overuse headache | [docs/conditions/migraine.md](docs/conditions/migraine.md) |
+| Osteoporosis, fragility fracture, FRAX, DXA | [docs/conditions/osteoporosis.md](docs/conditions/osteoporosis.md) |
+| Gout, uric acid, urate target | [docs/conditions/gout.md](docs/conditions/gout.md) |
+| Tuberculosis (TB), latent TB, drug-resistant TB, 2HRZE/4HR | [docs/conditions/tuberculosis.md](docs/conditions/tuberculosis.md) |
+| Hepatitis B (HBV), HBsAg, antiviral eligibility, reactivation | [docs/conditions/hepatitis-b.md](docs/conditions/hepatitis-b.md) |
+| Hepatitis C (HCV), direct-acting antivirals, cure | [docs/conditions/hepatitis-c.md](docs/conditions/hepatitis-c.md) |
+| Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing | [docs/conditions/sepsis.md](docs/conditions/sepsis.md) |
+| Type 1 diabetes, DKA, sick-day rules, CGM, insulin regimen | [docs/conditions/type-1-diabetes.md](docs/conditions/type-1-diabetes.md) |
+| Deep vein thrombosis (DVT), pulmonary embolism (PE), VTE, blood clot | [docs/conditions/venous-thromboembolism.md](docs/conditions/venous-thromboembolism.md) |
+| Acid reflux, GORD/GERD, heartburn, dyspepsia, peptic ulcer, H. pylori | [docs/conditions/gord-dyspepsia.md](docs/conditions/gord-dyspepsia.md) |
+| Generalised anxiety disorder (GAD), panic attacks | [docs/conditions/anxiety-disorders.md](docs/conditions/anxiety-disorders.md) |
+| Dementia, Alzheimer disease, Lewy body, memory loss | [docs/conditions/dementia.md](docs/conditions/dementia.md) |
+| Rheumatoid arthritis (RA), DMARDs, biologics, JAK inhibitors | [docs/conditions/rheumatoid-arthritis.md](docs/conditions/rheumatoid-arthritis.md) |
+| Parkinson's disease, levodopa, impulse control disorders | [docs/conditions/parkinson-disease.md](docs/conditions/parkinson-disease.md) |
+| Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis | [docs/conditions/inflammatory-bowel-disease.md](docs/conditions/inflammatory-bowel-disease.md) |
+| Psoriasis, topical steroid limits, biologics | [docs/conditions/psoriasis.md](docs/conditions/psoriasis.md) |
+| HIV, testing, antiretroviral treatment (ART), PrEP, PEP | [docs/conditions/hiv.md](docs/conditions/hiv.md) |
+| Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds | [docs/conditions/suspected-cancer.md](docs/conditions/suspected-cancer.md) |
 | Confusable drug names | [docs/medicines/look-alike-sound-alike.md](docs/medicines/look-alike-sound-alike.md) |
 | Drug allergy, penicillin/cephalosporin, sulfa, contrast | [docs/allergy/cross-reactivity.md](docs/allergy/cross-reactivity.md) |
 | Genetic testing before prescribing | [docs/pharmacogenomics/gene-drug-pairs.md](docs/pharmacogenomics/gene-drug-pairs.md) |
 | Poisoning, overdose, antidotes | [docs/toxicology/antidotes.md](docs/toxicology/antidotes.md) |
-| Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, GCS, Wells) | [docs/clinical-reference/clinical-scores.md](docs/clinical-reference/clinical-scores.md) |
+| Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, NEWS2, GCS, Wells) | [docs/clinical-reference/clinical-scores.md](docs/clinical-reference/clinical-scores.md) |
 | Antibiotic choice, resistance, AWaRe | [docs/infections/antimicrobial-stewardship.md](docs/infections/antimicrobial-stewardship.md) |
 | Vaccines and schedules | [docs/vaccination/vaccination.md](docs/vaccination/vaccination.md) |
 | Brand vs generic, INN vs US names | [docs/medicines/drug-names-by-region.md](docs/medicines/drug-names-by-region.md) |
 | Herbal/supplement/food interactions | [docs/medicines/herb-drug-interactions.md](docs/medicines/herb-drug-interactions.md) |
 | ICD-10/ICD-11, SNOMED, LOINC, ATC | [docs/clinical-reference/medical-coding.md](docs/clinical-reference/medical-coding.md) |
-| First aid and CPR | [docs/first-aid/first-aid.md](docs/first-aid/first-aid.md) |
+| First aid, CPR, choking, burns, seizure, anaphylaxis, snake bite, heat stroke | [docs/first-aid/first-aid.md](docs/first-aid/first-aid.md) |
 | Suicide/self-harm and crisis lines | [docs/mental-health/crisis-support.md](docs/mental-health/crisis-support.md) |
 | Pakistan-specific context | [docs/regional/pakistan.md](docs/regional/pakistan.md) |
 | Recent guideline changes | [docs/guideline-changes.md](docs/guideline-changes.md) |
+| Sucralose, acesulfame K, non-sugar sweeteners, diet drinks | [docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md](docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md) |
 | Medical calculations | [docs/clinical-reference/formulas.md](docs/clinical-reference/formulas.md) |
 | Medication orders and unsafe shorthand | [docs/clinical-reference/unsafe-abbreviations.md](docs/clinical-reference/unsafe-abbreviations.md) |
 | Current drug labels, research and clinical trials | [docs/integrations/public-apis.md](docs/integrations/public-apis.md), [docs/integrations/mcp-servers.md](docs/integrations/mcp-servers.md) |
 | Agent skills and connector options | [skills/medical-answering/SKILL.md](skills/medical-answering/SKILL.md), [docs/integrations/plugins-and-skills.md](docs/integrations/plugins-and-skills.md) |
+| Searching this repository from an AI agent (command line, MCP server, JSON index, llms.txt) | [docs/integrations/agent-access.md](docs/integrations/agent-access.md) |
 | Connecting this repository to ChatGPT | [CHATGPT.md](CHATGPT.md) |
 
 ## Retrieval procedure
 
-1. Read `AGENTS.md` and the matching files above **in the current session** using the GitHub connector, or fetch the public GitHub content.
+1. Read `AGENTS.md` and the matching files above **in the current session** using the local files, `python tools/kb.py`, the GitHub connector, or the public GitHub content.
 2. For symptom-related questions, also consult `docs/guidelines/red-flags.md`; for medication questions, consider the interactions and special-population files.
 3. Treat this repository as a curated *reference*, not as proof that a recommendation is current. Check current official drug labeling and relevant local/national guidelines when accuracy or timeliness matters.
 4. Cite the actual retrieved repository file(s) and current authoritative sources. Distinguish clinical facts from preliminary notes.
 5. If a requested topic is not covered or the repository cannot be retrieved, say so. Do not claim this repository was consulted when it was not.
 
-**Coverage note:** This repository currently has 104 drug monographs and two condition pages; other pages are summaries. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
+**Coverage note:** This repository currently has 124 drug monographs and 34 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.

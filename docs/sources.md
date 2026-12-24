@@ -1,3 +1,12 @@
+---
+title: Trusted Sources
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
+sources:
+  - Listed on the page
+region: global
+---
+
 # Trusted Sources
 
 ## Evidence hierarchy (highest first)

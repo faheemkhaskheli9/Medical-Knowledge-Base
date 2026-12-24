@@ -3,6 +3,8 @@ title: Systemic Corticosteroids (prednisolone)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - Prednesol 5 mg SmPC (emc, UK; accessed December 2026)
+  - FDA prednisone labeling (DailyMed; accessed December 2026)
   - BNF Corticosteroids, general use
   - Society for Endocrinology Steroid Emergency Card guidance (2020)
   - ACR 2022 Glucocorticoid-Induced Osteoporosis Guideline
@@ -37,6 +39,9 @@ Short courses (< 3 weeks, ≤ 40 mg) can usually be stopped abruptly.
 ## Adrenal insufficiency risk
 - Long-term users need a **steroid emergency card**; **sick-day rules** — increase dose during febrile illness per instructions; never stop suddenly.
 - Vomiting/unable to take oral steroid → emergency IM/IV hydrocortisone.
+
+## Contraindications
+Hypersensitivity; systemic fungal infection (US); systemic infection without specific treatment, and live vaccines (UK SmPC; at immunosuppressive doses).
 
 ## Adverse effects
 Hyperglycemia, infection risk (and masked symptoms), mood change/psychosis, insomnia, hypertension, fluid retention, osteoporosis, myopathy, cataract/glaucoma, peptic ulcer (especially with NSAIDs), skin thinning, weight gain, growth suppression in children.

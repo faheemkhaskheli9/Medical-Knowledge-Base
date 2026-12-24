@@ -1,11 +1,11 @@
 ---
 title: Semaglutide
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
   - FDA Ozempic (semaglutide injection) labeling (accessdata.fda.gov, 2017, 2025 and 2026 revisions), including boxed warning
-  - FDA Wegovy (semaglutide injection) labeling (accessdata.fda.gov)
-  - FDA Rybelsus (semaglutide tablets) labeling (accessdata.fda.gov)
+  - FDA Wegovy (semaglutide injection and tablets) labeling, DailyMed version 19, June 2026
+  - FDA Rybelsus and Ozempic tablets labeling, DailyMed version 14, August 2026
   - EMA PRAC conclusion on NAION as a very rare side effect of semaglutide medicines (June 2025)
   - WHO medical product alert on semaglutide and NAION (27 June 2025)
 region: global (US dosing shown; EU product information adds NAION)
@@ -13,18 +13,22 @@ region: global (US dosing shown; EU product information adds NAION)
 
 # Semaglutide
 
-**Class:** GLP-1 receptor agonist. Brands are product-specific: **Ozempic** (weekly injection, type 2 diabetes; also cardiovascular and kidney risk reduction per label), **Rybelsus** (daily tablet, type 2 diabetes), **Wegovy** (weekly injection, chronic weight management and cardiovascular risk reduction per label). See [type 2 diabetes](../../conditions/type-2-diabetes.md) and [SGLT2 inhibitors](sglt2-inhibitors.md).
+**Class:** GLP-1 receptor agonist. Brands are product-specific: **Ozempic injection** (weekly, type 2 diabetes; also cardiovascular and kidney risk reduction per label), **Rybelsus** and **Ozempic tablets** (daily, type 2 diabetes), **Wegovy injection** (weekly: weight management, cardiovascular risk reduction, and non-cirrhotic MASH with F2–F3 fibrosis in adults), **Wegovy tablets** (daily: weight management and cardiovascular risk reduction in adults). See [type 2 diabetes](../../conditions/type-2-diabetes.md) and [SGLT2 inhibitors](sglt2-inhibitors.md).
 
 ## Dosing (adult, FDA labels)
 | Product | Dose |
 |---------|------|
 | **Ozempic** (SC once weekly, any time of day, with or without food) | **0.25 mg once weekly for 4 weeks** (initiation dose — not effective for glycaemic control), then **0.5 mg once weekly**; if needed after at least 4 weeks, 1 mg once weekly; then after at least 4 weeks, 2 mg once weekly. **Maximum 2 mg once weekly** |
 | Ozempic missed dose | Give within 5 days of the missed dose; if more than 5 days, skip it and resume on the usual day |
-| **Wegovy** (SC once weekly) | Escalate every 4 weeks: 0.25 mg → 0.5 mg → 1 mg → 1.7 mg → 2.4 mg; maintenance per label — see label for missed-dose and slower-titration rules |
-| **Rybelsus** (oral, once daily) | Dose steps depend on the tablet formulation — see label. Take on an empty stomach on waking with a small amount of plain water, at least 30 minutes before food, drink or other oral medicines |
+| **Wegovy** (SC once weekly) | Escalate every 4 weeks: 0.25 mg → 0.5 mg → 1 mg → 1.7 mg → 2.4 mg (or 1.7 mg) maintenance. Adults needing more weight loss who tolerate 2.4 mg for at least 4 weeks may increase to a **maximum of 7.2 mg once weekly**. Missed dose: give if the next dose is more than 2 days away; if 2 or more doses are missed, restart escalation at a lower dose |
+| **Wegovy tablets** (oral, once daily, adults) | 1.5 mg for 30 days → 4 mg for 30 days → 9 mg for 30 days → **25 mg** maintenance |
+| **Rybelsus** (oral, once daily) | 3 mg for 30 days → 7 mg; if needed after 30 days, 14 mg |
+| **Ozempic tablets** (oral, once daily) | 1.5 mg for 30 days → 4 mg; if needed after 30 days, 9 mg |
+| All tablets — how to take | Whole, on an empty stomach in the morning with plain water (up to 120 mL / 4 oz), at least 30 minutes before food, drink or other oral medicines. Missed dose: skip it |
 | Renal or hepatic impairment | No dose adjustment in the labels; monitor renal function if GI losses cause dehydration |
-| Paediatric | Product-specific (Wegovy has paediatric dosing) — see label |
+| Paediatric | Wegovy **injection** only, age ≥ 12 years with obesity: same escalation, maintenance 2.4 mg or 1.7 mg once weekly |
 
+- **Tablets are not equivalent mg-for-mg:** Rybelsus 7 mg corresponds to Ozempic tablets 4 mg, and 14 mg to 9 mg. State the brand, route and frequency every time.
 - Products are **not interchangeable** — do not substitute one brand for another, or a compounded product for an approved one, without a new dosing plan. FDA has received reports of dosing errors (including mL/unit confusion) with compounded semaglutide.
 - Do not combine with another GLP-1 receptor agonist.
 
@@ -40,7 +44,7 @@ region: global (US dosing shown; EU product information adds NAION)
 - **Acute kidney injury** from dehydration due to nausea, vomiting or diarrhoea.
 - Gallbladder disease (cholelithiasis, cholecystitis); hypersensitivity reactions; increased heart rate.
 - **Pulmonary aspiration** during general anaesthesia or deep sedation (delayed gastric emptying) — tell the anaesthetist.
-- Wegovy: suicidal behaviour and ideation — monitor.
+- **Label change:** the suicidal behaviour and ideation warning was **removed** from the US Wegovy label in February 2026. Older references still list it.
 - **NAION (non-arteritic anterior ischaemic optic neuropathy):** EMA concluded in 2025 that it is a very rare side effect (up to 1 in 10,000); stop semaglutide if NAION is confirmed. Sudden vision loss needs urgent assessment.
 
 ## Major interactions
@@ -60,10 +64,10 @@ See [major interactions](../../interactions/major-interactions.md).
 Stop **at least 2 months before a planned pregnancy** (long washout); weight-management products are not for use in pregnancy. See label and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
-HbA1c or weight per indication; renal function if GI side effects; retinal screening in diabetic retinopathy; symptoms of pancreatitis or gallbladder disease; mood (Wegovy); hypoglycaemia with insulin/sulfonylureas.
+HbA1c or weight per indication; renal function if GI side effects; retinal screening in diabetic retinopathy; symptoms of pancreatitis or gallbladder disease; hypoglycaemia with insulin/sulfonylureas.
 
 ## Overdose / antidote
 Severe nausea, vomiting and hypoglycaemia possible; long half-life (about 1 week) means prolonged observation — supportive care; no specific antidote — see label and [antidotes](../../toxicology/antidotes.md).
 
 ## Patient counselling points
-Inject once a week on the same day; your dose is increased slowly to reduce sickness. Eat smaller meals and stop eating when full. Drink enough fluids if you have vomiting or diarrhoea. Seek urgent care for severe stomach pain that may spread to the back, sudden loss of vision, or signs of a severe allergic reaction. Tell your doctor about a lump in the neck or trouble swallowing, and tell the anaesthetist before any procedure with sedation. Stop at least 2 months before trying for a baby. Use only the brand and pen you were prescribed.
+Injections: once a week on the same day. Tablets: once a day, empty stomach, plain water; your dose is increased slowly to reduce sickness. Eat smaller meals and stop eating when full. Drink enough fluids if you have vomiting or diarrhoea. Seek urgent care for severe stomach pain that may spread to the back, sudden loss of vision, or signs of a severe allergic reaction. Tell your doctor about a lump in the neck or trouble swallowing, and tell the anaesthetist before any procedure with sedation. Stop at least 2 months before trying for a baby. Use only the brand and pen you were prescribed.

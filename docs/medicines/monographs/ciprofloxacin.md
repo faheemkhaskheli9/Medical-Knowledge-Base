@@ -3,6 +3,8 @@ title: Ciprofloxacin (fluoroquinolones)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - Ciprofloxacin 250 mg SmPC (emc, UK; accessed December 2026)
+  - FDA Cipro labeling (DailyMed; accessed December 2026)
   - FDA fluoroquinolone labeling and Drug Safety Communications (2016, 2018)
   - MHRA fluoroquinolone restrictions (2019, 2024)
 region: global
@@ -22,6 +24,9 @@ Reduce dose in renal impairment (CrCl < 50) — check label.
 
 ## Reserve for when alternatives are unsuitable
 FDA and MHRA restrict use for uncomplicated cystitis, acute sinusitis, and acute bronchitis because of serious, sometimes permanent, adverse effects.
+
+## Contraindications
+Hypersensitivity to any quinolone; **tizanidine**. Avoid if a previous fluoroquinolone caused a serious adverse reaction.
 
 ## Serious adverse effects (boxed warning)
 - **Tendinitis/tendon rupture** — higher risk age > 60, corticosteroids, kidney/heart/lung transplant

@@ -1,6 +1,7 @@
 ---
 title: Mental Health Crisis Support
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - WHO Preventing suicide: a resource for media professionals (2023)
   - 988 Suicide & Crisis Lifeline; Samaritans; Lifeline Australia
@@ -16,7 +17,7 @@ Call local emergency services. Stay with the person, remove access to means if s
 ## Emergency and crisis numbers (verify — numbers can change)
 | Country | Emergency | Crisis line |
 |---------|-----------|-------------|
-| Pakistan | 1122 (Rescue, provincial), 15 (police), 115 (Edhi ambulance) | See findahelpline.com for current services |
+| Pakistan | 1122 (Rescue, provincial), 15 (police), 115 (Edhi ambulance) | Umang **0311-7786264** (non-government; not confirmed with the operator) — see findahelpline.com for current services |
 | United States | 911 | **988** Suicide & Crisis Lifeline (call or text) |
 | Canada | 911 | **988** (call or text) |
 | United Kingdom | 999 or 112 | Samaritans **116 123** |

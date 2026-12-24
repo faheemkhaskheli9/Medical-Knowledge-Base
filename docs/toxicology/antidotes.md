@@ -1,9 +1,11 @@
 ---
 title: Poisoning and Antidotes
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
+reviewed_by: pending clinical review
 sources:
   - Goldfrank's Toxicologic Emergencies
   - WHO Model List of Essential Medicines (antidotes section)
+  - FDA Update on the Safety of Andexxa (2025)
   - TOXBASE / national poison center guidance
 region: global
 ---
@@ -20,7 +22,7 @@ region: global
 | Benzodiazepines | Flumazenil | Not routine: may precipitate seizures in dependence or with pro-convulsant co-ingestion |
 | Warfarin / vitamin K antagonists | Vitamin K; 4-factor PCC for major bleeding | |
 | Dabigatran | Idarucizumab | |
-| Apixaban, rivaroxaban | Andexanet alfa or 4-factor PCC | Availability varies |
+| Apixaban, rivaroxaban, edoxaban | 4-factor PCC; supportive care | Andexanet alfa (Andexxa): **US sales ended 22 December 2025** — FDA judged that its thrombosis risk outweighs benefit. Elsewhere, only per current local product information |
 | Heparin | Protamine sulfate | Partial reversal of LMWH |
 | Digoxin | Digoxin-specific antibody fragments (Fab) | |
 | Organophosphates / carbamates | Atropine + pralidoxime | Decontaminate; protect staff |
