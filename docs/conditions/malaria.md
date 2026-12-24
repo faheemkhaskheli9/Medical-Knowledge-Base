@@ -3,8 +3,8 @@ title: Malaria
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
-  - CDC malaria clinical guidance, treatment tables and algorithm (2026; read through search summaries, December 2026)
-  - WHO guidelines for malaria, 13 August 2025 and 10 September 2026 editions (search summaries only)
+  - CDC malaria clinical guidance, treatment tables, severe malaria page and algorithm (17 August 2026; accessed December 2026)
+  - WHO guidelines for malaria, 10 September 2026, treatment recommendations (accessed December 2026)
   - FDA Coartem, Artesunate for Injection, Malarone, chloroquine phosphate, primaquine phosphate and Krintafel labeling (openFDA; accessed December 2026)
 region: US (CDC and FDA); WHO and national guidance differ and must be checked locally
 ---
@@ -13,7 +13,7 @@ region: US (CDC and FDA); WHO and national guidance differ and must be checked l
 
 **ICD-10:** B50–B54
 
-**Source limits:** the CDC and WHO documents could not be opened in full for this page; those points come from search summaries. Doses marked (label) were read in the FDA label. Verify against the live [CDC treatment tables](https://www.cdc.gov/malaria/hcp/clinical-guidance/appendix-a-treatment-tables.html) or the [WHO guideline](https://www.who.int/publications/i/item/guidelines-for-malaria) before treating. Points without a named source are general background that was not source-checked.
+**Sources:** CDC and WHO treatment recommendations and the FDA labels were read directly. The rest of the WHO guideline (almost 500 pages) was not. Verify against the live [CDC treatment tables](https://www.cdc.gov/malaria/hcp/clinical-guidance/appendix-a-treatment-tables.html) or the [WHO guideline](https://www.who.int/publications/i/item/guidelines-for-malaria) before treating. Points without a named source are general background that was not source-checked.
 
 ## Definition
 Infection of red blood cells by *Plasmodium* parasites, spread by *Anopheles* mosquitoes. *P. falciparum* can kill quickly. *P. vivax* and *P. ovale* can relapse from dormant liver forms (hypnozoites).
@@ -27,15 +27,18 @@ Infection of red blood cells by *Plasmodium* parasites, spread by *Anopheles* mo
 ## Red flags / when to refer
 **Fever after travel to, or living in, a malaria area → emergency assessment today.**
 
-**Severe malaria (any one, CDC):** impaired consciousness or coma, seizures, severe anaemia, acute kidney injury, acute respiratory distress, shock, disseminated intravascular coagulation, acidosis, jaundice with another severe sign, or **parasite density of 5% or more**. Needs intensive care and immediate IV treatment. See [red flags](../guidelines/red-flags.md) and [sepsis](sepsis.md). Also consider [typhoid](typhoid.md) and [dengue](dengue.md).
+**Severe malaria (any one, CDC):** impaired consciousness or coma, prostration, seizures, severe anaemia (haemoglobin below 7 g/dL), hypoglycaemia, acute kidney injury, acute respiratory distress, shock, abnormal bleeding or disseminated intravascular coagulation, acidosis, jaundice with another severe sign, or **parasite density of 5% or more**. Needs intensive care and immediate IV treatment. See [red flags](../guidelines/red-flags.md) and [sepsis](sepsis.md). Also consider [typhoid](typhoid.md) and [dengue](dengue.md).
 
 ## Management
 
 ### Severe malaria, any species
 - **IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then once daily** until oral treatment is tolerated (label). Give as a slow bolus over 1–2 minutes, **not** as a continuous infusion.
-- CDC uses 2.4 mg/kg for children under 20 kg too. **WHO dosing for young children differs — check the current WHO table.**
+- **Children under 20 kg: sources differ.** CDC and the FDA label use 2.4 mg/kg; **WHO uses 3 mg/kg per dose**. Follow national guidance.
+- CDC: maximum 7 days of IV artesunate in total. WHO: at least 24 hours, then 3 days of an artemisinin-based combination.
 - **Always follow with a full oral course** once parasite density is 1% or less and the patient can swallow.
-- If IV artesunate is delayed, start an effective oral drug while obtaining it (CDC).
+- Start the oral course 8–24 hours after the last IV dose (CDC). Artemether–lumefantrine for *P. falciparum* is 5 days.
+- If IV artesunate is delayed, start an effective oral drug while obtaining it, preferably artemether–lumefantrine (CDC).
+- **Before transfer where IV treatment is not possible (WHO):** one IM dose of artesunate. If no injection is available, children under 6 years: one rectal dose of 10 mg/kg. Refer at once.
 - **Check for haemolytic anaemia for 4 weeks afterwards**; it can start 7 days or more after treatment begins (label).
 
 ### Uncomplicated *P. falciparum* or unknown species
@@ -47,18 +50,22 @@ Infection of red blood cells by *Plasmodium* parasites, spread by *Anopheles* mo
 Artemether–lumefantrine tablets per dose in children (label): 5 to under 15 kg, 1; 15 to under 25 kg, 2; 25 to under 35 kg, 3.
 
 - Do not use the same drug for treatment that failed as prophylaxis.
-- CDC's algorithm admits patients and repeats blood smears daily.
-- WHO lists several artemisinin-based combinations; follow the national first choice.
+- CDC order of choice: artemether–lumefantrine, atovaquone–proguanil, quinine plus doxycycline (or clindamycin), then mefloquine only if nothing else is possible.
+- CDC admits patients with *P. falciparum*, *P. knowlesi* or unknown species and repeats blood smears daily.
+- WHO accepts these combinations: artemether–lumefantrine, artesunate–amodiaquine, artesunate–mefloquine, dihydroartemisinin–piperaquine, artesunate plus sulfadoxine–pyrimethamine, artesunate–pyronaridine. Follow the national first choice.
+- WHO, low-transmission areas: add one dose of primaquine 0.25 mg/kg to reduce spread; no G6PD test needed for this single dose. Not in pregnancy, infants under 1 month, or breastfeeding an infant under 1 month.
+
+Atovaquone–proguanil in children, once daily for 3 days (CDC): 5 to under 8 kg, 2 paediatric tablets (62.5 mg/25 mg); 8 to under 10 kg, 3 paediatric tablets; 10 to under 20 kg, 1 adult tablet; 20 to under 30 kg, 2; 30 to under 40 kg, 3; 40 kg or more, 4.
 
 ### Chloroquine-sensitive malaria
-Chloroquine phosphate, adult (label): **1 g salt (600 mg base), then 500 mg salt (300 mg base) after 6–8 hours, then 500 mg salt once daily for 2 days.** Child: 10 mg base/kg, then 5 mg base/kg at 6, 24 and 36 hours, never above the adult dose. **Always state salt or base.** Do not use where chloroquine resistance occurs; it is widespread in *P. falciparum*.
+Chloroquine phosphate, adult (label): **1 g salt (600 mg base), then 500 mg salt (300 mg base) after 6–8 hours, then 500 mg salt once daily for 2 days.** Child: 10 mg base/kg, then 5 mg base/kg at 6, 24 and 36 hours (label), never above the adult dose. **CDC times the last three doses at 6, 24 and 48 hours** for adults and children. **Always state salt or base.** Do not use where chloroquine resistance occurs; it is widespread in *P. falciparum*. CDC accepts chloroquine for *P. vivax* and *P. ovale* except from Papua New Guinea or Indonesia. If artemether–lumefantrine is used for these species, CDC advises 3 days, not 5.
 
 ### Preventing relapse (*P. vivax*, *P. ovale*)
 **Test G6PD first, every time** — these drugs can cause severe haemolysis.
 
 | Drug | Adult dose | Key limits |
 |---|---|---|
-| Primaquine | **CDC: 30 mg base daily for 14 days** (total 6 mg/kg if 70 kg or more). FDA label: 15 mg base daily for 14 days | Contraindicated in severe G6PD deficiency and pregnancy |
+| Primaquine | **CDC: 30 mg base daily for 14 days** (total 6 mg/kg if 70 kg or more). FDA label: 15 mg base daily for 14 days | Contraindicated in severe G6PD deficiency and pregnancy. WHO: 0.5 mg/kg/day for 14 days (7 mg/kg in total), or 1 mg/kg/day for 7 days only if G6PD activity is 70% or more. Child (CDC): 0.5 mg base/kg daily for 14 days |
 | Tafenoquine (Krintafel) | 300 mg once, age 16 and over (label) | Only with chloroquine treatment (CDC also accepts hydroxychloroquine). Contraindicated if G6PD is deficient or unknown. Not in pregnancy or with a history of psychotic disorder |
 
 ## Drug cautions
@@ -77,7 +84,7 @@ Bed nets, repellent, covering skin, and prophylaxis chosen for the destination:
 Vaccines (RTS,S and R21) are for children in endemic areas — see [vaccination](../vaccination/vaccination.md).
 
 ## Special populations
-- **Pregnancy:** malaria is dangerous for mother and baby; do not delay treatment of severe disease. CDC's table lists artemether–lumefantrine for all trimesters. CDC does not recommend atovaquone–proguanil, doxycycline, primaquine or tafenoquine. After vivax or ovale, CDC advises weekly chloroquine (300 mg base) until delivery, then relapse prevention.
+- **Pregnancy:** malaria is dangerous for mother and baby; do not delay treatment of severe disease. CDC and WHO both use artemether–lumefantrine, including in the first trimester. CDC does not recommend atovaquone–proguanil, doxycycline, primaquine or tafenoquine. After vivax or ovale, CDC advises weekly chloroquine (300 mg base) until delivery, then relapse prevention.
 - **Breastfeeding:** primaquine and tafenoquine are contraindicated if the infant is G6PD deficient or untested.
 - **Children:** dose by weight. See [paediatrics](../special-populations/pediatrics.md).
 

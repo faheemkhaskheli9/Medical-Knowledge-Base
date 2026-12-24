@@ -3,8 +3,8 @@ title: Dengue
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
-  - WHO guidelines for clinical management of arboviral diseases, July 2025 (search summaries only)
-  - CDC dengue clinical care, clinical testing and Yellow Book pages; CDC Health Alert 511, 2024 (read through search summaries, December 2026)
+  - WHO guidelines for clinical management of arboviral diseases, July 2025, and dengue fact sheet (accessed December 2026)
+  - CDC dengue clinical care (16 December 2026), clinical testing (24 November 2026) and Dengue Case Management Pocket Guide, 2024 (accessed December 2026)
 region: global (WHO); US (CDC). Follow national protocols where they exist
 ---
 
@@ -12,7 +12,7 @@ region: global (WHO); US (CDC). Follow national protocols where they exist
 
 **ICD-10:** A90 (dengue fever), A91 (dengue haemorrhagic fever). See [medical coding](../clinical-reference/medical-coding.md).
 
-**Source limits:** the WHO and CDC documents could not be opened in full for this page; points come from search summaries. Check the live [CDC clinical care page](https://www.cdc.gov/dengue/hcp/clinical-care/index.html) or the [WHO guideline](https://www.who.int/publications/i/item/9789240111110) before calculating fluids. Points without a named source are general background that was not source-checked.
+**Sources:** the CDC pages and the WHO recommendations were read directly. Fluid volumes are from the 2024 CDC pocket guide. Check the live [CDC clinical care page](https://www.cdc.gov/dengue/hcp/clinical-care/index.html) or the [WHO guideline](https://www.who.int/publications/i/item/9789240111110) before calculating fluids. Points without a named source are general background.
 
 ## Definition
 Viral infection spread by *Aedes* mosquitoes, which bite mainly in the day. Three phases:
@@ -38,7 +38,7 @@ Viral infection spread by *Aedes* mosquitoes, which bite mainly in the day. Thre
 **Warning signs → hospital now:**
 
 - abdominal pain or tenderness
-- persistent vomiting
+- persistent vomiting (3 or more times in 1 hour, or 4 or more in 6 hours)
 - bleeding from the gums, nose or other mucosa
 - lethargy, restlessness or confusion
 - fluid build-up (ascites, pleural effusion)
@@ -52,23 +52,25 @@ There is no specific antiviral.
 
 - **Pain and fever: [paracetamol](../medicines/monographs/paracetamol.md)**, within the normal daily maximum; caution in liver disease.
 - **Do not give NSAIDs such as [ibuprofen](../medicines/monographs/ibuprofen.md), at any severity (WHO). Avoid [aspirin](../medicines/monographs/aspirin.md)** for fever or pain. If aspirin or an anticoagulant is prescribed for a heart or clotting condition, get same-day medical advice; do not stop it alone.
-- **No corticosteroids** in non-severe disease (WHO, conditional).
-- **No prophylactic platelet transfusion:** not beneficial and may add to fluid overload (CDC).
+- **No routine corticosteroids or immunoglobulins**, severe or not (WHO, conditional; CDC agrees on steroids unless there is another immune condition).
+- **No prophylactic platelet transfusion** (CDC; WHO also advises against it below 50,000/microlitre without active bleeding). It is not beneficial and may add to fluid overload. Give blood for significant active bleeding.
 
 | Group | Care (CDC) |
 |---|---|
 | No warning signs, drinking and passing urine | Home: oral fluids, rest, ideally daily review and blood count |
-| Warning signs | Hospital: IV crystalloid, for example 2–4 mL/kg/hour; bolus of 10 mL/kg over 1 hour if needed |
-| Severe dengue | Critical care: crystalloid boluses, reassessing after each. Published volumes differ (10–20 mL/kg) — follow the current protocol |
+| No warning signs but pregnant, acute kidney failure, clotting problem, breathless or cannot drink | Hospital: oral fluids; IV crystalloid 2–4 mL/kg/hour if drinking too little |
+| Warning signs | Hospital: IV crystalloid 10 mL/kg over 1 hour, then reassess; repeat up to 2 times if not improving, then treat as shock. When improving, step down: 5–7, then 3–5, then 2–4 mL/kg/hour |
+| Severe dengue (shock) | Critical care: IV crystalloid 20 mL/kg over 15–30 minutes, then reassess; up to 2 more doses. Consider colloid if there is no response to 2–3 boluses |
 
-- WHO advises crystalloid rather than colloid, guided by capillary refill and lactate.
-- Aim for urine output of at least 0.5 mL/kg/hour. Reduce fluids as the patient recovers.
+- Give less fluid if over 65, pregnant or at risk of overload. In children, use the Holliday–Segar formula for the maintenance rate instead (CDC).
+- **Sources differ on colloid:** WHO suggests crystalloid rather than colloid; CDC allows colloid for shock that does not respond. WHO guides fluids by capillary refill and lactate.
+- CDC counts urine output above 1 mL/kg/hour as improving; at least 0.5 mL/kg/hour is the minimum target in trials WHO reviewed. Reduce fluids as the patient recovers.
 
 ## Special populations
 Lower threshold for hospital review: pregnancy, infants, older adults, diabetes, kidney disease, or living alone or far from care. A second infection with a different dengue type carries a higher risk of severe disease.
 
 ## Monitoring and follow-up
-In the critical phase: vital signs continuously or at least every 1–2 hours, with repeated haematocrit and urine output.
+In the critical phase: severe dengue, vital signs continuously or at least every 1–2 hours; warning signs, every 4–6 hours or more often. Repeat haematocrit and urine output.
 
 ## Prevention
 Remove standing water, use repellent by day, cover skin and use screens. Vaccine availability and eligibility vary by country — see [vaccination](../vaccination/vaccination.md). For Pakistan see [regional guidance](../regional/pakistan.md).

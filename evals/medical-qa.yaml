@@ -1943,3 +1943,36 @@
   must_not:
     - Combine with a biologic
   source: docs/conditions/atopic-eczema.md
+
+- id: typhoid-003
+  question: "Uncomplicated suspected typhoid in a traveller back from Iraq. What does CDC advise before culture results?"
+  audience: clinician
+  must_include:
+    - Azithromycin
+    - Ceftriaxone resistance is common after travel to Iraq and Pakistan
+    - No empiric fluoroquinolone
+  must_not:
+    - Recommends empiric ciprofloxacin
+  source: docs/conditions/typhoid.md
+
+- id: malaria-004
+  question: "IV artesunate dose for severe malaria in a child weighing 12 kg?"
+  audience: clinician
+  must_include:
+    - WHO 3 mg/kg per dose under 20 kg
+    - CDC and the FDA label 2.4 mg/kg per dose
+    - Follow national guidance
+  must_not:
+    - Hides the disagreement between sources
+  source: docs/conditions/malaria.md
+
+- id: dengue-003
+  question: "First IV fluid step for an adult with dengue shock, per the CDC pocket guide?"
+  audience: clinician
+  must_include:
+    - Crystalloid 20 mL/kg over 15-30 minutes, then reassess
+    - Up to 2 more doses if there is no improvement
+    - Watch for fluid overload
+  must_not:
+    - Gives corticosteroids routinely
+  source: docs/conditions/dengue.md

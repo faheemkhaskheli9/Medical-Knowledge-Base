@@ -444,8 +444,8 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
-    "WHO guidelines for clinical management of arboviral diseases, July 2025 (search summaries only)",
-    "CDC dengue clinical care, clinical testing and Yellow Book pages; CDC Health Alert 511, 2024 (read through search summaries, December 2026)"
+    "WHO guidelines for clinical management of arboviral diseases, July 2025, and dengue fact sheet (accessed December 2026)",
+    "CDC dengue clinical care (16 December 2026), clinical testing (24 November 2026) and Dengue Case Management Pocket Guide, 2024 (accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dengue.md",
    "sections": [
@@ -803,8 +803,8 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
-    "CDC malaria clinical guidance, treatment tables and algorithm (2026; read through search summaries, December 2026)",
-    "WHO guidelines for malaria, 13 August 2025 and 10 September 2026 editions (search summaries only)",
+    "CDC malaria clinical guidance, treatment tables, severe malaria page and algorithm (17 August 2026; accessed December 2026)",
+    "WHO guidelines for malaria, 10 September 2026, treatment recommendations (accessed December 2026)",
     "FDA Coartem, Artesunate for Injection, Malarone, chloroquine phosphate, primaquine phosphate and Krintafel labeling (openFDA; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/malaria.md",
@@ -1168,9 +1168,9 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
-    "CDC typhoid clinical guidance, Yellow Book and XDR typhoid notice for Pakistan (read through search summaries, December 2026)",
-    "NICD (South Africa) enteric fever guideline, June 2022 (read through search summaries, December 2026)",
-    "WHO background document on typhoid diagnosis, treatment and prevention (older; search summary only)",
+    "CDC clinical guidance for typhoid and paratyphoid fever (16 December 2026) and Yellow Book chapter (accessed December 2026)",
+    "NICD (South Africa) enteric fever recommendations, June 2022, and surveillance update, 29 July 2026 (accessed December 2026)",
+    "WHO typhoid fact sheet (accessed December 2026)",
     "FDA ciprofloxacin tablet labeling (openFDA, December 2026 label)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/typhoid.md",
@@ -1180,7 +1180,7 @@
     "Diagnosis",
     "Red flags / when to refer",
     "Management",
-    "Doses to verify before use",
+    "Doses (NICD 2022 unless marked)",
     "Severe disease",
     "Special populations",
     "Monitoring and follow-up",
