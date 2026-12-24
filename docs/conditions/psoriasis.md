@@ -3,6 +3,7 @@ title: Psoriasis
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA acitretin labeling (DailyMed; accessed December 2026)
   - NICE CG153 Psoriasis (accessed December 2026)
 region: global (UK NICE pathway shown; US/European differences noted)
 ---
@@ -41,7 +42,7 @@ Immune-mediated skin disease: well-defined, red or violet-toned scaly plaques. O
 Review 4 weeks after starting topical treatment (2 weeks in children); yearly if using potent steroids. Assess cardiovascular risk in severe disease and at least every 5 years; ask about mood and alcohol.
 
 ## Special populations
-- **Pregnancy:** methotrexate and acitretin are contraindicated (acitretin: avoid pregnancy for 3 years after stopping).
+- **Pregnancy:** methotrexate and acitretin are contraindicated (acitretin: avoid pregnancy for at least 3 years after stopping).
 - Severe psoriasis raises the risk of [blood clots](venous-thromboembolism.md).
 
 ## Patient information

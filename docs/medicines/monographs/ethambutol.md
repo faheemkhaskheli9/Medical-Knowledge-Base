@@ -3,6 +3,7 @@ title: Ethambutol
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Ethambutol 100 mg SmPC (emc, UK; accessed December 2026)
   - FDA ethambutol labeling (Marlex, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)
 ---
@@ -18,7 +19,7 @@ region: global (US and UK labelling differ where stated)
 | Retreatment | 25 mg/kg once daily for 60 days, then 15 mg/kg |
 | Renal impairment | Reduce or space doses by drug level |
 
-- The label does not recommend it under 13 years, but WHO and national programmes use it in younger children with vision monitoring.
+- **Children: US and UK labels differ.** US: not recommended under 13 years. UK SmPC: 25 mg/kg once daily for 60 days, then 15 mg/kg. Specialist care; only if vision can be monitored.
 - Regimens: [tuberculosis](../../conditions/tuberculosis.md).
 
 ## Contraindications
@@ -39,7 +40,7 @@ Raised urate, joint pain, rash, nausea, neuropathy.
 Generally used in active TB when needed.
 
 ## Monitoring
-Visual acuity and red–green colour vision (each eye) before starting and regularly; monthly at 25 mg/kg. Renal and liver function.
+Full eye examination before starting, each eye separately: acuity, colour vision, fields, ophthalmoscopy. Monthly at 25 mg/kg (US label). UK SmPC: routine repeat tests are not required in adults, but any visual change must be reported. Renal and liver function.
 
 ## Patient counselling points
 Test each eye with small print daily. Report changes at once.

@@ -3,6 +3,7 @@ title: Inflammatory Bowel Disease (Crohn's disease and ulcerative colitis)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - BSG 2025 IBD and colorectal surveillance guidelines (published summaries)
   - NICE NG129 Crohn's disease (accessed December 2026)
   - NICE NG130 Ulcerative colitis (accessed December 2026)
 region: global (UK NICE pathway shown; US/European differences noted)
@@ -21,7 +22,7 @@ Long-term immune-mediated gut inflammation. **Ulcerative colitis (UC):** continu
 - Follow [suspected cancer](suspected-cancer.md) criteria for rectal bleeding or bowel change.
 
 ## Red flags / when to refer
-**Acute severe UC — admit the same day:** ≥ 6 bloody stools daily with any of fever, pulse > 90/min, anaemia or raised inflammatory markers. Also severe abdominal pain or distension (toxic megacolon, perforation), obstruction, or perianal abscess.
+**Acute severe UC — admit the same day:** ≥ 6 bloody stools daily with any of fever, pulse > 90/min, anaemia or raised inflammatory markers (Truelove–Witts criteria; from general knowledge, verify). Also severe abdominal pain or distension (toxic megacolon, perforation), obstruction, or perianal abscess.
 
 ## Management
 **Ulcerative colitis, mild to moderate (NG130)**
@@ -46,7 +47,8 @@ Long-term immune-mediated gut inflammation. **Ulcerative colitis (UC):** continu
 
 ## Monitoring and follow-up
 - Symptoms, calprotectin, FBC, renal and liver function, iron, B12, vitamin D, bone health.
-- Colonoscopic cancer surveillance by risk, usually starting 8–10 years after onset.
+- Colonoscopic cancer surveillance every 1–3 years depending on risk (BSG 2025); check the guideline for when to start.
+- Any hospital admission: clot-prevention medicine unless contraindicated (BSG 2025).
 - Neutropenia can occur on azathioprine even with normal TPMT.
 
 ## Special populations

@@ -3,6 +3,7 @@ title: HIV
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - CDC 2025 post-exposure prophylaxis guideline and BHIVA/BASHH/BIA 2020 testing guideline (published summaries)
   - NICE NG60 HIV testing (accessed December 2026)
   - FDA Tivicay and Biktarvy labeling (DailyMed; accessed December 2026)
   - DHHS adult and adolescent antiretroviral guidelines, 2026 updates (published summaries)
@@ -18,13 +19,13 @@ region: global (UK NICE pathway shown; US/European differences noted)
 Virus that destroys CD4 immune cells. Treatment gives near-normal life expectancy. **Undetectable = untransmittable (U=U):** people with a sustained undetectable viral load do not pass HIV on through sex.
 
 ## Diagnosis
-- Fourth-generation antigen/antibody test; confirm any reactive result, including rapid and home tests. Repeat after the **window period** (commonly 45 days for a laboratory fourth-generation test, 90 days for rapid or self-tests).
+- Fourth-generation antigen/antibody test; confirm any reactive result, including rapid and home tests. Repeat after the **window period** (45 days for a laboratory fourth-generation test, BHIVA 2020; longer for rapid and self-tests — follow the kit leaflet).
 - **Suspected acute HIV** (fever, sore throat, rash, swollen glands 2–4 weeks after exposure): add HIV RNA.
 - **Offer a test with:** any STI, TB, hepatitis B or C, unexplained weight loss, recurrent infections, oral thrush, shingles when young, lymphoma, pregnancy.
 - At diagnosis: CD4, viral load, resistance test, **hepatitis B** and C, TB, STI, renal and liver function.
 
 ## Red flags / when to refer
-- **Exposure within the last 72 hours → emergency post-exposure prophylaxis (PEP), as soon as possible.**
+- **Exposure within the last 72 hours → emergency post-exposure prophylaxis (PEP), as soon as possible, ideally within 24 hours.** Course: 28 days. Do not wait for blood results before the first dose (CDC 2025).
 - Breathlessness, severe headache, confusion, seizures, visual loss, or fever with low CD4 → same-day hospital care.
 - New symptoms weeks after starting treatment: possible immune reconstitution syndrome.
 

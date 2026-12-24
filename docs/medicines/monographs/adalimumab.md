@@ -3,6 +3,7 @@ title: Adalimumab
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Humira SmPC (emc, UK; accessed December 2026)
   - FDA Humira labeling (AbbVie, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)
 ---
@@ -24,7 +25,7 @@ region: global (US and UK labelling differ where stated)
 Ulcerative colitis: stop if no remission by week 8 (US label). Children: weight-based.
 
 ## Contraindications
-None in the US label. UK/EU: active TB or other severe infection; moderate to severe heart failure.
+None in the US label. UK/EU: active TB or other severe infection; moderate to severe heart failure (NYHA III/IV).
 
 ## Warnings / boxed warnings
 - **Boxed: serious infections** — TB, invasive fungal, bacterial. **Test for latent TB before and during**; treat first. Do not start during active infection.
@@ -38,7 +39,7 @@ Other biologics (anakinra, abatacept) — do not combine. **No live vaccines.**
 Injection-site reactions, upper respiratory infections, headache, rash.
 
 ## Pregnancy / lactation
-Specialist decision. Tell the baby's team: live vaccines (e.g. BCG, rotavirus) may need delaying after exposure late in pregnancy.
+Specialist decision. Tell the baby's team: no live vaccines (e.g. BCG) for the baby until 5 months after the last dose in pregnancy (UK SmPC).
 
 ## Monitoring
 TB, hepatitis B and C, HIV before; FBC and liver function; skin checks.

@@ -35,7 +35,7 @@ Progressive loss of dopamine-producing cells causing slow movement (bradykinesia
 
 - Do not use ergot-derived agonists first line. No anticholinergics for people with dyskinesia or motor fluctuations.
 - **Impulse control disorders** (gambling, sex, eating, shopping): warn the person and family, ask at every review; highest risk with dopamine agonists. Reduce agonists gradually with specialist advice.
-- **Avoid dopamine blockers:** haloperidol, olanzapine, metoclopramide, prochlorperazine. For nausea, domperidone is often used where available (heart-rhythm risk).
+- **Avoid dopamine blockers:** haloperidol, olanzapine, metoclopramide, prochlorperazine. For nausea, ask a specialist; domperidone is used in some countries but has a heart-rhythm risk (not verified against a label here).
 - **Hallucinations:** look for illness, reduce causative medicines with specialist advice. If needed, quetiapine (off-label, no cognitive impairment), then clozapine with blood monitoring. **Not olanzapine.**
 - Low blood pressure on standing: review medicines, then consider midodrine.
 - Dementia: a cholinesterase inhibitor ([dementia](dementia.md)).

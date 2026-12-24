@@ -3,6 +3,7 @@ title: Type 1 Diabetes (adults)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - ADA hypoglycaemia materials 2025 and JBDS DKA criteria (published summaries)
   - NICE NG17 Type 1 diabetes in adults (accessed December 2026)
   - NHS insulin detemir discontinuation alert (as cited in NG17)
 region: global (UK NICE pathway shown; US/European differences noted)
@@ -43,8 +44,8 @@ Autoimmune loss of insulin-producing cells. Insulin is needed for life. Can star
 - **US difference:** ADA commonly uses HbA1c < 7% (53 mmol/mol) for many adults.
 - Offer **continuous glucose monitoring** to everyone; keep finger-prick strips for checks.
 
-**Hypoglycaemia** (< 4 mmol/L, 72 mg/dL, when on insulin)
-- Can swallow: fast-acting glucose 15–20 g, recheck in 10–15 minutes, repeat, then a longer-acting carbohydrate.
+**Hypoglycaemia** (ADA: < 70 mg/dL, 3.9 mmol/L; UK commonly < 4 mmol/L)
+- Can swallow: fast-acting glucose about 15 g (UK commonly 15–20 g), recheck in 15 minutes, repeat if still low, then a longer-acting carbohydrate.
 - **Drowsy or unconscious: nothing by mouth.** Glucagon if available; call emergency services.
 
 **Sick-day rules:** **never stop basal insulin**, even if not eating. Check glucose and ketones often, drink fluids, get help for vomiting or raised ketones.

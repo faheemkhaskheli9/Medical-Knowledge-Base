@@ -3,6 +3,7 @@ title: Rheumatoid Arthritis
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Arava labeling (DailyMed; accessed December 2026)
   - NICE NG100 Rheumatoid arthritis in adults (accessed December 2026)
   - MHRA Drug Safety Update, JAK inhibitors (published summary)
   - FDA Rinvoq labeling (DailyMed; accessed December 2026)
@@ -52,7 +53,7 @@ Autoimmune inflammation of joints, typically symmetrical small joints, causing d
 - Check cardiovascular risk, bone density and mood.
 
 ## Special populations
-- **Pregnancy:** stop methotrexate and leflunomide before conception (leflunomide needs washout). Hydroxychloroquine and sulfasalazine are generally compatible.
+- **Pregnancy:** stop methotrexate and leflunomide before conception (leflunomide needs an accelerated elimination procedure). Hydroxychloroquine and sulfasalazine are generally compatible.
 - **Before biologics or JAK inhibitors:** screen for [tuberculosis](tuberculosis.md), [hepatitis B](hepatitis-b.md) and C; update vaccines. **No live vaccines** during treatment.
 
 ## Patient information

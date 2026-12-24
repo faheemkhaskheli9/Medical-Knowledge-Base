@@ -3,6 +3,7 @@ title: Azathioprine
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - NHS Specialist Pharmacy Service, azathioprine monitoring (published summary)
   - FDA Imuran labeling (DailyMed; September 2026 version)
   - NICE NG129 Crohn's disease; NG130 Ulcerative colitis (accessed December 2026)
 region: global (US and UK labelling differ where stated)
@@ -16,7 +17,7 @@ region: global (US and UK labelling differ where stated)
 | Use | Dose |
 |---|---|
 | Rheumatoid arthritis (US label) | Start about 1 mg/kg/day (50–100 mg); increase by 0.5 mg/kg/day from weeks 6–8, then every 4 weeks; maximum 2.5 mg/kg/day |
-| Inflammatory bowel disease (off-label) | Commonly 2–2.5 mg/kg/day; specialist |
+| Inflammatory bowel disease (off-label) | Commonly 2–2.5 mg/kg/day with normal TPMT, about 1 mg/kg/day if low (UK summaries); specialist |
 | Kidney transplant | Specialist protocol |
 
 - **Test TPMT (and NUDT15 where available) before starting.** Absent activity: use another drug. Intermediate: reduce the dose. NUDT15 deficiency is more common in East Asian people.
@@ -44,7 +45,7 @@ Hypersensitivity to azathioprine or mercaptopurine; rheumatoid arthritis in preg
 Nausea, flu-like illness, hair loss, raised liver enzymes.
 
 ## Pregnancy / lactation
-US label advises avoiding where possible. In inflammatory bowel disease and transplant it is often continued by specialists.
+US label advises avoiding where possible. In inflammatory bowel disease and transplant it is often continued by specialists. MHRA (May 2025): report itching in pregnancy at once — thiopurines can cause cholestasis.
 
 ## Monitoring
 US label FBC: weekly for the first month, twice monthly for months 2–3, then monthly. Local schedules differ. Also liver and renal function.

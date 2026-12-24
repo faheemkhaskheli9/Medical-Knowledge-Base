@@ -3,6 +3,7 @@ title: Levodopa with carbidopa (co-careldopa) or benserazide
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Madopar CR SmPC (emc, UK; accessed December 2026)
   - FDA Sinemet labeling (DailyMed; accessed December 2026)
   - NICE NG71 Parkinson's disease in adults (accessed December 2026)
 region: global (US and UK labelling differ where stated)
@@ -22,7 +23,7 @@ region: global (US and UK labelling differ where stated)
 
 - At least 70–100 mg carbidopa daily is needed to limit nausea.
 - Many clinicians start lower and increase more slowly, especially in older adults.
-- **Strengths are written differently:** US 25/100 = carbidopa/levodopa; UK co-careldopa 25/100 is the same. Modified-release products are not interchangeable dose for dose.
+- **Strengths are written differently:** US 25/100 = carbidopa/levodopa; UK co-careldopa 25/100 is the same. Modified-release products are less well absorbed and not interchangeable dose for dose (UK SmPC).
 
 ## Contraindications
 Non-selective MAO inhibitors (stop ≥ 2 weeks before); narrow-angle glaucoma; hypersensitivity.

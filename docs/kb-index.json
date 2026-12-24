@@ -598,6 +598,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "CDC 2025 post-exposure prophylaxis guideline and BHIVA/BASHH/BIA 2020 testing guideline (published summaries)",
     "NICE NG60 HIV testing (accessed December 2026)",
     "FDA Tivicay and Biktarvy labeling (DailyMed; accessed December 2026)",
     "DHHS adult and adolescent antiretroviral guidelines, 2026 updates (published summaries)",
@@ -675,6 +676,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "BSG 2025 IBD and colorectal surveillance guidelines (published summaries)",
     "NICE NG129 Crohn's disease (accessed December 2026)",
     "NICE NG130 Ulcerative colitis (accessed December 2026)"
    ],
@@ -775,6 +777,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA acitretin labeling (DailyMed; accessed December 2026)",
     "NICE CG153 Psoriasis (accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/psoriasis.md",
@@ -799,6 +802,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Arava labeling (DailyMed; accessed December 2026)",
     "NICE NG100 Rheumatoid arthritis in adults (accessed December 2026)",
     "MHRA Drug Safety Update, JAK inhibitors (published summary)",
     "FDA Rinvoq labeling (DailyMed; accessed December 2026)",
@@ -952,6 +956,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "ADA hypoglycaemia materials 2025 and JBDS DKA criteria (published summaries)",
     "NICE NG17 Type 1 diabetes in adults (accessed December 2026)",
     "NHS insulin detemir discontinuation alert (as cited in NG17)"
    ],
@@ -1372,6 +1377,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Humira SmPC (emc, UK; accessed December 2026)",
     "FDA Humira labeling (AbbVie, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/adalimumab.md",
@@ -1660,6 +1666,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "NHS Specialist Pharmacy Service, azathioprine monitoring (published summary)",
     "FDA Imuran labeling (DailyMed; September 2026 version)",
     "NICE NG129 Crohn's disease; NG130 Ulcerative colitis (accessed December 2026)"
    ],
@@ -2368,6 +2375,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Tivicay SmPC (emc, UK) and FDA Dovato labeling (accessed December 2026)",
     "FDA Tivicay labeling (ViiV, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/dolutegravir.md",
@@ -2525,6 +2533,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Ethambutol 100 mg SmPC (emc, UK; accessed December 2026)",
     "FDA ethambutol labeling (Marlex, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ethambutol.md",
@@ -3144,6 +3153,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Madopar CR SmPC (emc, UK; accessed December 2026)",
     "FDA Sinemet labeling (DailyMed; accessed December 2026)",
     "NICE NG71 Parkinson's disease in adults (accessed December 2026)"
    ],
@@ -3273,6 +3283,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Octasa SmPC (emc, UK; accessed December 2026)",
     "FDA Lialda labeling (DailyMed; accessed December 2026)",
     "NICE NG130 Ulcerative colitis (accessed December 2026)"
    ],
@@ -4264,6 +4275,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Vemlidy labeling (DailyMed; accessed December 2026)",
     "FDA Viread labeling (Gilead, DailyMed; accessed December 2026)",
     "NICE CG165 Hepatitis B - chronic"
    ],

@@ -3,6 +3,7 @@ title: Tenofovir disoproxil (and alafenamide)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Vemlidy labeling (DailyMed; accessed December 2026)
   - FDA Viread labeling (Gilead, DailyMed; accessed December 2026)
   - NICE CG165 Hepatitis B - chronic
 region: global (US and UK labelling differ where stated)
@@ -24,7 +25,7 @@ region: global (US and UK labelling differ where stated)
 | Haemodialysis | 300 mg every 7 days, or after about 12 h of dialysis |
 
 - UK/EU label strength is 245 mg tenofovir disoproxil, equal to 300 mg of the fumarate salt.
-- **TAF is 25 mg once daily — not interchangeable** milligram for milligram with TDF.
+- **TAF (Vemlidy) is 25 mg once daily with food — not interchangeable** milligram for milligram with TDF. Not recommended with rifampicin, rifabutin, rifapentine or St John's wort, or if creatinine clearance < 15 mL/min without haemodialysis.
 
 ## Contraindications
 None in the US label. Hypersensitivity.

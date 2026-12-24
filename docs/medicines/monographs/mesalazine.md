@@ -3,6 +3,7 @@ title: Mesalazine (mesalamine)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Octasa SmPC (emc, UK; accessed December 2026)
   - FDA Lialda labeling (DailyMed; accessed December 2026)
   - NICE NG130 Ulcerative colitis (accessed December 2026)
 region: global (US and UK labelling differ where stated)
@@ -41,7 +42,7 @@ Headache, nausea, abdominal pain, wind.
 Generally continued in pregnancy and breastfeeding.
 
 ## Monitoring
-Renal function before starting, at about 3 months, then yearly (more often at first in many local protocols). FBC if bruising, fever or sore throat.
+Renal function before and periodically during treatment (US label). UK SmPC guide: FBC, liver tests, creatinine and urine dipstick before; at 14 days; 2–3 more times at 4-week intervals; then every 3 months. Test at once for bruising, fever or sore throat. UK SmPC (Octasa): do not use in renal impairment.
 
 ## Patient counselling points
 Continue when well. Report chest pain or breathlessness at once. See [inflammatory bowel disease](../../conditions/inflammatory-bowel-disease.md).
