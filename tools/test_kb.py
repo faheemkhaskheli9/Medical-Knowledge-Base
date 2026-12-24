@@ -49,6 +49,10 @@ class SearchTests(unittest.TestCase):
         with self.assertRaises(kb.KBError):
             BASE.search("what is the")
 
+    def test_generic_words_do_not_outrank_the_drug(self):
+        self.assertEqual(self.first("epipen dose child"), "epinephrine.md")
+        self.assertEqual(self.first("tb treatment"), "tuberculosis.md")
+
 
 class GetTests(unittest.TestCase):
     def test_lookup_forms(self):

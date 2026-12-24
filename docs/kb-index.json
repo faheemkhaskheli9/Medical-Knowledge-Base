@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 149,
+ "page_count": 166,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -173,6 +173,31 @@
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/unsafe-abbreviations.md",
    "sections": []
+  },
+  {
+   "path": "docs/conditions/acute-coronary-syndrome.md",
+   "title": "Acute Coronary Syndrome (heart attack, unstable angina)",
+   "topics": [
+    "Heart attack, acute coronary syndrome (ACS), STEMI, NSTEMI, unstable angina, dual antiplatelets"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG185 Acute coronary syndromes (accessed December 2026)",
+    "ACC/AHA/ACEP/NAEMSP/SCAI 2025 Acute Coronary Syndromes Guideline (published summaries only)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-coronary-syndrome.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
   },
   {
    "path": "docs/conditions/asthma.md",
@@ -360,6 +385,55 @@
    ]
   },
   {
+   "path": "docs/conditions/epilepsy.md",
+   "title": "Epilepsy and Seizures",
+   "topics": [
+    "Epilepsy, seizures, fits, status epilepticus"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG217 Epilepsies in children, young people and adults (accessed December 2026)",
+    "MHRA valproate and topiramate safety measures (as cited in NG217)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/epilepsy.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG217)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/gout.md",
+   "title": "Gout",
+   "topics": [
+    "Gout, uric acid, urate target"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG219 Gout (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/gout.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG219)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/heart-failure.md",
    "title": "Heart Failure (chronic)",
    "topics": [
@@ -378,6 +452,56 @@
    "sections": [
     "Definition",
     "Diagnosis (NG106)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/hepatitis-b.md",
+   "title": "Hepatitis B (chronic)",
+   "topics": [
+    "Hepatitis B (HBV), HBsAg, antiviral eligibility, reactivation"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG165 Hepatitis B - chronic (accessed December 2026)",
+    "WHO Guidelines for chronic hepatitis B, March 2024 (executive summary and published commentaries)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-b.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/hepatitis-c.md",
+   "title": "Hepatitis C",
+   "topics": [
+    "Hepatitis C (HCV), direct-acting antivirals, cure"
+   ],
+   "folder": "conditions",
+   "region": "global (WHO approach shown; follow national programme)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO hepatitis C guidelines 2018 and 2022 updates (published summaries)",
+    "WHO EMRO - Prime Minister's Hepatitis C Elimination Programme, Pakistan (May 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-c.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
     "Red flags / when to refer",
     "Management",
     "Monitoring and follow-up",
@@ -436,6 +560,104 @@
    ]
   },
   {
+   "path": "docs/conditions/migraine.md",
+   "title": "Migraine and Other Headaches",
+   "topics": [
+    "Migraine, headache types, cluster, medication-overuse headache"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG150 Headaches in over 12s (updated 2025; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/migraine.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (CG150)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/osteoporosis.md",
+   "title": "Osteoporosis and Fragility Fracture",
+   "topics": [
+    "Osteoporosis, fragility fracture, FRAX, DXA"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG259 Osteoporosis - risk assessment (July 2026; accessed December 2026)",
+    "NOGG UK clinical guideline 2024 (published summary)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoporosis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG259)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/sepsis.md",
+   "title": "Sepsis (age 16 and over)",
+   "topics": [
+    "Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG253 Suspected sepsis in people aged 16 or over (2025, amended 2026; accessed December 2026)",
+    "Surviving Sepsis Campaign 2026 (published summary)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sepsis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/stable-angina.md",
+   "title": "Stable Angina (chronic coronary disease)",
+   "topics": [
+    "Stable angina, exertional chest pain, coronary heart disease"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG126 Stable angina (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stable-angina.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/stroke-tia.md",
    "title": "Stroke and Transient Ischaemic Attack (TIA)",
    "topics": [
@@ -457,6 +679,32 @@
     "Suspected TIA (symptoms fully resolved)",
     "Acute stroke management (hospital)",
     "Secondary prevention",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/tuberculosis.md",
+   "title": "Tuberculosis (TB)",
+   "topics": [
+    "Tuberculosis (TB), latent TB, drug-resistant TB, 2HRZE/4HR"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG33 Tuberculosis (accessed December 2026)",
+    "WHO consolidated guidelines on tuberculosis, Module 4 (4-month regimens; April 2025 drug-resistant TB update; WHO web summaries)",
+    "Pakistan National TB Control Programme strategic plan 2024-2026"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/tuberculosis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -1173,6 +1421,31 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/budesonide-formoterol.md",
+   "title": "Budesonide/formoterol (ICS/LABA inhaler)",
+   "topics": [
+    "Budesonide/formoterol (Symbicort), ICS/LABA inhaler, MART and AIR"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Symbicort labeling (AstraZeneca, DailyMed; accessed December 2026)",
+    "UK SmPC Symbicort Turbohaler 200/6 (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/budesonide-formoterol.md",
+   "sections": [
+    "Dosing (inhaled)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/bupropion.md",
    "title": "Bupropion",
    "topics": [
@@ -1783,6 +2056,32 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/epinephrine.md",
+   "title": "Epinephrine (adrenaline)",
+   "topics": [
+    "Epinephrine/adrenaline (EpiPen), anaphylaxis dosing"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA EpiPen / EpiPen Jr labeling (Viatris, DailyMed; accessed December 2026)",
+    "UK SmPC Adrenaline 1 mg/mL (1:1000) solution for injection, Martindale (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/epinephrine.md",
+   "sections": [
+    "Dosing — anaphylaxis, intramuscular, outer mid-thigh",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/ezetimibe.md",
    "title": "Ezetimibe",
    "topics": [
@@ -1982,6 +2281,30 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md",
+   "title": "Fluticasone furoate/umeclidinium/vilanterol (triple inhaler)",
+   "topics": [
+    "Fluticasone/umeclidinium/vilanterol (Trelegy), triple inhaler"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Trelegy Ellipta labeling (GSK, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md",
+   "sections": [
+    "Dosing (US label; adults, inhaled)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/furosemide.md",
    "title": "Furosemide (loop diuretics)",
    "topics": [
@@ -2059,6 +2382,31 @@
     "Monitoring",
     "Overdose / antidote",
     "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/glyceryl-trinitrate.md",
+   "title": "Glyceryl trinitrate (nitroglycerin, GTN)",
+   "topics": [
+    "Glyceryl trinitrate/nitroglycerin (GTN), angina relief"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Nitrostat labeling (Viatris, DailyMed; accessed December 2026)",
+    "NICE CG126 Stable angina"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/glyceryl-trinitrate.md",
+   "sections": [
+    "Dosing (adult, acute angina)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Patient counselling points"
    ]
   },
   {
@@ -2192,6 +2540,33 @@
     "Hypoglycemia",
     "Storage",
     "Sick days"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/isoniazid.md",
+   "title": "Isoniazid",
+   "topics": [
+    "Isoniazid (INH), pyridoxine, hepatitis boxed warning"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA isoniazid tablets labeling (Marlex, DailyMed; accessed December 2026)",
+    "NICE NG33 Tuberculosis"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/isoniazid.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
    ]
   },
   {
@@ -2942,6 +3317,33 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/rifampicin.md",
+   "title": "Rifampicin (rifampin)",
+   "topics": [
+    "Rifampicin/rifampin, enzyme inducer interactions"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "UK SmPC Rifampicin 300 mg capsules (accessed December 2026)",
+    "FDA Rifadin labeling (Sanofi, DailyMed; accessed December 2026)",
+    "NICE NG33 Tuberculosis"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rifampicin.md",
+   "sections": [
+    "Dosing (oral, UK SmPC)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/rivaroxaban.md",
    "title": "Rivaroxaban",
    "topics": [
@@ -3343,6 +3745,30 @@
     "Pregnancy / lactation",
     "Monitoring",
     "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/tiotropium.md",
+   "title": "Tiotropium (LAMA)",
+   "topics": [
+    "Tiotropium (Spiriva), LAMA"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Spiriva Respimat labeling (Boehringer Ingelheim, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tiotropium.md",
+   "sections": [
+    "Dosing (Respimat, US label)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
     "Patient counselling points"
    ]
   },

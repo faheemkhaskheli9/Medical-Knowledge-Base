@@ -21,7 +21,7 @@ No packages or API keys are needed. Agents should read [`AGENTS.md`](AGENTS.md) 
 
 ## Status
 
-- 104 drug monographs and 13 condition pages, plus reference pages.
+- 111 drug monographs and 23 condition pages, plus reference pages.
 - Clinical pages are marked `pending clinical review`: **no licensed clinician has checked them yet**. Verify doses and thresholds in a current label or guideline.
 - Recent changes: [guideline change log](docs/guideline-changes.md).
 
@@ -47,10 +47,10 @@ No packages or API keys are needed. Agents should read [`AGENTS.md`](AGENTS.md) 
 
 ## Roadmap — what else to include
 
-- [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source. Done: asthma, AF, CKD, COPD, CAP, depression, dyslipidemia, heart failure, hypertension, hypothyroidism, stroke/TIA, T2DM, UTI.
-- [ ] **More conditions** — e.g. coronary disease, epilepsy, migraine, osteoporosis, gout, tuberculosis, hepatitis B/C.
+- [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source. 23 done — see `docs/conditions/`.
+- [ ] **More conditions** — e.g. type 1 diabetes, HIV, anxiety disorders, dementia, venous thromboembolism, GORD, rheumatoid arthritis, common cancers.
 - [ ] **Clinician review** — sign-off for every page marked `pending clinical review`.
-- [ ] **More monographs** — continue with the top 200 prescribed drugs (gaps include inhaled ICS/LABA/LAMA combinations).
+- [ ] **More monographs** — continue with the top 200 prescribed drugs (gaps include antiretrovirals, hepatitis antivirals, biologics, pyrazinamide and ethambutol).
 - [x] **Antimicrobial stewardship** — empiric therapy by infection site, local resistance caveats.
 - [x] **Vaccination schedules** — WHO/CDC/national schedules, catch-up rules, contraindications.
 - [x] **Toxicology & antidotes** — overdose management, antidote table, poison center contacts.

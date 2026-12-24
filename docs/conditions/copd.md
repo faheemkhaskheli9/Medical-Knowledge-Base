@@ -43,9 +43,9 @@ Persistent respiratory symptoms with airflow obstruction that is not fully rever
 | Step (NG115) | Treatment |
 |------|-----------|
 | Any breathlessness | SABA or SAMA as needed |
-| Still limited, **no** asthmatic features | LAMA + LABA |
-| Still limited, **asthmatic features** or steroid-responsive | Consider LABA + ICS |
-| 1 severe or 2 moderate exacerbations in a year | LAMA + LABA + ICS |
+| Still limited, **no** asthmatic features | [LAMA](../medicines/monographs/tiotropium.md) + LABA |
+| Still limited, **asthmatic features** or steroid-responsive | Consider [LABA + ICS](../medicines/monographs/budesonide-formoterol.md) |
+| 1 severe or 2 moderate exacerbations in a year | [LAMA + LABA + ICS](../medicines/monographs/fluticasone-umeclidinium-vilanterol.md) |
 | Symptoms only, no such exacerbations | 3-month trial of triple therapy; revert if no benefit |
 
 "Asthmatic features": previous asthma or atopy, raised eosinophils, FEV₁ variation ≥ 400 mL, or peak-flow variation ≥ 20%.

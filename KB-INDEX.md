@@ -114,6 +114,13 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Clonidine, central alpha-2 agonists, rebound hypertension on withdrawal, beta-blocker sequencing, mg vs micrograms, child poisoning | [docs/medicines/monographs/clonidine.md](docs/medicines/monographs/clonidine.md) |
 | Semaglutide (Ozempic, Wegovy, Rybelsus), GLP-1 receptor agonists, dose escalation, thyroid C-cell boxed warning, pancreatitis, NAION, aspiration with anaesthesia | [docs/medicines/monographs/semaglutide.md](docs/medicines/monographs/semaglutide.md) |
 | Phenoxymethylpenicillin (penicillin V), acute sore throat, NICE NG84 dosing, penicillin allergy, methotrexate interaction | [docs/medicines/monographs/phenoxymethylpenicillin.md](docs/medicines/monographs/phenoxymethylpenicillin.md) |
+| Budesonide/formoterol (Symbicort), ICS/LABA inhaler, MART and AIR | [docs/medicines/monographs/budesonide-formoterol.md](docs/medicines/monographs/budesonide-formoterol.md) |
+| Tiotropium (Spiriva), LAMA | [docs/medicines/monographs/tiotropium.md](docs/medicines/monographs/tiotropium.md) |
+| Fluticasone/umeclidinium/vilanterol (Trelegy), triple inhaler | [docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md](docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md) |
+| Epinephrine/adrenaline (EpiPen), anaphylaxis dosing | [docs/medicines/monographs/epinephrine.md](docs/medicines/monographs/epinephrine.md) |
+| Glyceryl trinitrate/nitroglycerin (GTN), angina relief | [docs/medicines/monographs/glyceryl-trinitrate.md](docs/medicines/monographs/glyceryl-trinitrate.md) |
+| Isoniazid (INH), pyridoxine, hepatitis boxed warning | [docs/medicines/monographs/isoniazid.md](docs/medicines/monographs/isoniazid.md) |
+| Rifampicin/rifampin, enzyme inducer interactions | [docs/medicines/monographs/rifampicin.md](docs/medicines/monographs/rifampicin.md) |
 | New drug content format | [docs/medicines/_template.md](docs/medicines/_template.md), [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Pregnancy and breastfeeding | [docs/special-populations/pregnancy-lactation.md](docs/special-populations/pregnancy-lactation.md) |
 | Children and adolescents | [docs/special-populations/pediatrics.md](docs/special-populations/pediatrics.md) |
@@ -133,6 +140,16 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins | [docs/conditions/dyslipidemia.md](docs/conditions/dyslipidemia.md) |
 | Stroke, TIA, mini-stroke, thrombolysis, thrombectomy | [docs/conditions/stroke-tia.md](docs/conditions/stroke-tia.md) |
 | Hypothyroidism, underactive thyroid, TSH | [docs/conditions/hypothyroidism.md](docs/conditions/hypothyroidism.md) |
+| Heart attack, acute coronary syndrome (ACS), STEMI, NSTEMI, unstable angina, dual antiplatelets | [docs/conditions/acute-coronary-syndrome.md](docs/conditions/acute-coronary-syndrome.md) |
+| Stable angina, exertional chest pain, coronary heart disease | [docs/conditions/stable-angina.md](docs/conditions/stable-angina.md) |
+| Epilepsy, seizures, fits, status epilepticus | [docs/conditions/epilepsy.md](docs/conditions/epilepsy.md) |
+| Migraine, headache types, cluster, medication-overuse headache | [docs/conditions/migraine.md](docs/conditions/migraine.md) |
+| Osteoporosis, fragility fracture, FRAX, DXA | [docs/conditions/osteoporosis.md](docs/conditions/osteoporosis.md) |
+| Gout, uric acid, urate target | [docs/conditions/gout.md](docs/conditions/gout.md) |
+| Tuberculosis (TB), latent TB, drug-resistant TB, 2HRZE/4HR | [docs/conditions/tuberculosis.md](docs/conditions/tuberculosis.md) |
+| Hepatitis B (HBV), HBsAg, antiviral eligibility, reactivation | [docs/conditions/hepatitis-b.md](docs/conditions/hepatitis-b.md) |
+| Hepatitis C (HCV), direct-acting antivirals, cure | [docs/conditions/hepatitis-c.md](docs/conditions/hepatitis-c.md) |
+| Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing | [docs/conditions/sepsis.md](docs/conditions/sepsis.md) |
 | Confusable drug names | [docs/medicines/look-alike-sound-alike.md](docs/medicines/look-alike-sound-alike.md) |
 | Drug allergy, penicillin/cephalosporin, sulfa, contrast | [docs/allergy/cross-reactivity.md](docs/allergy/cross-reactivity.md) |
 | Genetic testing before prescribing | [docs/pharmacogenomics/gene-drug-pairs.md](docs/pharmacogenomics/gene-drug-pairs.md) |
@@ -163,4 +180,4 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 4. Cite the actual retrieved repository file(s) and current authoritative sources. Distinguish clinical facts from preliminary notes.
 5. If a requested topic is not covered or the repository cannot be retrieved, say so. Do not claim this repository was consulted when it was not.
 
-**Coverage note:** This repository currently has 104 drug monographs and 13 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
+**Coverage note:** This repository currently has 111 drug monographs and 23 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.

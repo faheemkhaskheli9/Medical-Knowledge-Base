@@ -31,8 +31,8 @@ Medicine names follow INN (paracetamol, salbutamol) — see [drug names by regio
 | **Dengue** | Seasonal (post-monsoon). Paracetamol for fever; **avoid aspirin and NSAIDs** (bleeding risk). Warning signs: abdominal pain, persistent vomiting, bleeding, lethargy, falling platelets with rising hematocrit. |
 | **Polio** | One of two countries where wild poliovirus remains endemic (with Afghanistan) — complete OPV/IPV and campaign doses. WHO still reported wild-virus cases in 2026; get current counts from polioeradication.org. |
 | **Cervical cancer (HPV)** | HPV vaccine introduced September 2025: one dose for girls 9–14, province by province — see [vaccination](../vaccination/vaccination.md). |
-| **Hepatitis B and C** | High prevalence; screen, especially with history of injections/transfusions; HCV is curable with direct-acting antivirals. Unsafe injections and reuse of syringes are major risk factors. |
-| **Tuberculosis** | High burden; cough ≥ 2 weeks → test; complete full treatment course (DOTS). |
+| **[Hepatitis B](../conditions/hepatitis-b.md) and [C](../conditions/hepatitis-c.md)** | High prevalence. National hepatitis C elimination programme launched May 2026 (starting in Islamabad; free testing and treatment). Screen, especially with history of injections/transfusions; HCV is curable with direct-acting antivirals. Unsafe injections and reuse of syringes are major risk factors. |
+| **[Tuberculosis](../conditions/tuberculosis.md)** | High burden; cough ≥ 2 weeks → test; complete full treatment course (DOTS). |
 | **Thalassemia** | Common carrier state; premarital/antenatal screening recommended. |
 | **Diarrhea in children** | ORS + zinc (WHO); continue feeding; antibiotics only for bloody diarrhea (dysentery) or cholera. |
 | **Heat stroke** | Summer heatwaves — see [first aid](../first-aid/first-aid.md). |

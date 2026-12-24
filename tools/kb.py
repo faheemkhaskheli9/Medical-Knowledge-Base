@@ -44,7 +44,15 @@ SYNONYMS = {
     "cholesterol": ["lipid", "dyslipidemia"], "mini-stroke": ["tia"], "suicidal": ["suicide", "crisis"],
     "overdose": ["poisoning", "antidote"], "kids": ["pediatrics"], "child": ["pediatrics"],
     "breastfeeding": ["lactation"], "pregnant": ["pregnancy"],
+    "heart-attack": ["coronary", "infarction"], "mi": ["coronary", "infarction"],
+    "tb": ["tuberculosis"], "fit": ["seizure"], "fits": ["seizure"], "convulsion": ["seizure"],
+    "hbv": ["hepatitis"], "hcv": ["hepatitis"], "uric": ["urate", "gout"],
+    "epipen": ["epinephrine"], "anaphylaxis": ["epinephrine"], "symbicort": ["budesonide"],
+    "spiriva": ["tiotropium"], "trelegy": ["fluticasone"], "rifampin": ["rifampicin"],
 }
+
+# Words that say what is wanted, not which page; they must not outrank a drug or disease name.
+GENERIC = {"dose", "doses", "dosing", "dosage", "treatment", "treat", "therapy", "management", "use", "take"}
 
 
 class KBError(Exception):
@@ -181,6 +189,8 @@ class KnowledgeBase:
                             section_scores[n] += weight * (min(count, 3) + (3 if pattern.search(heading.lower()) else 0))
                     hit += min(in_body, 5) * 0.6
                     best = max(best, hit * weight)
+                if group[0] in GENERIC:
+                    best *= 0.2
                 if best:
                     matched += 1
                 score += best

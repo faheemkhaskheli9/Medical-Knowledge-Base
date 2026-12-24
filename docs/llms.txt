@@ -31,6 +31,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 
 ## Conditions
 
+- [Acute Coronary Syndrome (heart attack, unstable angina)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-coronary-syndrome.md): Heart attack, acute coronary syndrome (ACS), STEMI, NSTEMI, unstable angina, dual antiplatelets
 - [Asthma](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/asthma.md): Asthma, wheeze, inhalers, AIR and MART
 - [Atrial Fibrillation (AF)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atrial-fibrillation.md): Atrial fibrillation (AF), anticoagulation, rate and rhythm control
 - [Chronic Kidney Disease (CKD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/chronic-kidney-disease.md): Chronic kidney disease (CKD), albuminuria, eGFR stages
@@ -38,10 +39,19 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Chronic Obstructive Pulmonary Disease (COPD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/copd.md): COPD, emphysema, chronic bronchitis, long-term oxygen
 - [Depression (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/depression.md): Depression, low mood, antidepressant choice and stopping
 - [Dyslipidemia and Cardiovascular Prevention](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dyslipidemia.md): High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins
+- [Epilepsy and Seizures](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/epilepsy.md): Epilepsy, seizures, fits, status epilepticus
+- [Gout](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/gout.md): Gout, uric acid, urate target
 - [Heart Failure (chronic)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/heart-failure.md): Heart failure, HFrEF, HFpEF, NT-proBNP
+- [Hepatitis B (chronic)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-b.md): Hepatitis B (HBV), HBsAg, antiviral eligibility, reactivation
+- [Hepatitis C](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-c.md): Hepatitis C (HCV), direct-acting antivirals, cure
 - [Hypertension (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypertension.md): Hypertension
 - [Hypothyroidism (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md): Hypothyroidism, underactive thyroid, TSH
+- [Migraine and Other Headaches](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/migraine.md): Migraine, headache types, cluster, medication-overuse headache
+- [Osteoporosis and Fragility Fracture](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoporosis.md): Osteoporosis, fragility fracture, FRAX, DXA
+- [Sepsis (age 16 and over)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sepsis.md): Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing
+- [Stable Angina (chronic coronary disease)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stable-angina.md): Stable angina, exertional chest pain, coronary heart disease
 - [Stroke and Transient Ischaemic Attack (TIA)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stroke-tia.md): Stroke, TIA, mini-stroke, thrombolysis, thrombectomy
+- [Tuberculosis (TB)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/tuberculosis.md): Tuberculosis (TB), latent TB, drug-resistant TB, 2HRZE/4HR
 - [Type 2 Diabetes (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-2-diabetes.md): Type 2 diabetes, hypoglycemia, sick-day rules
 - [Urinary Tract Infection (UTI)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/urinary-tract-infection.md): Urinary tract infection (UTI), cystitis, pyelonephritis, bacteriuria
 
@@ -91,6 +101,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Azithromycin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azithromycin.md): Azithromycin, macrolides
 - [Baclofen](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/baclofen.md): Baclofen, spasticity, withdrawal, intrathecal pump, toxicity in renal impairment
 - [Bisoprolol (beta-blockers)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bisoprolol.md): Bisoprolol, metoprolol, beta-blockers
+- [Budesonide/formoterol (ICS/LABA inhaler)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/budesonide-formoterol.md): Budesonide/formoterol (Symbicort), ICS/LABA inhaler, MART and AIR
 - [Bupropion](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bupropion.md): Bupropion, smoking cessation, seizure risk, maximum dose, CYP2D6 interactions
 - [Buspirone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/buspirone.md): Buspirone, anxiolytic dosing, MAOI contraindication, CYP3A4 inhibitors and grapefruit
 - [Carbamazepine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/carbamazepine.md): Carbamazepine, HLA-B*15:02, enzyme induction, trigeminal neuralgia
@@ -113,6 +124,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Donepezil](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/donepezil.md): Donepezil, cholinesterase inhibitors, dementia, bradycardia
 - [Doxycycline](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/doxycycline.md): Doxycycline, tetracyclines
 - [Enoxaparin (low molecular weight heparins)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/enoxaparin.md): Enoxaparin, dalteparin (LMWH), renal dosing, protamine
+- [Epinephrine (adrenaline)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/epinephrine.md): Epinephrine/adrenaline (EpiPen), anaphylaxis dosing
 - [Ezetimibe](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ezetimibe.md): Ezetimibe, cholesterol absorption inhibitor, statin add-on, bile acid sequestrant timing, ciclosporin, hepatic impairment
 - [Famotidine (H2-receptor antagonists)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/famotidine.md): Famotidine, H2-receptor antagonists, renal dosing
 - [Ferrous sulfate (oral iron)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ferrous-sulfate.md): Ferrous sulfate, oral iron, iron-deficiency anemia, iron overdose
@@ -120,14 +132,17 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Flucloxacillin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/flucloxacillin.md): Flucloxacillin, anti-staphylococcal penicillin, cholestatic jaundice, paracetamol metabolic acidosis
 - [Fluconazole](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluconazole.md): Fluconazole, azole antifungals, CYP interactions
 - [Fluoxetine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluoxetine.md): Fluoxetine, SSRIs, 5-week MAOI washout, CYP2D6 inhibition, hyponatremia, bleeding
+- [Fluticasone furoate/umeclidinium/vilanterol (triple inhaler)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md): Fluticasone/umeclidinium/vilanterol (Trelegy), triple inhaler
 - [Furosemide (loop diuretics)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/furosemide.md): Furosemide, loop diuretics, bumetanide
 - [Gabapentin and pregabalin (gabapentinoids)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gabapentinoids.md): Gabapentin, pregabalin (gabapentinoids)
 - [Gliclazide (sulfonylureas)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gliclazide.md): Gliclazide, glimepiride, glipizide (sulfonylureas), hypoglycemia
+- [Glyceryl trinitrate (nitroglycerin, GTN)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/glyceryl-trinitrate.md): Glyceryl trinitrate/nitroglycerin (GTN), angina relief
 - [Hydralazine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydralazine.md): Hydralazine, direct vasodilators, drug-induced lupus, reflex tachycardia, coronary artery disease contraindication, BiDil
 - [Hydroxychloroquine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydroxychloroquine.md): Hydroxychloroquine, retinal screening
 - [Hydroxyzine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydroxyzine.md): Hydroxyzine, sedating antihistamines, QT prolongation, MHRA maximum daily dose, older adults, early pregnancy
 - [Ibuprofen](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ibuprofen.md): Ibuprofen
 - [Insulin Types](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/insulin.md): Insulin types
+- [Isoniazid](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/isoniazid.md): Isoniazid (INH), pyridoxine, hepatitis boxed warning
 - [Isosorbide mononitrate (oral nitrates)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/isosorbide-mononitrate.md): Isosorbide mononitrate, oral nitrates, angina, nitrate-free interval, PDE5 inhibitor and riociguat contraindication
 - [Lamotrigine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lamotrigine.md): Lamotrigine, titration, rash
 - [Levetiracetam](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levetiracetam.md): Levetiracetam
@@ -156,6 +171,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Phenytoin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/phenytoin.md): Phenytoin, levels, non-linear kinetics, IV infusion rate
 - [Pioglitazone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pioglitazone.md): Pioglitazone, thiazolidinediones, heart failure boxed warning, bladder cancer, gemfibrozil dose limit
 - [Propranolol](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/propranolol.md): Propranolol, non-selective beta-blockers, asthma contraindication, migraine prophylaxis, abrupt withdrawal, masked hypoglycaemia
+- [Rifampicin (rifampin)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rifampicin.md): Rifampicin/rifampin, enzyme inducer interactions
 - [Rivaroxaban](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rivaroxaban.md): Rivaroxaban, factor Xa inhibitors, renal dosing, take with food
 - [Rosuvastatin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rosuvastatin.md): Rosuvastatin, statin dose limits, Asian ancestry, ciclosporin and gemfibrozil, 40 mg contraindications
 - [Salbutamol (albuterol)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/salbutamol.md): Salbutamol/albuterol, asthma relievers
@@ -171,6 +187,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Terbinafine (oral)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/terbinafine.md): Terbinafine (oral), onychomycosis, hepatotoxicity, taste and smell loss, CYP2D6 inhibition
 - [Thiazide and thiazide-like diuretics](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/thiazides.md): Indapamide, chlortalidone, hydrochlorothiazide (thiazides)
 - [Ticagrelor](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ticagrelor.md): Ticagrelor, P2Y12 inhibitors, aspirin dose, CYP3A interactions, dyspnea
+- [Tiotropium (LAMA)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tiotropium.md): Tiotropium (Spiriva), LAMA
 - [Tizanidine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tizanidine.md): Tizanidine, muscle relaxants, spasticity, fluvoxamine and ciprofloxacin contraindication, hypotension, withdrawal
 - [Topiramate](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/topiramate.md): Topiramate, migraine prevention, pregnancy prevention programme, angle-closure glaucoma
 - [Tranexamic acid](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tranexamic-acid.md): Tranexamic acid, antifibrinolytics, heavy menstrual bleeding, IV-only route error

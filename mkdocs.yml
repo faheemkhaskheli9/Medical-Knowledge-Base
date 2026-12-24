@@ -62,17 +62,27 @@ nav:
       - Emergency red flags: guidelines/red-flags.md
       - Answering protocol: guidelines/answering-protocol.md
   - Conditions:
+      - Acute coronary syndrome: conditions/acute-coronary-syndrome.md
       - Asthma: conditions/asthma.md
       - Atrial fibrillation: conditions/atrial-fibrillation.md
       - Chronic kidney disease: conditions/chronic-kidney-disease.md
       - COPD: conditions/copd.md
       - Depression: conditions/depression.md
       - Dyslipidemia: conditions/dyslipidemia.md
+      - Epilepsy & seizures: conditions/epilepsy.md
+      - Gout: conditions/gout.md
       - Heart failure: conditions/heart-failure.md
+      - Hepatitis B: conditions/hepatitis-b.md
+      - Hepatitis C: conditions/hepatitis-c.md
       - Hypertension: conditions/hypertension.md
       - Hypothyroidism: conditions/hypothyroidism.md
+      - Migraine & headache: conditions/migraine.md
+      - Osteoporosis: conditions/osteoporosis.md
       - Pneumonia (community-acquired): conditions/community-acquired-pneumonia.md
+      - Sepsis: conditions/sepsis.md
+      - Stable angina: conditions/stable-angina.md
       - Stroke & TIA: conditions/stroke-tia.md
+      - Tuberculosis: conditions/tuberculosis.md
       - Type 2 diabetes: conditions/type-2-diabetes.md
       - Urinary tract infection: conditions/urinary-tract-infection.md
   - Infections & vaccines:
@@ -98,6 +108,7 @@ nav:
           - Azithromycin: medicines/monographs/azithromycin.md
           - Baclofen: medicines/monographs/baclofen.md
           - Bisoprolol (beta-blockers): medicines/monographs/bisoprolol.md
+          - Budesonide/formoterol (ICS/LABA): medicines/monographs/budesonide-formoterol.md
           - Bupropion: medicines/monographs/bupropion.md
           - Buspirone: medicines/monographs/buspirone.md
           - Carbamazepine: medicines/monographs/carbamazepine.md
@@ -120,6 +131,7 @@ nav:
           - Donepezil (cholinesterase inhibitors): medicines/monographs/donepezil.md
           - Doxycycline: medicines/monographs/doxycycline.md
           - Enoxaparin (LMWH): medicines/monographs/enoxaparin.md
+          - Epinephrine (adrenaline): medicines/monographs/epinephrine.md
           - Ezetimibe: medicines/monographs/ezetimibe.md
           - Famotidine (H2 antagonists): medicines/monographs/famotidine.md
           - Ferrous sulfate (oral iron): medicines/monographs/ferrous-sulfate.md
@@ -127,14 +139,17 @@ nav:
           - Flucloxacillin: medicines/monographs/flucloxacillin.md
           - Fluconazole: medicines/monographs/fluconazole.md
           - Fluoxetine: medicines/monographs/fluoxetine.md
+          - Fluticasone/umeclidinium/vilanterol (triple inhaler): medicines/monographs/fluticasone-umeclidinium-vilanterol.md
           - Furosemide (loop diuretics): medicines/monographs/furosemide.md
           - Gabapentin & pregabalin: medicines/monographs/gabapentinoids.md
           - Gliclazide (sulfonylureas): medicines/monographs/gliclazide.md
+          - Glyceryl trinitrate (nitroglycerin): medicines/monographs/glyceryl-trinitrate.md
           - Hydralazine: medicines/monographs/hydralazine.md
           - Hydroxychloroquine: medicines/monographs/hydroxychloroquine.md
           - Hydroxyzine: medicines/monographs/hydroxyzine.md
           - Ibuprofen: medicines/monographs/ibuprofen.md
           - Insulin types: medicines/monographs/insulin.md
+          - Isoniazid: medicines/monographs/isoniazid.md
           - Isosorbide mononitrate (oral nitrates): medicines/monographs/isosorbide-mononitrate.md
           - Lamotrigine: medicines/monographs/lamotrigine.md
           - Levetiracetam: medicines/monographs/levetiracetam.md
@@ -163,6 +178,7 @@ nav:
           - Phenytoin: medicines/monographs/phenytoin.md
           - Pioglitazone: medicines/monographs/pioglitazone.md
           - Propranolol: medicines/monographs/propranolol.md
+          - Rifampicin (rifampin): medicines/monographs/rifampicin.md
           - Rivaroxaban: medicines/monographs/rivaroxaban.md
           - Rosuvastatin: medicines/monographs/rosuvastatin.md
           - Salbutamol (albuterol): medicines/monographs/salbutamol.md
@@ -178,6 +194,7 @@ nav:
           - Terbinafine (oral): medicines/monographs/terbinafine.md
           - Thiazide diuretics: medicines/monographs/thiazides.md
           - Ticagrelor: medicines/monographs/ticagrelor.md
+          - Tiotropium (LAMA): medicines/monographs/tiotropium.md
           - Tizanidine: medicines/monographs/tizanidine.md
           - Topiramate: medicines/monographs/topiramate.md
           - Tranexamic acid: medicines/monographs/tranexamic-acid.md

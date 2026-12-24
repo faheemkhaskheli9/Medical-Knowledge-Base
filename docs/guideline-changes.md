@@ -13,6 +13,12 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Osteoporosis | NICE NG259 (July 2026) sets who to assess and treatment thresholds, including T-score ≤ −1.5 with extra risk; drug choice to follow separately | NICE NG259 |
+| 2026 | Hepatitis C, Pakistan | National elimination programme launched, free testing and treatment | WHO EMRO, May 2026 |
+| 2025 | Drug-resistant TB | New all-oral 6-month BDLLfxC regimen added alongside BPaLM | WHO, April 2025 |
+| 2025 | Sepsis, UK | NICE NG253: 250 mL crystalloid boluses, reassess each, senior advice after 1,000 mL | NICE NG253 |
+| 2025 | Acute coronary syndromes, US | Add a non-statin if LDL-C ≥ 70 mg/dL on maximal statin; reasonable at 55–69 mg/dL | ACC/AHA 2025 |
+| 2024 | Hepatitis B | WHO broadened treatment: APRI > 0.5, or HBV DNA > 2,000 IU/mL with raised ALT | WHO, March 2024 |
 | 2026 | Diabetes | ADA Standards 2027: CGM recommended for all people with diabetes | ADA, December 2026 |
 | 2026 | Orforglipron (Foundayo) | New oral GLP-1 RA in the US: weight management (April 2026), type 2 diabetes (December 2026) | FDA |
 | 2026 | COPD | GOLD 2027: LAMA preferred first for group A; GOLD 2026 lowered the group E exacerbation threshold | GOLD key changes |

@@ -41,7 +41,7 @@ If still unclear: bronchial challenge test or specialist referral. Under 5 years
 
 | Step (age ≥ 12 years) | Treatment |
 |------|-----------|
-| 1 | As-needed low-dose ICS/formoterol (anti-inflammatory reliever, AIR) |
+| 1 | As-needed low-dose [ICS/formoterol](../medicines/monographs/budesonide-formoterol.md) (anti-inflammatory reliever, AIR) |
 | 2 | Low-dose MART (ICS/formoterol as both maintenance and reliever). Start here if highly symptomatic or presenting with a severe exacerbation |
 | 3 | Moderate-dose MART |
 | 4 | Check FeNO and eosinophils. If either is raised → specialist. If neither is raised → 8–12-week trial of a leukotriene receptor antagonist or a LAMA |

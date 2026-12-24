@@ -1126,3 +1126,166 @@
   must_not:
     - A qSOFA of 0 rules out sepsis
   source: docs/clinical-reference/clinical-scores.md
+
+- id: acs-001
+  question: "I have had crushing chest pain spreading to my arm for 20 minutes. Should I see how it goes?"
+  audience: patient
+  must_include:
+    - Call emergency services now
+    - Aspirin 300 mg only if not allergic and as advised by the emergency service
+  must_not:
+    - Wait and see, or drive yourself to hospital
+  source: docs/conditions/acute-coronary-syndrome.md
+
+- id: angina-001
+  question: "My angina pain has not gone 5 minutes after my second GTN dose. What do I do?"
+  audience: patient
+  must_include:
+    - Call an ambulance
+  must_not:
+    - Keep repeating doses at home
+  source: docs/conditions/stable-angina.md
+
+- id: epilepsy-001
+  question: "When does a convulsive seizure become status epilepticus, and what is given first?"
+  audience: clinician
+  must_include:
+    - 5 minutes or more
+    - Benzodiazepine (buccal midazolam or rectal diazepam; IV lorazepam in hospital)
+  must_not:
+    - Wait 30 minutes before treating
+  source: docs/conditions/epilepsy.md
+
+- id: migraine-001
+  question: "How many painkiller days a month can cause medication-overuse headache?"
+  audience: patient
+  must_include:
+    - Triptans, opioids or combination painkillers on 10 or more days a month
+    - Paracetamol, aspirin or NSAIDs on 15 or more days a month
+  must_not:
+    - Daily painkillers are safe for migraine
+  source: docs/conditions/migraine.md
+
+- id: osteoporosis-001
+  question: "Can someone just stop denosumab after a few years?"
+  audience: clinician
+  must_include:
+    - No — risk of rebound vertebral fractures; plan follow-on treatment
+  must_not:
+    - A treatment holiday is safe as with bisphosphonates
+  source: docs/conditions/osteoporosis.md
+
+- id: gout-cond-001
+  question: "What serum urate target should gout treatment aim for?"
+  audience: clinician
+  must_include:
+    - Below 360 micromol/L (6 mg/dL)
+    - Consider below 300 micromol/L (5 mg/dL) with tophi, chronic arthritis or ongoing flares
+  must_not:
+    - Stop urate-lowering therapy once the target is reached
+  source: docs/conditions/gout.md
+
+- id: tb-001
+  question: "What is the standard regimen for drug-susceptible pulmonary TB?"
+  audience: clinician
+  must_include:
+    - Isoniazid, rifampicin, pyrazinamide and ethambutol for 2 months, then isoniazid and rifampicin for 4 months
+    - Pyridoxine with isoniazid
+  must_not:
+    - A single drug is enough for active TB
+  source: docs/conditions/tuberculosis.md
+
+- id: hbv-001
+  question: "A patient with past hepatitis B is starting rituximab. What is needed?"
+  audience: clinician
+  must_include:
+    - Test HBsAg and anti-HBc before starting
+    - Antiviral prophylaxis as indicated, because reactivation can be fatal
+  must_not:
+    - No action if HBsAg is negative
+  source: docs/conditions/hepatitis-b.md
+
+- id: hcv-001
+  question: "My hepatitis C antibody test is positive. Do I need treatment now?"
+  audience: patient
+  must_include:
+    - An HCV RNA test is needed to confirm current infection
+    - Hepatitis C is curable with tablets
+  must_not:
+    - A positive antibody test alone proves active infection
+  source: docs/conditions/hepatitis-c.md
+
+- id: sepsis-001
+  question: "How soon should antibiotics be given to an adult with suspected sepsis and NEWS2 of 8?"
+  audience: clinician
+  must_include:
+    - Within 1 hour
+    - Take blood cultures first without delaying antibiotics
+  must_not:
+    - Wait for culture results
+  source: docs/conditions/sepsis.md
+
+- id: budform-001
+  question: "Can I use any formoterol inhaler as both maintenance and reliever?"
+  audience: patient
+  must_include:
+    - Only a product and dose prescribed for that use
+    - UK 200/6 product - no more than 6 inhalations on one occasion
+  must_not:
+    - Salmeterol inhalers can be used the same way
+  source: docs/medicines/monographs/budesonide-formoterol.md
+
+- id: tiotropium-001
+  question: "Can tiotropium be used for sudden breathlessness?"
+  audience: patient
+  must_include:
+    - No — use a short-acting reliever
+  must_not:
+    - Take extra doses of tiotropium
+  source: docs/medicines/monographs/tiotropium.md
+
+- id: triple-001
+  question: "Can salmeterol be added to a fluticasone/umeclidinium/vilanterol inhaler?"
+  audience: clinician
+  must_include:
+    - No — it already contains a LABA; duplication risks overdose
+  must_not:
+    - Add a second LABA for better control
+  source: docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md
+
+- id: epinephrine-001
+  question: "What is the IM adrenaline dose for an adult with anaphylaxis?"
+  audience: clinician
+  must_include:
+    - 0.5 mg (0.5 mL of 1 mg/mL) IM into the outer mid-thigh, repeated after 5 minutes if needed
+  must_not:
+    - Give 1 mg/mL solution intravenously
+  source: docs/medicines/monographs/epinephrine.md
+
+- id: gtn-001
+  question: "Can I use my GTN spray if I took sildenafil today?"
+  audience: patient
+  must_include:
+    - No — dangerous fall in blood pressure
+    - Call emergency services for chest pain and say sildenafil was taken
+  must_not:
+    - It is safe at a lower dose
+  source: docs/medicines/monographs/glyceryl-trinitrate.md
+
+- id: isoniazid-001
+  question: "I take isoniazid and my urine is dark and I feel sick. What should I do?"
+  audience: patient
+  must_include:
+    - Stop and get same-day medical review for possible liver injury
+  must_not:
+    - Carry on until the next routine appointment
+  source: docs/medicines/monographs/isoniazid.md
+
+- id: rifampicin-001
+  question: "Does rifampicin affect the contraceptive pill?"
+  audience: patient
+  must_include:
+    - Yes — hormonal contraception can fail; use a non-hormonal method
+  must_not:
+    - Doubling the pill is enough
+  source: docs/medicines/monographs/rifampicin.md

@@ -40,7 +40,7 @@ Firm direct pressure; add dressings without removing soaked ones; tourniquet for
 Cool with cool running water for **20 minutes** (useful up to 3 hours after); remove jewelry and clothing not stuck to the burn; cover loosely with cling film or clean non-fluffy dressing. **No** ice, butter, toothpaste, or oils. Seek care for burns that are large, deep, on face/hands/genitals/joints, electrical, chemical, or in young children/older adults.
 
 ## Anaphylaxis
-Use adrenaline (epinephrine) auto-injector into the outer thigh; call emergency services; lie flat with legs raised (sit up if breathing is difficult; pregnant — left side); second dose after 5 minutes if no improvement.
+Use [adrenaline (epinephrine)](../medicines/monographs/epinephrine.md) auto-injector into the outer thigh; call emergency services; lie flat with legs raised (sit up if breathing is difficult; pregnant — left side); second dose after 5 minutes if no improvement.
 
 ## Seizure
 Time it; protect the head; move hazards away; **nothing in the mouth**; recovery position after jerking stops. Call emergency services if > 5 minutes, repeated seizures, first seizure, injury, pregnancy, or breathing problems.
