@@ -3,6 +3,7 @@ title: Pyrazinamide
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA pyrazinamide tablets (March 2026) labeling (openFDA; accessed December 2026)
   - FDA pyrazinamide tablets labeling (ANI, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)
 ---
@@ -23,7 +24,7 @@ WHO uses about 25 mg/kg daily for adults and 35 mg/kg for children; fixed-dose t
 Severe liver damage; **acute gout**; hypersensitivity.
 
 ## Warnings
-- **Hepatotoxicity** . Stop for jaundice or liver injury and do not restart without a specialist.
+- **Hepatotoxicity.** Check liver function and urate before starting; follow closely with liver disease or alcohol misuse. Stop for jaundice or liver injury and do not restart without a specialist.
 - Raises urate, usually without symptoms. Stop if acute [gout](../../conditions/gout.md) develops.
 - Diabetes may be harder to control.
 

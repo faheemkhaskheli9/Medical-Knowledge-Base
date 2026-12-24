@@ -1,8 +1,9 @@
 ---
 title: Diltiazem (rate-limiting calcium-channel blockers)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA diltiazem 12-hour extended-release capsules (December 2026) labeling (openFDA; accessed December 2026)
   - FDA diltiazem (Cardizem tablets, Cardizem CD capsules) labeling
   - FDA simvastatin (Zocor) labeling — dosing restrictions with diltiazem
   - UK diltiazem SmPCs (emc)
@@ -20,6 +21,7 @@ region: global (US dosing shown; many modified-release products with different d
 | Immediate-release tablets, angina | Start 30 mg four times daily; increase every 1–2 days; usual 180–360 mg/day in 3–4 divided doses |
 | Once-daily capsules (Cardizem CD), hypertension | Start 180–240 mg once daily; usual 240–360 mg once daily; some patients respond up to 480 mg once daily |
 | Once-daily capsules (Cardizem CD), angina | Start 120 mg or 180 mg once daily; titrate per label |
+| Twice-daily extended-release capsules, hypertension | Start 60–120 mg twice daily; usual 240–360 mg/day |
 | Older adults | May need lower doses and slower titration |
 
 - **Modified-release products differ** (twice-daily vs once-daily, different release profiles). UK practice: prescribe MR diltiazem above 60 mg by brand and do not switch brands without review. See [look-alike, sound-alike](../look-alike-sound-alike.md).

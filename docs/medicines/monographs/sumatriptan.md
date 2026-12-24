@@ -1,8 +1,9 @@
 ---
 title: Sumatriptan (triptans)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Imitrex tablets (December 2025) labeling (openFDA; accessed December 2026)
   - FDA sumatriptan (Imitrex) tablets, injection and nasal spray labeling
   - BNF sumatriptan monograph; UK SmPC (sumatriptan tablets)
   - NICE CG150 Headaches in over 12s: diagnosis and management (updated 2021)

@@ -1,8 +1,9 @@
 ---
 title: Enoxaparin (low molecular weight heparins)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Lovenox (May 2026) labeling (openFDA; accessed December 2026)
   - FDA enoxaparin (Lovenox) labeling (boxed warning, renal dosing, protamine)
   - BNF enoxaparin monograph
   - ASRA Pain Medicine guidelines on regional anesthesia in patients on antithrombotic therapy (4th edition, 2018)

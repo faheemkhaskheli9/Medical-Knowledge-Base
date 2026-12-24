@@ -32,7 +32,7 @@ Viral infection spread by *Aedes* mosquitoes, which bite mainly in the day. Thre
 - A negative PCR, NS1 or early IgM does not rule out dengue.
 - **Do not wait for results before treating.**
 - Full blood count: watch for rising haematocrit with falling platelets.
-- Test for [malaria](malaria.md) too if exposure is possible. Consider typhoid, chikungunya, Zika and [sepsis](sepsis.md).
+- Test for [malaria](malaria.md) too if exposure is possible. Consider [typhoid](typhoid.md), chikungunya, Zika and [sepsis](sepsis.md).
 
 ## Red flags / when to refer
 **Warning signs → hospital now:**

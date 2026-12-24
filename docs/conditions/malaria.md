@@ -27,7 +27,7 @@ Infection of red blood cells by *Plasmodium* parasites, spread by *Anopheles* mo
 ## Red flags / when to refer
 **Fever after travel to, or living in, a malaria area → emergency assessment today.**
 
-**Severe malaria (any one, CDC):** impaired consciousness or coma, seizures, severe anaemia, acute kidney injury, acute respiratory distress, shock, disseminated intravascular coagulation, acidosis, jaundice with another severe sign, or **parasite density of 5% or more**. Needs intensive care and immediate IV treatment. See [red flags](../guidelines/red-flags.md) and [sepsis](sepsis.md).
+**Severe malaria (any one, CDC):** impaired consciousness or coma, seizures, severe anaemia, acute kidney injury, acute respiratory distress, shock, disseminated intravascular coagulation, acidosis, jaundice with another severe sign, or **parasite density of 5% or more**. Needs intensive care and immediate IV treatment. See [red flags](../guidelines/red-flags.md) and [sepsis](sepsis.md). Also consider [typhoid](typhoid.md) and [dengue](dengue.md).
 
 ## Management
 

@@ -18,7 +18,7 @@ region: global
 |------------|------|
 | Respiratory infection / CAP (with other agents per guideline) | 500 mg day 1, then 250 mg days 2–5; or 500 mg daily for 3 days |
 | Chlamydia (alternative; doxycycline is preferred per CDC 2021) | 1 g single dose |
-| Typhoid (incl. XDR, uncomplicated) | Per national guideline — see [Pakistan](../../regional/pakistan.md) |
+| Typhoid (incl. XDR, uncomplicated) | Per national guideline — see [typhoid](../../conditions/typhoid.md) |
 
 Long tissue half-life — short courses give prolonged effect.
 

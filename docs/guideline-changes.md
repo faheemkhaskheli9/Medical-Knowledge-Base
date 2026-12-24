@@ -13,6 +13,8 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Metoclopramide, US label | Diabetic gastroparesis: avoid more than 12 weeks in total; renal, hepatic and CYP2D6 dose tables (check the current label) | FDA Reglan label, February 2026 |
+| 2025 | Valaciclovir, US label | Severe skin reactions (SJS/TEN, DRESS, AGEP) added as a warning and contraindication | FDA Valtrex label, November 2025 |
 | 2026 | Falciparum malaria, artemether–lumefantrine | CDC extended the course from 3 days (6 doses) to **5 days (10 doses)** in August 2026; the FDA label still gives 3 days | CDC (search summary) |
 | 2025 | Dengue and other arboviral diseases | First WHO global guideline: no NSAIDs at any severity; no corticosteroids in non-severe disease | WHO July 2025 (search summary) |
 | 2026 | Ovarian cancer referral, UK | NICE NG12 replaced the single CA125 cut-off with age-based thresholds; do not rely on CA125 alone at age ≤ 39 | NICE NG12 (2026 update) |

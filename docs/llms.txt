@@ -69,6 +69,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Tuberculosis (TB)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/tuberculosis.md): Tuberculosis (TB), latent TB, drug-resistant TB, 2HRZE/4HR
 - [Type 1 Diabetes (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-1-diabetes.md): Type 1 diabetes, DKA, sick-day rules, CGM, insulin regimen
 - [Type 2 Diabetes (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-2-diabetes.md): Type 2 diabetes, hypoglycemia, sick-day rules
+- [Typhoid and paratyphoid (enteric) fever](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/typhoid.md): Typhoid, paratyphoid, enteric fever, XDR typhoid, Widal, blood culture, azithromycin, typhoid vaccine
 - [Urinary Tract Infection (UTI)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/urinary-tract-infection.md): Urinary tract infection (UTI), cystitis, pyelonephritis, bacteriuria
 - [Venous Thromboembolism (DVT and pulmonary embolism)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/venous-thromboembolism.md): Deep vein thrombosis (DVT), pulmonary embolism (PE), VTE, blood clot
 

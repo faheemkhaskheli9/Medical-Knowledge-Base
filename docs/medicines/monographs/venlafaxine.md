@@ -1,8 +1,9 @@
 ---
 title: Venlafaxine (SNRIs)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Effexor XR (August 2023) labeling (openFDA; accessed December 2026)
   - FDA venlafaxine extended-release capsules (Effexor XR) labeling, including boxed warning (suicidal thoughts and behaviors)
   - FDA venlafaxine immediate-release tablets labeling
   - MHRA review of venlafaxine cardiovascular safety and toxicity in overdose (2004–2006)

@@ -3,6 +3,7 @@ title: Glyceryl trinitrate (nitroglycerin, GTN)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Nitrostat (November 2026) labeling (openFDA; accessed December 2026)
   - FDA Cialis and Viagra labeling (DailyMed; accessed December 2026)
   - FDA Nitrostat labeling (Viatris, DailyMed; accessed December 2026)
   - NICE CG126 Stable angina

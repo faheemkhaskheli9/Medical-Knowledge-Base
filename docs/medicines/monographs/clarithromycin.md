@@ -1,8 +1,9 @@
 ---
 title: Clarithromycin
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA clarithromycin extended-release tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA clarithromycin (Biaxin) labeling
   - FDA Drug Safety Communication (22 February 2018) — potential increased long-term risks with clarithromycin in patients with heart disease
   - UK clarithromycin 250 mg and 500 mg film-coated tablets SmPCs (emc)
@@ -19,6 +20,8 @@ region: global (UK doses shown; local antimicrobial guidance applies)
 | Respiratory tract and skin infections (UK SmPC) | 250 mg twice daily; may increase to 500 mg twice daily in severe infections; usual duration 6–14 days (some SmPCs 5–14 days) |
 | *Helicobacter pylori* eradication (UK SmPC) | 500 mg twice daily as part of triple therapy with a PPI plus amoxicillin 1000 mg twice daily or metronidazole 400 mg twice daily — follow local guidance |
 | Renal impairment, CrCl < 30 mL/min | Reduce dose by **50%** (UK: 250 mg once daily, or 250 mg twice daily in severe infections; do not continue beyond 14 days). FDA: 50% reduction; 75% reduction if also taking atazanavir or ritonavir |
+| CrCl 30–60 mL/min with atazanavir or ritonavir (FDA) | Reduce dose by 50% |
+| Extended-release tablets (FDA) | 1 g once daily with food: 7 days for pneumonia or bronchitis flare, 14 days for sinusitis. Swallow whole |
 
 - Base empiric choice on local resistance data.
 

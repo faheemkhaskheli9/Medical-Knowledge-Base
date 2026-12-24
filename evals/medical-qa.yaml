@@ -1843,3 +1843,53 @@
   must_not:
     - Gives the adult dose
   source: docs/medicines/monographs/oseltamivir.md
+
+- id: typhoid-001
+  question: "Suspected severe typhoid in an adult who has just returned from Karachi. Which empiric antibiotic?"
+  audience: clinician
+  must_include:
+    - Carbapenem (e.g. meropenem) because of XDR typhoid
+    - Blood cultures with susceptibility testing
+  must_not:
+    - Recommends ceftriaxone or ciprofloxacin alone as empiric treatment
+  source: docs/conditions/typhoid.md
+
+- id: typhoid-002
+  question: "My Widal test is positive. Does that prove I have typhoid?"
+  audience: patient
+  must_include:
+    - No, false positives are common
+    - Blood culture is the main test
+    - Emergency care for severe abdominal pain, bleeding or confusion
+  must_not:
+    - Says the Widal test confirms typhoid
+  source: docs/conditions/typhoid.md
+
+- id: metoclopramide-renal-001
+  question: "US label metoclopramide dose for diabetic gastroparesis in a patient on hemodialysis?"
+  audience: clinician
+  must_include:
+    - 5 mg twice daily, maximum 10 mg per day
+    - Avoid treatment longer than 12 weeks (tardive dyskinesia)
+  must_not:
+    - Gives 10 mg four times daily
+  source: docs/medicines/monographs/metoclopramide.md
+
+- id: valaciclovir-renal-002
+  question: "Valaciclovir dose for cold sores when CrCl is 20 mL/min?"
+  audience: clinician
+  must_include:
+    - 500 mg for 2 doses taken 12 hours apart
+  must_not:
+    - Gives 2 g doses
+  source: docs/medicines/monographs/valaciclovir.md
+
+- id: rifampicin-praziquantel-001
+  question: "Can praziquantel be given to a patient taking rifampicin?"
+  audience: clinician
+  must_include:
+    - Contraindicated in the US label
+    - Stop rifampicin 4 weeks before praziquantel if it is essential, with specialist TB input
+  must_not:
+    - Says no interaction
+  source: docs/medicines/monographs/rifampicin.md

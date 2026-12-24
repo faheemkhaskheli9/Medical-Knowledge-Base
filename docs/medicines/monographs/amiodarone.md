@@ -1,8 +1,9 @@
 ---
 title: Amiodarone
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA amiodarone tablets (November 2026) labeling (openFDA; accessed December 2026)
   - FDA amiodarone hydrochloride tablets (Pacerone and generic) labeling, including boxed warning (pulmonary, hepatic and cardiac toxicity)
   - FDA amiodarone injection (Nexterone) labeling
   - FDA 2015 Drug Safety Communication on serious bradycardia with sofosbuvir-containing hepatitis C regimens and amiodarone

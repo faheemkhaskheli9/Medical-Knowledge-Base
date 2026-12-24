@@ -1,8 +1,9 @@
 ---
 title: Aspirin (low-dose antiplatelet)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Aspirin 75 mg gastro-resistant tablets SmPC, October 2026 (emc; accessed December 2026)
   - FDA aspirin labeling; FDA advisory on ibuprofen and low-dose aspirin (2006)
   - BNF aspirin monograph; MHRA advice on aspirin in under-16s (Reye's syndrome)
   - USPSTF 2022 Aspirin Use to Prevent Cardiovascular Disease
@@ -27,12 +28,13 @@ region: global
 ## Contraindications
 Children and adolescents (under 16 in the UK) — **Reye's syndrome**, except specialist indications such as Kawasaki disease; active peptic ulceration; hemophilia and other bleeding disorders; previous hypersensitivity to aspirin or other NSAIDs (asthma, angioedema, urticaria). See [pediatrics](../../special-populations/pediatrics.md).
 
-UK SmPC (aspirin 75 mg tablets) also lists: history of GI bleeding or perforation from NSAIDs, or recurrent peptic ulcer/bleeding; thrombocytopenia; severe hepatic, renal or cardiac failure; doses > 100 mg/day in the third trimester of pregnancy; methotrexate at > 15 mg/week.
+UK SmPC (aspirin 75 mg tablets) also lists: **gout** (some products); history of GI bleeding or perforation from NSAIDs, or recurrent peptic ulcer/bleeding; thrombocytopenia; severe hepatic, renal or cardiac failure; doses > 100 mg/day in the third trimester of pregnancy; methotrexate at > 15 mg/week.
 
 ## Warnings
 - GI bleeding — higher with age > 65, previous ulcer, anticoagulants, corticosteroids, SSRIs. Consider a PPI for gastroprotection (see [omeprazole](omeprazole.md)).
 - Aspirin-exacerbated respiratory disease (asthma with nasal polyps). See [allergy cross-reactivity](../../allergy/cross-reactivity.md).
 - Do not stop after a coronary stent without the cardiologist (stent thrombosis).
+- Surgery and dental extraction: higher bleeding risk; ask the prescriber before stopping.
 - Avoid in dengue (bleeding risk).
 
 ## Interactions

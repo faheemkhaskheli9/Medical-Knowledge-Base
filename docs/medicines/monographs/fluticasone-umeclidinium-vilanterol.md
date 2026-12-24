@@ -3,6 +3,7 @@ title: Fluticasone furoate/umeclidinium/vilanterol (triple inhaler)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Trelegy Ellipta (June 2023) labeling (openFDA; accessed December 2026)
   - FDA Trelegy Ellipta labeling (GSK, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)
 ---
