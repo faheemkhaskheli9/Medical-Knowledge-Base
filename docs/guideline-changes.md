@@ -13,6 +13,10 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Insulin detemir, UK | Levemir FlexPen and Penfill discontinued from end of December 2026; do not start, switch current users; NICE withdrew its basal insulin choice recommendations | NICE NG17 |
+| 2026 | Pulmonary embolism, US | First AHA/ACC guideline: categories A–E replace massive/submassive; LMWH over unfractionated heparin; DOAC over warfarin | AHA/ACC, February 2026 |
+| 2026 | Alzheimer disease, UK | NICE to reconsider lecanemab and donanemab after appeals upheld | NICE, March 2026 |
+| 2026 | Rheumatoid arthritis, Europe | EULAR recommendations updated and shortened to 9 | EULAR, March 2026 |
 | 2026 | Osteoporosis | NICE NG259 (July 2026) sets who to assess and treatment thresholds, including T-score ≤ −1.5 with extra risk; drug choice to follow separately | NICE NG259 |
 | 2026 | Hepatitis C, Pakistan | National elimination programme launched, free testing and treatment | WHO EMRO, May 2026 |
 | 2025 | Drug-resistant TB | New all-oral 6-month BDLLfxC regimen added alongside BPaLM | WHO, April 2025 |

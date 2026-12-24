@@ -3,6 +3,7 @@ title: Hepatitis B (chronic)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Viread and Baraclude labeling (DailyMed; accessed December 2026)
   - NICE CG165 Hepatitis B - chronic (accessed December 2026)
   - WHO Guidelines for chronic hepatitis B, March 2024 (executive summary and published commentaries)
 region: global (UK NICE pathway shown; US/European differences noted)
@@ -39,9 +40,10 @@ Jaundice with confusion, bleeding, abdominal swelling, or vomiting blood → eme
 | Any age: DNA > 20,000 IU/mL and raised ALT as above | Persistently raised ALT alone if DNA testing is unavailable |
 
 **Drugs (specialist-started)**
-- NICE sequence: 48 weeks of peginterferon alfa-2a, then tenofovir disoproxil or entecavir. **WHO prefers tenofovir or entecavir** first.
+- NICE sequence: 48 weeks of peginterferon alfa-2a, then tenofovir disoproxil or entecavir. **WHO prefers [tenofovir](../medicines/monographs/tenofovir.md) or [entecavir](../medicines/monographs/entecavir.md)** first.
 - Decompensated disease: no peginterferon; entecavir, or tenofovir if previous lamivudine resistance.
-- Tenofovir disoproxil: monitor renal function; reduce dose in renal impairment.
+- Tenofovir disoproxil: check creatinine, urine glucose and protein before and during treatment; extend the dose interval if creatinine clearance < 50 mL/min.
+- **Severe flare can follow stopping either drug (US boxed warning).** Monitor for at least several months.
 - **Do not stop antivirals without specialist advice** — severe flares. With cirrhosis, continue long term.
 - Test for HIV first: tenofovir or entecavir alone can cause HIV resistance.
 

@@ -17,6 +17,7 @@ If any of these are present, advise **calling local emergency services immediate
 | Situation | Red flags |
 |-----------|-----------|
 | Possible heart attack | Chest pain/pressure > a few minutes, radiating to arm/jaw/back, with sweating, breathlessness, nausea |
+| Possible pulmonary embolism | Sudden breathlessness, sharp chest pain, coughing blood or fainting, especially with a swollen painful leg |
 | Possible stroke (BE-FAST) | **B**alance loss, **E**yes (vision loss), **F**ace droop, **A**rm/leg weakness, **S**peech difficulty, **T**ime to call |
 | Anaphylaxis | Throat/tongue swelling, wheeze, breathing difficulty, hypotension, collapse after allergen exposure — epinephrine IM first-line |
 | Sepsis | Fever or hypothermia with confusion, fast breathing, low blood pressure, mottled skin, very low urine output. Antimicrobials ideally within 1 hour for shock or probable sepsis |

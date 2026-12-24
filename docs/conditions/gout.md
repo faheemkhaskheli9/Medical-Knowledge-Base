@@ -3,6 +3,7 @@ title: Gout
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - ACR 2020 gout guideline (published summary)
   - NICE NG219 Gout (accessed December 2026)
 region: global (UK NICE pathway shown; US/European differences noted)
 ---
@@ -38,7 +39,7 @@ Ice packs help. A joint or IM steroid injection is an alternative. Do not stop e
 - First line: [allopurinol](../medicines/monographs/allopurinol.md) or febuxostat. **Allopurinol first with major cardiovascular disease.**
 - Start low; check urate **monthly** and increase to target: **< 360 micromol/L (6 mg/dL)**; consider < 300 micromol/L (5 mg/dL) with tophi, chronic arthritis or ongoing flares.
 - Offer colchicine to prevent flares while titrating; low-dose NSAID or steroid if unsuitable.
-- **ACR 2020 (US) difference:** allopurinol first for everyone, including CKD ≥ stage 3; prophylaxis for 3–6 months.
+- **ACR 2020 (US) difference:** allopurinol first for everyone, including CKD ≥ stage 3; start ≤ 100 mg/day (lower in CKD); prophylaxis for at least 3–6 months.
 
 ## Monitoring and follow-up
 Urate and renal function during titration, then urate yearly. Check blood pressure, lipids, glucose and kidney function.

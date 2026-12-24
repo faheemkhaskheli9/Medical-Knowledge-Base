@@ -63,10 +63,12 @@ nav:
       - Answering protocol: guidelines/answering-protocol.md
   - Conditions:
       - Acute coronary syndrome: conditions/acute-coronary-syndrome.md
+      - Anxiety & panic disorder: conditions/anxiety-disorders.md
       - Asthma: conditions/asthma.md
       - Atrial fibrillation: conditions/atrial-fibrillation.md
       - Chronic kidney disease: conditions/chronic-kidney-disease.md
       - COPD: conditions/copd.md
+      - Dementia: conditions/dementia.md
       - Depression: conditions/depression.md
       - Dyslipidemia: conditions/dyslipidemia.md
       - Epilepsy & seizures: conditions/epilepsy.md
@@ -79,12 +81,16 @@ nav:
       - Migraine & headache: conditions/migraine.md
       - Osteoporosis: conditions/osteoporosis.md
       - Pneumonia (community-acquired): conditions/community-acquired-pneumonia.md
+      - Reflux, dyspepsia & H. pylori: conditions/gord-dyspepsia.md
+      - Rheumatoid arthritis: conditions/rheumatoid-arthritis.md
       - Sepsis: conditions/sepsis.md
       - Stable angina: conditions/stable-angina.md
       - Stroke & TIA: conditions/stroke-tia.md
       - Tuberculosis: conditions/tuberculosis.md
+      - Type 1 diabetes: conditions/type-1-diabetes.md
       - Type 2 diabetes: conditions/type-2-diabetes.md
       - Urinary tract infection: conditions/urinary-tract-infection.md
+      - Venous thromboembolism (DVT & PE): conditions/venous-thromboembolism.md
   - Infections & vaccines:
       - Antimicrobial stewardship: infections/antimicrobial-stewardship.md
       - Vaccination: vaccination/vaccination.md
@@ -125,13 +131,16 @@ nav:
           - Corticosteroids (prednisolone): medicines/monographs/corticosteroids.md
           - Cyclobenzaprine: medicines/monographs/cyclobenzaprine.md
           - Dabigatran: medicines/monographs/dabigatran.md
+          - Denosumab: medicines/monographs/denosumab.md
           - Diazepam (benzodiazepines): medicines/monographs/diazepam.md
           - Digoxin: medicines/monographs/digoxin.md
           - Diltiazem (rate-limiting CCBs): medicines/monographs/diltiazem.md
           - Donepezil (cholinesterase inhibitors): medicines/monographs/donepezil.md
           - Doxycycline: medicines/monographs/doxycycline.md
           - Enoxaparin (LMWH): medicines/monographs/enoxaparin.md
+          - Entecavir: medicines/monographs/entecavir.md
           - Epinephrine (adrenaline): medicines/monographs/epinephrine.md
+          - Ethambutol: medicines/monographs/ethambutol.md
           - Ezetimibe: medicines/monographs/ezetimibe.md
           - Famotidine (H2 antagonists): medicines/monographs/famotidine.md
           - Ferrous sulfate (oral iron): medicines/monographs/ferrous-sulfate.md
@@ -142,6 +151,7 @@ nav:
           - Fluticasone/umeclidinium/vilanterol (triple inhaler): medicines/monographs/fluticasone-umeclidinium-vilanterol.md
           - Furosemide (loop diuretics): medicines/monographs/furosemide.md
           - Gabapentin & pregabalin: medicines/monographs/gabapentinoids.md
+          - Glecaprevir/pibrentasvir: medicines/monographs/glecaprevir-pibrentasvir.md
           - Gliclazide (sulfonylureas): medicines/monographs/gliclazide.md
           - Glyceryl trinitrate (nitroglycerin): medicines/monographs/glyceryl-trinitrate.md
           - Hydralazine: medicines/monographs/hydralazine.md
@@ -178,6 +188,7 @@ nav:
           - Phenytoin: medicines/monographs/phenytoin.md
           - Pioglitazone: medicines/monographs/pioglitazone.md
           - Propranolol: medicines/monographs/propranolol.md
+          - Pyrazinamide: medicines/monographs/pyrazinamide.md
           - Rifampicin (rifampin): medicines/monographs/rifampicin.md
           - Rivaroxaban: medicines/monographs/rivaroxaban.md
           - Rosuvastatin: medicines/monographs/rosuvastatin.md
@@ -188,9 +199,11 @@ nav:
           - Sildenafil (PDE5 inhibitors): medicines/monographs/sildenafil.md
           - Simvastatin: medicines/monographs/simvastatin.md
           - Sitagliptin (DPP-4 inhibitors): medicines/monographs/sitagliptin.md
+          - Sofosbuvir/velpatasvir: medicines/monographs/sofosbuvir-velpatasvir.md
           - Spironolactone (MRAs): medicines/monographs/spironolactone.md
           - Sumatriptan (triptans): medicines/monographs/sumatriptan.md
           - Tamsulosin (alpha-blockers): medicines/monographs/tamsulosin.md
+          - Tenofovir: medicines/monographs/tenofovir.md
           - Terbinafine (oral): medicines/monographs/terbinafine.md
           - Thiazide diuretics: medicines/monographs/thiazides.md
           - Ticagrelor: medicines/monographs/ticagrelor.md

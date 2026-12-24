@@ -3,6 +3,7 @@ title: Hepatitis C
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Epclusa, Mavyret and Sovaldi labeling (DailyMed; accessed December 2026)
   - WHO hepatitis C guidelines 2018 and 2022 updates (published summaries)
   - WHO EMRO - Prime Minister's Hepatitis C Elimination Programme, Pakistan (May 2026)
 region: global (WHO approach shown; follow national programme)
@@ -31,15 +32,17 @@ Jaundice with confusion, abdominal swelling, vomiting blood or black stools → 
 | Regimen | Duration (WHO) |
 |---|---|
 | Sofosbuvir + daclatasvir | 12 weeks (24 weeks with compensated cirrhosis or previous treatment) |
-| Sofosbuvir/velpatasvir | 12 weeks |
-| Glecaprevir/pibrentasvir | 8 weeks (longer with some previous treatment) |
+| [Sofosbuvir/velpatasvir](../medicines/monographs/sofosbuvir-velpatasvir.md) | 12 weeks |
+| [Glecaprevir/pibrentasvir](../medicines/monographs/glecaprevir-pibrentasvir.md) | 8 weeks (longer with some previous treatment) |
 
-These come from summaries of the WHO documents; confirm regimen, dose and duration in the current national guideline or label.
+These come from summaries of the WHO documents; the velpatasvir and pibrentasvir rows also match the US labels. Confirm in the current national guideline.
 
 - **Hepatitis B reactivation (US boxed warning):** test before starting; can cause liver failure.
 - **[Amiodarone](../medicines/monographs/amiodarone.md) with sofosbuvir:** serious bradycardia — avoid.
-- **[Rifampicin](../medicines/monographs/rifampicin.md), [carbamazepine](../medicines/monographs/carbamazepine.md), [phenytoin](../medicines/monographs/phenytoin.md), St John's wort:** contraindicated or avoid — treatment failure.
-- Glecaprevir/pibrentasvir: contraindicated in moderate or severe hepatic impairment (Child-Pugh B or C). Check statin interactions.
+- **[Rifampicin](../medicines/monographs/rifampicin.md), [carbamazepine](../medicines/monographs/carbamazepine.md), [phenytoin](../medicines/monographs/phenytoin.md), St John's wort:** contraindicated or not recommended — treatment failure.
+- Glecaprevir/pibrentasvir: contraindicated in moderate or severe hepatic impairment (Child-Pugh B or C). Avoid atorvastatin, simvastatin and lovastatin.
+- PPIs lower velpatasvir levels: avoid if possible.
+- INR and glucose can shift as the liver recovers: monitor warfarin and diabetes medicines.
 - Decompensated cirrhosis: specialist care; no protease inhibitors.
 
 ## Monitoring and follow-up

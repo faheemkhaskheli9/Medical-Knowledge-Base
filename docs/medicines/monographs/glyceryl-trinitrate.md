@@ -3,6 +3,7 @@ title: Glyceryl trinitrate (nitroglycerin, GTN)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Cialis and Viagra labeling (DailyMed; accessed December 2026)
   - FDA Nitrostat labeling (Viatris, DailyMed; accessed December 2026)
   - NICE CG126 Stable angina
 region: global (US and UK labelling differ where stated)
@@ -42,4 +43,4 @@ Headache (common), flushing, dizziness, palpitations; rarely methaemoglobinaemia
 Limited data; use when benefit outweighs risk.
 
 ## Patient counselling points
-Sit, spray or dissolve under the tongue, do not swallow. Keep tablets in the original glass bottle. Ask the time of the last erectile-dysfunction tablet before any nitrate (avoid within 24 h of sildenafil, 48 h of tadalafil). See [stable angina](../../conditions/stable-angina.md).
+Sit, spray or dissolve under the tongue, do not swallow. Keep tablets in the original glass bottle. Ask the time of the last erectile-dysfunction tablet before any nitrate (avoid within 48 h of tadalafil; 24 h is the usual minimum for sildenafil, but its US label says the safe interval is unknown). See [stable angina](../../conditions/stable-angina.md).

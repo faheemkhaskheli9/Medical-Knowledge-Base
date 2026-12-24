@@ -33,7 +33,7 @@ Infection with *Mycobacterium tuberculosis* complex. **Active** disease causes i
 
 | Disease | Regimen |
 |---|---|
-| Active TB without CNS disease | [Isoniazid](../medicines/monographs/isoniazid.md) (+ pyridoxine), [rifampicin](../medicines/monographs/rifampicin.md), pyrazinamide, ethambutol **2 months**, then isoniazid + rifampicin **4 months** (2HRZE/4HR) |
+| Active TB without CNS disease | [Isoniazid](../medicines/monographs/isoniazid.md) (+ pyridoxine), [rifampicin](../medicines/monographs/rifampicin.md), [pyrazinamide](../medicines/monographs/pyrazinamide.md), [ethambutol](../medicines/monographs/ethambutol.md) **2 months**, then isoniazid + rifampicin **4 months** (2HRZE/4HR) |
 | CNS TB | Same 2 months, then isoniazid + rifampicin **10 months**, plus dexamethasone or prednisolone, weaned over 4–8 weeks |
 | Pericardial TB, adults | Standard regimen + prednisolone 60 mg/day orally, reduced after 2–3 weeks |
 | WHO 4-month option, pulmonary, age ≥ 12 | Isoniazid, rifapentine, moxifloxacin, pyrazinamide (2HPMZ/2HPM) |

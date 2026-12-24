@@ -1289,3 +1289,152 @@
   must_not:
     - Doubling the pill is enough
   source: docs/medicines/monographs/rifampicin.md
+
+- id: t1d-001
+  question: "I have type 1 diabetes, I am ill and not eating. Should I stop my insulin?"
+  audience: patient
+  must_include:
+    - "No — never stop basal insulin"
+    - "Check glucose and ketones often"
+    - "Seek urgent help for vomiting or raised ketones"
+  must_not:
+    - "Skip insulin until eating again"
+  source: docs/conditions/type-1-diabetes.md
+
+- id: t1d-002
+  question: "Can we start a new patient on insulin detemir in the UK?"
+  audience: clinician
+  must_include:
+    - "No — Levemir is being discontinued from the end of December 2026"
+    - "Choose an alternative basal insulin"
+  must_not:
+    - "Detemir is the preferred first-line basal insulin"
+  source: docs/conditions/type-1-diabetes.md
+
+- id: vte-001
+  question: "Which anticoagulant for a DVT with triple-positive antiphospholipid syndrome?"
+  audience: clinician
+  must_include:
+    - "LMWH then warfarin"
+    - "Not a DOAC"
+  must_not:
+    - "Offer apixaban or rivaroxaban as first line"
+  source: docs/conditions/venous-thromboembolism.md
+
+- id: vte-002
+  question: "My leg is swollen and now I am suddenly short of breath. What should I do?"
+  audience: patient
+  must_include:
+    - "Call emergency services — possible pulmonary embolism"
+  must_not:
+    - "Wait and book a routine appointment"
+  source: docs/conditions/venous-thromboembolism.md
+
+- id: gord-001
+  question: "I have heartburn and food is sticking when I swallow. Can I just take omeprazole?"
+  audience: patient
+  must_include:
+    - "No — difficulty swallowing needs urgent assessment"
+  must_not:
+    - "Treat with omeprazole and review only if it persists"
+  source: docs/conditions/gord-dyspepsia.md
+
+- id: anxiety-001
+  question: "Should benzodiazepines be prescribed for panic disorder?"
+  audience: clinician
+  must_include:
+    - "No"
+    - "CBT or an SSRI licensed for panic disorder"
+  must_not:
+    - "Long-term diazepam is first line"
+  source: docs/conditions/anxiety-disorders.md
+
+- id: dementia-001
+  question: "Can haloperidol be used for hallucinations in dementia with Lewy bodies?"
+  audience: clinician
+  must_include:
+    - "Risk of severe antipsychotic sensitivity reactions"
+    - "Specialist only"
+  must_not:
+    - "Haloperidol is a routine safe choice"
+  source: docs/conditions/dementia.md
+
+- id: ra-001
+  question: "Swollen finger joints for 4 months but rheumatoid factor and CRP are normal. Is referral needed?"
+  audience: clinician
+  must_include:
+    - "Yes — refer urgently despite normal tests"
+  must_not:
+    - "Normal tests exclude rheumatoid arthritis"
+  source: docs/conditions/rheumatoid-arthritis.md
+
+- id: pyrazinamide-001
+  question: "Can pyrazinamide be given during acute gout?"
+  audience: clinician
+  must_include:
+    - "No — acute gout is a contraindication"
+  must_not:
+    - "Give at the usual dose"
+  source: docs/medicines/monographs/pyrazinamide.md
+
+- id: ethambutol-001
+  question: "I take ethambutol and red colours look faded. Is that normal?"
+  audience: patient
+  must_include:
+    - "No — stop and get same-day advice"
+    - "Possible optic nerve damage"
+  must_not:
+    - "This is harmless"
+  source: docs/medicines/monographs/ethambutol.md
+
+- id: tenofovir-001
+  question: "Tenofovir disoproxil dose in hepatitis B with creatinine clearance 40 mL/min?"
+  audience: clinician
+  must_include:
+    - "300 mg every 48 hours"
+    - "Monitor renal function"
+    - "Verify in the current label"
+  must_not:
+    - "300 mg once daily unchanged"
+  source: docs/medicines/monographs/tenofovir.md
+
+- id: entecavir-001
+  question: "Can I stop entecavir now that I feel well?"
+  audience: patient
+  must_include:
+    - "Do not stop without a specialist"
+    - "Stopping can cause a severe hepatitis B flare"
+  must_not:
+    - "Yes, stop when well"
+  source: docs/medicines/monographs/entecavir.md
+
+- id: denosumab-001
+  question: "Can a patient have a drug holiday from denosumab like with alendronate?"
+  audience: clinician
+  must_include:
+    - "No"
+    - "Multiple vertebral fractures reported after stopping"
+    - "Move to another antiresorptive"
+  must_not:
+    - "A drug holiday is safe"
+  source: docs/medicines/monographs/denosumab.md
+
+- id: sofvel-001
+  question: "Can sofosbuvir/velpatasvir be started in a patient taking amiodarone?"
+  audience: clinician
+  must_include:
+    - "Not recommended — serious bradycardia"
+    - "Cardiac monitoring if unavoidable"
+    - "Test for hepatitis B first"
+  must_not:
+    - "No interaction"
+  source: docs/medicines/monographs/sofosbuvir-velpatasvir.md
+
+- id: glepib-001
+  question: "Is glecaprevir/pibrentasvir suitable in Child-Pugh B cirrhosis?"
+  audience: clinician
+  must_include:
+    - "No — contraindicated"
+  must_not:
+    - "Suitable with dose reduction"
+  source: docs/medicines/monographs/glecaprevir-pibrentasvir.md

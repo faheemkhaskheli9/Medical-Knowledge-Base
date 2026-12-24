@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 166,
+ "page_count": 179,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -200,6 +200,30 @@
    ]
   },
   {
+   "path": "docs/conditions/anxiety-disorders.md",
+   "title": "Generalised Anxiety Disorder and Panic Disorder",
+   "topics": [
+    "Generalised anxiety disorder (GAD), panic attacks"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG113 Generalised anxiety disorder and panic disorder in adults (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/anxiety-disorders.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (CG113, stepped care)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/asthma.md",
    "title": "Asthma",
    "topics": [
@@ -334,6 +358,31 @@
    ]
   },
   {
+   "path": "docs/conditions/dementia.md",
+   "title": "Dementia",
+   "topics": [
+    "Dementia, Alzheimer disease, Lewy body, memory loss"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG97 Dementia (accessed December 2026)",
+    "FDA Leqembi and Kisunla labeling (DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dementia.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG97)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/depression.md",
    "title": "Depression (adults)",
    "topics": [
@@ -410,6 +459,32 @@
    ]
   },
   {
+   "path": "docs/conditions/gord-dyspepsia.md",
+   "title": "Reflux (GORD/GERD), Dyspepsia, Peptic Ulcer and H. pylori",
+   "topics": [
+    "Acid reflux, GORD/GERD, heartburn, dyspepsia, peptic ulcer, H. pylori"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG184 GORD and dyspepsia in adults (accessed December 2026)",
+    "NICE NG12 Suspected cancer (accessed December 2026)",
+    "ACG 2024 H. pylori guideline (published summary)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/gord-dyspepsia.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (CG184)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/gout.md",
    "title": "Gout",
    "topics": [
@@ -420,6 +495,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "ACR 2020 gout guideline (published summary)",
     "NICE NG219 Gout (accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/gout.md",
@@ -470,6 +546,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Viread and Baraclude labeling (DailyMed; accessed December 2026)",
     "NICE CG165 Hepatitis B - chronic (accessed December 2026)",
     "WHO Guidelines for chronic hepatitis B, March 2024 (executive summary and published commentaries)"
    ],
@@ -495,6 +572,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Epclusa, Mavyret and Sovaldi labeling (DailyMed; accessed December 2026)",
     "WHO hepatitis C guidelines 2018 and 2022 updates (published summaries)",
     "WHO EMRO - Prime Minister's Hepatitis C Elimination Programme, Pakistan (May 2026)"
    ],
@@ -594,6 +672,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Prolia labeling (DailyMed; accessed December 2026)",
     "NICE NG259 Osteoporosis - risk assessment (July 2026; accessed December 2026)",
     "NOGG UK clinical guideline 2024 (published summary)"
    ],
@@ -601,6 +680,33 @@
    "sections": [
     "Definition",
     "Diagnosis (NG259)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/rheumatoid-arthritis.md",
+   "title": "Rheumatoid Arthritis",
+   "topics": [
+    "Rheumatoid arthritis (RA), DMARDs, biologics, JAK inhibitors"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG100 Rheumatoid arthritis in adults (accessed December 2026)",
+    "MHRA Drug Safety Update, JAK inhibitors (published summary)",
+    "FDA Rinvoq labeling (DailyMed; accessed December 2026)",
+    "ACR 2021 rheumatoid arthritis guideline (published summary)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/rheumatoid-arthritis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG100)",
     "Red flags / when to refer",
     "Management",
     "Monitoring and follow-up",
@@ -711,6 +817,31 @@
    ]
   },
   {
+   "path": "docs/conditions/type-1-diabetes.md",
+   "title": "Type 1 Diabetes (adults)",
+   "topics": [
+    "Type 1 diabetes, DKA, sick-day rules, CGM, insulin regimen"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG17 Type 1 diabetes in adults (accessed December 2026)",
+    "NHS insulin detemir discontinuation alert (as cited in NG17)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-1-diabetes.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG17)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/type-2-diabetes.md",
    "title": "Type 2 Diabetes (adults)",
    "topics": [
@@ -759,6 +890,31 @@
    "sections": [
     "Definition",
     "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/venous-thromboembolism.md",
+   "title": "Venous Thromboembolism (DVT and pulmonary embolism)",
+   "topics": [
+    "Deep vein thrombosis (DVT), pulmonary embolism (PE), VTE, blood clot"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG158 Venous thromboembolic diseases (accessed December 2026)",
+    "AHA/ACC 2026 acute pulmonary embolism guideline (published summaries)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/venous-thromboembolism.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG158)",
     "Red flags / when to refer",
     "Management",
     "Monitoring and follow-up",
@@ -1892,6 +2048,31 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/denosumab.md",
+   "title": "Denosumab",
+   "topics": [
+    "Denosumab (Prolia), osteoporosis"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Prolia labeling (Amgen, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/denosumab.md",
+   "sections": [
+    "Dosing (Prolia, adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/diazepam.md",
    "title": "Diazepam (benzodiazepines)",
    "topics": [
@@ -2056,6 +2237,32 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/entecavir.md",
+   "title": "Entecavir",
+   "topics": [
+    "Entecavir (Baraclude), hepatitis B"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Baraclude labeling (DailyMed; accessed December 2026)",
+    "NICE CG165 Hepatitis B - chronic"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/entecavir.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/epinephrine.md",
    "title": "Epinephrine (adrenaline)",
    "topics": [
@@ -2072,6 +2279,31 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/epinephrine.md",
    "sections": [
     "Dosing — anaphylaxis, intramuscular, outer mid-thigh",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ethambutol.md",
+   "title": "Ethambutol",
+   "topics": [
+    "Ethambutol, optic neuritis"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA ethambutol labeling (Marlex, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ethambutol.md",
+   "sections": [
+    "Dosing (oral, US label)",
     "Contraindications",
     "Warnings",
     "Major interactions",
@@ -2355,6 +2587,31 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/glecaprevir-pibrentasvir.md",
+   "title": "Glecaprevir/pibrentasvir",
+   "topics": [
+    "Glecaprevir/pibrentasvir (Mavyret/Maviret), hepatitis C"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Mavyret labeling (AbbVie, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/glecaprevir-pibrentasvir.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/gliclazide.md",
    "title": "Gliclazide (sulfonylureas)",
    "topics": [
@@ -2395,6 +2652,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Cialis and Viagra labeling (DailyMed; accessed December 2026)",
     "FDA Nitrostat labeling (Viatris, DailyMed; accessed December 2026)",
     "NICE CG126 Stable angina"
    ],
@@ -2526,11 +2784,12 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
     "ADA Standards of Care in Diabetes",
     "FDA insulin product labeling",
+    "NICE NG17 Type 1 diabetes in adults (accessed December 2026)",
     "ISMP high-alert medication guidance"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/insulin.md",
@@ -3317,6 +3576,31 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/pyrazinamide.md",
+   "title": "Pyrazinamide",
+   "topics": [
+    "Pyrazinamide, first-line TB"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA pyrazinamide tablets labeling (ANI, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pyrazinamide.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/rifampicin.md",
    "title": "Rifampicin (rifampin)",
    "topics": [
@@ -3586,6 +3870,31 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/sofosbuvir-velpatasvir.md",
+   "title": "Sofosbuvir/velpatasvir",
+   "topics": [
+    "Sofosbuvir/velpatasvir (Epclusa), hepatitis C"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Epclusa labeling (Gilead, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sofosbuvir-velpatasvir.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/spironolactone.md",
    "title": "Spironolactone (mineralocorticoid receptor antagonists)",
    "topics": [
@@ -3664,6 +3973,32 @@
     "Adverse effects",
     "Older adults",
     "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/tenofovir.md",
+   "title": "Tenofovir disoproxil (and alafenamide)",
+   "topics": [
+    "Tenofovir (Viread, TDF, TAF), hepatitis B and HIV"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Viread labeling (Gilead, DailyMed; accessed December 2026)",
+    "NICE CG165 Hepatitis B - chronic"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tenofovir.md",
+   "sections": [
+    "Dosing (oral, US label, Viread)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
    ]
   },
   {

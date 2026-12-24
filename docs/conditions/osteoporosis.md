@@ -3,6 +3,7 @@ title: Osteoporosis and Fragility Fracture
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Prolia labeling (DailyMed; accessed December 2026)
   - NICE NG259 Osteoporosis - risk assessment (July 2026; accessed December 2026)
   - NOGG UK clinical guideline 2024 (published summary)
 region: global (UK NICE pathway shown; US/European differences noted)
@@ -41,7 +42,7 @@ NG259 covers risk assessment only; NICE plans separate drug-treatment recommenda
 | Situation | Usual option |
 |---|---|
 | Most people | Oral bisphosphonate — [alendronate](../medicines/monographs/alendronate.md) |
-| Cannot take oral | IV zoledronate, or denosumab |
+| Cannot take oral | IV zoledronate, or [denosumab](../medicines/monographs/denosumab.md) |
 | Very high risk (e.g. multiple vertebral fractures) | Specialist; bone-building drug first (teriparatide, abaloparatide, romosozumab), then an antiresorptive **without delay** (NOGG) |
 | Younger postmenopausal, high fracture risk, low HRT risk | HRT is an option (NOGG 2024) |
 
@@ -55,7 +56,7 @@ NG259 covers risk assessment only; NICE plans separate drug-treatment recommenda
 - Thigh or groin pain on a bisphosphonate or denosumab → X-ray for atypical femur fracture.
 
 ## Special populations
-CKD G4–G5: specialist advice before a bisphosphonate or denosumab (severe hypocalcaemia risk with denosumab).
+CKD G4–G5: specialist advice before a bisphosphonate or denosumab (severe, sometimes fatal hypocalcaemia with denosumab — US boxed warning).
 
 ## Patient information
 Take alendronate with plain water, upright, 30 minutes before food. Tell your dentist. Ask before stopping treatment.
