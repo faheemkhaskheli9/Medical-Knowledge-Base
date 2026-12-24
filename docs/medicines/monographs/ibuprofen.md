@@ -3,6 +3,7 @@ title: Ibuprofen
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - FDA ibuprofen prescription tablets labeling (openFDA; accessed December 2026)
   - FDA ibuprofen labeling (DailyMed)
   - FDA Drug Safety Communication 2020 (NSAIDs at ≥ 20 weeks of pregnancy)
   - BNF Ibuprofen monograph
@@ -29,8 +30,14 @@ region: global
 ## Boxed warnings (US)
 Increased risk of serious cardiovascular thrombotic events and serious GI bleeding/ulceration/perforation.
 
+## Other warnings
+
+- **Serious skin reactions** (SJS/TEN, DRESS, fixed drug eruption) can be fatal: stop at the first sign of rash.
+- New or worse hypertension.
+
 ## Major interactions
 - Anticoagulants/antiplatelets/SSRIs → bleeding risk.
 - ACE inhibitor/ARB + diuretic + NSAID ("triple whammy") → acute kidney injury.
+- ACE inhibitors, thiazide and loop diuretics → reduced blood-pressure or diuretic effect.
 - Lithium, methotrexate → increased levels/toxicity.
 - May reduce antiplatelet effect of low-dose aspirin if taken before it.

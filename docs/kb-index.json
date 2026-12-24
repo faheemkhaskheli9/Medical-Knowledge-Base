@@ -1549,6 +1549,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA amoxicillin capsules labeling (openFDA; accessed December 2026)",
     "FDA amoxicillin and amoxicillin-clavulanate labeling (DailyMed)",
     "BNF Amoxicillin; Co-amoxiclav",
     "AAP 2013 Acute Otitis Media Guideline"
@@ -1655,6 +1656,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Lipitor labeling (openFDA; accessed December 2026)",
     "FDA atorvastatin labeling",
     "2018 AHA/ACC Cholesterol Guideline",
     "FDA 2021 statin pregnancy labeling update"
@@ -1784,6 +1786,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA bisoprolol fumarate labeling (openFDA; accessed December 2026)",
     "EMA/MHRA bisoprolol SmPC",
     "ESC 2021 Heart Failure Guideline",
     "NICE NG136 Hypertension; NICE CG126 Stable angina"
@@ -3029,6 +3032,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA ibuprofen prescription tablets labeling (openFDA; accessed December 2026)",
     "FDA ibuprofen labeling (DailyMed)",
     "FDA Drug Safety Communication 2020 (NSAIDs at ≥ 20 weeks of pregnancy)",
     "BNF Ibuprofen monograph"
@@ -3038,6 +3042,7 @@
     "Dosing",
     "Contraindications / avoid",
     "Boxed warnings (US)",
+    "Other warnings",
     "Major interactions"
    ]
   },
@@ -3600,6 +3605,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Macrobid labeling (openFDA; accessed December 2026)",
     "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
     "IDSA 2010 uncomplicated cystitis guideline",
     "MHRA Drug Safety Update 2014 (renal impairment)",
@@ -3653,6 +3659,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA ondansetron tablets labeling (openFDA; accessed December 2026)",
     "FDA ondansetron (Zofran) labeling; FDA Drug Safety Communication 2012 (QT, 32 mg IV dose withdrawn)",
     "BNF ondansetron monograph",
     "MHRA Drug Safety Update 2019 (first-trimester use and orofacial clefts)"
@@ -3900,6 +3907,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA propranolol tablets labeling (openFDA; accessed December 2026)",
     "FDA propranolol hydrochloride tablets labeling (DailyMed; accessdata.fda.gov 2007 and Inderal 2011 labels)",
     "FDA Inderal XL and InnoPran XL (propranolol extended-release capsules) labeling (accessdata.fda.gov; DailyMed), including boxed warning"
    ],
@@ -4089,6 +4097,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zoloft labeling (openFDA; accessed December 2026)",
     "FDA sertraline labeling (incl. boxed warning)",
     "NICE NG222 Depression in adults",
     "LactMed: Sertraline"
@@ -4570,10 +4579,11 @@
     "Trimethoprim, co-trimoxazole"
    ],
    "folder": "medicines/monographs",
-   "region": "UK (dosing); global (safety)",
+   "region": "UK and US (dosing); global (safety)",
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA trimethoprim tablets labeling (openFDA; accessed December 2026)",
     "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
     "BNF trimethoprim and co-trimoxazole monographs; MHRA advice on co-trimoxazole restrictions",
     "FDA sulfamethoxazole/trimethoprim (Bactrim) labeling"

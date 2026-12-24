@@ -1650,3 +1650,39 @@
   must_not:
     - "Nothing needs checking"
   source: docs/medicines/monographs/levothyroxine.md
+- id: nitrofurantoin-us-renal-001
+  question: "Does the US nitrofurantoin label use the same kidney function cut-off as the UK?"
+  audience: clinician
+  must_include:
+    - "US label: contraindicated at creatinine clearance below 60 mL/min"
+    - "UK: avoid at eGFR below 45 mL/min/1.73 m²"
+  must_not:
+    - "State one cut-off as universal"
+  source: docs/medicines/monographs/nitrofurantoin.md
+- id: atorvastatin-clarithromycin-001
+  question: "What is the maximum atorvastatin dose with clarithromycin?"
+  audience: clinician
+  must_include:
+    - "20 mg once daily (US label)"
+    - "Risk of myopathy and rhabdomyolysis"
+  must_not:
+    - "Say no dose limit applies"
+  source: docs/medicines/monographs/atorvastatin.md
+- id: sertraline-hepatic-001
+  question: "Can I use the usual sertraline dose in moderate liver impairment?"
+  audience: clinician
+  must_include:
+    - "Not recommended in moderate or severe hepatic impairment (US label)"
+    - "Half the usual dose in mild impairment"
+  must_not:
+    - "Say no adjustment is needed"
+  source: docs/medicines/monographs/sertraline.md
+- id: propranolol-overdose-001
+  question: "How is propranolol overdose with low blood pressure treated?"
+  audience: clinician
+  must_include:
+    - "Glucagon 50–150 mcg/kg IV, then 1–5 mg/hour (US label)"
+    - "Contact a poison center"
+  must_not:
+    - "Recommend epinephrine without warning of uncontrolled hypertension"
+  source: docs/medicines/monographs/propranolol.md

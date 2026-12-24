@@ -3,6 +3,7 @@ title: Nitrofurantoin
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Macrobid labeling (openFDA; accessed December 2026)
   - NICE NG109 Urinary tract infection (lower): antimicrobial prescribing
   - IDSA 2010 uncomplicated cystitis guideline
   - MHRA Drug Safety Update 2014 (renal impairment)
@@ -18,6 +19,7 @@ region: global
 | Indication | Dose |
 |------------|------|
 | Uncomplicated cystitis, non-pregnant women | 100 mg modified-release twice daily for 3 days (NICE) or 5 days (IDSA) |
+| US label (adults and children over 12 years) | 100 mg (Macrobid) every 12 hours for 7 days |
 | Cystitis in men, or in pregnancy (not at term) | 100 mg modified-release twice daily for 7 days |
 
 Take with food. Use only for **lower** UTI — it does not reach therapeutic levels in kidney or blood, so **not for pyelonephritis or urosepsis**.
@@ -26,7 +28,7 @@ Take with food. Use only for **lower** UTI — it does not reach therapeutic lev
 Avoid if eGFR < 45 mL/min/1.73 m². A short course (3–7 days) may be used with caution at eGFR 30–44 only for a resistant organism when benefit outweighs risk (MHRA 2014).
 
 ## Contraindications
-eGFR < 45 (as above); G6PD deficiency (hemolysis); pregnancy at term (38–42 weeks), during labour, and infants under 3 months (neonatal hemolysis).
+eGFR < 45 (UK, as above); **the US label is stricter: creatinine clearance < 60 mL/min, anuria or oliguria**; previous jaundice or liver dysfunction with nitrofurantoin; hypersensitivity; G6PD deficiency (hemolysis); pregnancy at term (38–42 weeks), during labour, and infants under 3 months (UK) or under 1 month (US) (neonatal hemolysis).
 
 ## Adverse effects
 - Common: nausea, headache, brown urine (harmless)

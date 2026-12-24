@@ -3,6 +3,7 @@ title: Amoxicillin (± clavulanate)
 last_reviewed: 2026-10-19
 reviewed_by: pending clinical review
 sources:
+  - FDA amoxicillin capsules labeling (openFDA; accessed December 2026)
   - FDA amoxicillin and amoxicillin-clavulanate labeling (DailyMed)
   - BNF Amoxicillin; Co-amoxiclav
   - AAP 2013 Acute Otitis Media Guideline
@@ -33,10 +34,11 @@ Do not exceed the adult dose in children. Co-amoxiclav pediatric doses depend on
 ## Warnings
 - Non-allergic maculopapular rash is common in **infectious mononucleosis (EBV)** — avoid in suspected glandular fever.
 - Co-amoxiclav: cholestatic hepatitis (may appear after stopping), more diarrhea.
+- Severe skin reactions (SJS/TEN, DRESS, AGEP): stop if a rash progresses.
 - *C. difficile*-associated diarrhea.
 
 ## Interactions
-Methotrexate (reduced clearance), warfarin (INR may rise — monitor), allopurinol (more rash).
+Probenecid (raises amoxicillin levels — not recommended together), methotrexate (reduced clearance), warfarin (INR may rise — monitor), allopurinol (more rash).
 
 ## Pregnancy / lactation
 Generally considered safe in pregnancy and breastfeeding.
