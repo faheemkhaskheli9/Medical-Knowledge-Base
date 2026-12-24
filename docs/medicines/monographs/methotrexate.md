@@ -1,8 +1,9 @@
 ---
 title: Methotrexate (low-dose, non-oncology)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA methotrexate tablets (December 2026) labeling (openFDA; accessed December 2026)
   - Methotrexate tablets US labeling (DailyMed) and Methotrexate Orion SmPC (emc, UK; accessed December 2026)
   - FDA methotrexate tablet labeling (boxed warning)
   - BNF methotrexate monograph; MHRA/NPSA advice on once-weekly dosing
@@ -19,7 +20,8 @@ region: global
 ## Dosing (adult, oral, **once weekly on the same day**)
 | Indication | Dose |
 |------------|------|
-| Rheumatoid arthritis | Start 7.5 mg once weekly; adjust by specialist according to response; max 25 mg once weekly (BNF) |
+| Rheumatoid arthritis | Start 7.5 mg once weekly; adjust by specialist according to response; max 25 mg once weekly (BNF). US label: serious toxicity rises above 20 mg once weekly |
+| Polyarticular juvenile idiopathic arthritis (US label) | Start 10 mg/m² once weekly; serious toxicity rises above 30 mg/m² once weekly |
 | Psoriasis | 10–25 mg once weekly, **maximum 30 mg/week** (US label); UK SmPC: usual 7.5–15 mg, **maximum 25 mg/week**. Bone-marrow toxicity rises above 20 mg/week |
 | Folic acid co-prescription | Reduces mucosal, GI and liver adverse effects — BNF: folic acid 5 mg once weekly on a **different** day from methotrexate; regimens vary by country |
 

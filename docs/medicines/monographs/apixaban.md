@@ -1,8 +1,9 @@
 ---
 title: Apixaban
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Eliquis (December 2026) labeling (openFDA; accessed December 2026)
   - Apixaban 2.5 mg SmPC (emc, UK; accessed December 2026)
   - FDA Eliquis labeling (DailyMed; accessed December 2026)
   - FDA apixaban (Eliquis) labeling
@@ -21,12 +22,13 @@ region: global
 | AF dose reduction | 2.5 mg twice daily if **≥ 2 of**: age ≥ 80 years, weight ≤ 60 kg, serum creatinine ≥ 1.5 mg/dL (133 µmol/L) |
 | VTE treatment | 10 mg twice daily for 7 days, then 5 mg twice daily |
 | Extended VTE prevention (after ≥ 6 months treatment) | 2.5 mg twice daily |
-| VTE prophylaxis after hip/knee replacement | 2.5 mg twice daily |
+| VTE prophylaxis after hip/knee replacement | 2.5 mg twice daily, first dose 12–24 h after surgery; hip 35 days, knee 12 days (US label) |
 
 Missed dose: take as soon as remembered on the same day, then resume twice daily; do not double.
 
 - **CrCl 15–29 mL/min (UK SmPC):** AF 2.5 mg twice daily; use with caution for VTE.
 - **End-stage kidney disease on hemodialysis (US label):** usual recommended dose; not studied in the main trials. Other countries differ.
+- **Before elective surgery (US label):** stop at least 48 h before if bleeding risk is moderate or high, at least 24 h if low.
 - **Children (US label):** weight-based VTE treatment from birth, after at least 5 days of initial anticoagulant — specialist.
 
 ## Boxed warnings (US label)

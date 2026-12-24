@@ -1893,3 +1893,42 @@
   must_not:
     - Says no interaction
   source: docs/medicines/monographs/rifampicin.md
+
+- id: pregabalin-renal-001
+  question: "What is the pregabalin dose range for an adult with creatinine clearance 25 mL/min?"
+  audience: clinician
+  must_include:
+    - 25–150 mg/day in total, in 1–2 doses (US label)
+    - Extra dose after hemodialysis if on dialysis
+  must_not:
+    - Recommends 600 mg/day
+  source: docs/medicines/monographs/gabapentinoids.md
+
+- id: ciprofloxacin-renal-001
+  question: "How should oral ciprofloxacin be dosed in an adult with creatinine clearance 20 mL/min?"
+  audience: clinician
+  must_include:
+    - 250–500 mg every 18 hours (US label)
+  must_not:
+    - Says no adjustment is needed
+  source: docs/medicines/monographs/ciprofloxacin.md
+
+- id: acetaminophen-iv-001
+  question: "What is the maximum IV acetaminophen dose for an adult weighing 45 kg?"
+  audience: clinician
+  must_include:
+    - 15 mg/kg per dose and 75 mg/kg in 24 hours, counting all routes and products (US label)
+  must_not:
+    - 1 g per dose
+    - 4 g per day
+  source: docs/medicines/monographs/paracetamol.md
+
+- id: quetiapine-cyp3a4-001
+  question: "A patient on quetiapine needs ketoconazole. What does the US label say about the quetiapine dose?"
+  audience: clinician
+  must_include:
+    - Reduce quetiapine to one sixth of the original dose with a strong CYP3A4 inhibitor
+    - Increase it again when the inhibitor is stopped
+  must_not:
+    - Says no change is needed
+  source: docs/medicines/monographs/antipsychotics.md

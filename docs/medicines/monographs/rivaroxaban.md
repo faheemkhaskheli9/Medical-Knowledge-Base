@@ -1,8 +1,9 @@
 ---
 title: Rivaroxaban
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Xarelto (December 2026) labeling (openFDA; accessed December 2026)
   - FDA rivaroxaban (Xarelto) tablets and oral suspension labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)
   - EMA Xarelto SmPC (10 mg, 15 mg and 20 mg film-coated tablets)
   - EHRA Practical Guide on the use of NOACs/DOACs in patients with atrial fibrillation

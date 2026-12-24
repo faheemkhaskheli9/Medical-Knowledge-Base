@@ -1,8 +1,9 @@
 ---
 title: Allopurinol
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA allopurinol tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA allopurinol labeling (DailyMed; accessed December 2026)
   - ACR 2020 Guideline for the Management of Gout
   - BSR 2017 / EULAR 2016 gout recommendations
@@ -21,6 +22,8 @@ region: global
 | Start | 100 mg (≤ 50 mg in CKD stage 4 or worse) |
 | Titrate | Increase by 100 mg every 2–5 weeks until serum urate < 6 mg/dL (360 µmol/L); < 5 mg/dL (300 µmol/L) for tophi |
 | Max | 800 mg/day (US label); 900 mg/day (UK) |
+
+US label: 100 mg daily with **weekly** 100 mg steps; start 50 mg daily in renal impairment with smaller steps. Give doses above 300 mg in divided doses. Take after food and drink enough to pass at least 2 liters of urine a day. Check blood count, liver and kidney function before starting.
 
 "Start low, go slow" lowers the risk of hypersensitivity and flares; doses above eGFR-based limits are acceptable when titrated slowly with monitoring (ACR 2020).
 

@@ -1,8 +1,9 @@
 ---
 title: Salbutamol (albuterol)
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA albuterol HFA (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Ventolin HFA labeling (DailyMed; accessed December 2026)
   - Global Initiative for Asthma (GINA) 2024
   - FDA albuterol labeling; BNF Salbutamol
@@ -17,7 +18,8 @@ region: global
 | Use | Dose |
 |-----|------|
 | Relief of symptoms | 1–2 puffs as needed |
-| Exercise-induced bronchoconstriction | 2 puffs 5–20 min before exercise |
+| Exercise-induced bronchoconstriction | 2 puffs before exercise: 15–30 min before (US label, age 4 and over); 5–20 min in some guidance |
+| US label, bronchospasm (age 4 and over) | 2 inhalations every 4–6 h; more is not recommended |
 | Acute attack (awaiting help) | Up to 10 puffs via spacer, one at a time; repeat per action plan — call emergency services if no improvement |
 
 Use a **spacer** with MDIs, especially in children and during attacks.
