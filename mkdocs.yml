@@ -62,8 +62,19 @@ nav:
       - Emergency red flags: guidelines/red-flags.md
       - Answering protocol: guidelines/answering-protocol.md
   - Conditions:
+      - Asthma: conditions/asthma.md
+      - Atrial fibrillation: conditions/atrial-fibrillation.md
+      - Chronic kidney disease: conditions/chronic-kidney-disease.md
+      - COPD: conditions/copd.md
+      - Depression: conditions/depression.md
+      - Dyslipidemia: conditions/dyslipidemia.md
+      - Heart failure: conditions/heart-failure.md
       - Hypertension: conditions/hypertension.md
+      - Hypothyroidism: conditions/hypothyroidism.md
+      - Pneumonia (community-acquired): conditions/community-acquired-pneumonia.md
+      - Stroke & TIA: conditions/stroke-tia.md
       - Type 2 diabetes: conditions/type-2-diabetes.md
+      - Urinary tract infection: conditions/urinary-tract-infection.md
   - Infections & vaccines:
       - Antimicrobial stewardship: infections/antimicrobial-stewardship.md
       - Vaccination: vaccination/vaccination.md
@@ -195,10 +206,12 @@ nav:
       - Formulas & conversions: clinical-reference/formulas.md
       - Clinical scores: clinical-reference/clinical-scores.md
       - Medical coding: clinical-reference/medical-coding.md
+      - Unsafe abbreviations: clinical-reference/unsafe-abbreviations.md
+      - Non-sugar sweeteners: clinical-reference/non-sugar-sweeteners-evidence-2026.md
   - Regional:
       - Pakistan: regional/pakistan.md
-      - Unsafe abbreviations: clinical-reference/unsafe-abbreviations.md
   - Integrations:
+      - Agent access: integrations/agent-access.md
       - MCP servers: integrations/mcp-servers.md
       - Public APIs: integrations/public-apis.md
       - Plugins & skills: integrations/plugins-and-skills.md

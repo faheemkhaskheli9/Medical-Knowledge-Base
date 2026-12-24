@@ -1,0 +1,210 @@
+# Medical Knowledge Base
+
+> Source-cited medical reference for AI assistants: medicines, conditions, interactions, emergencies and lab values. Reference only, not medical advice. Unless a page names a reviewer, it has not been checked by a licensed clinician.
+
+Read the rules first. Check red flags on every symptom question. Verify doses, interactions and thresholds against a current label or guideline.
+
+## Start here
+
+- [Answering rules](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md): required reading for any medical answer
+- [Emergency red flags](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guidelines/red-flags.md): check first for symptoms
+- [Topic index](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/KB-INDEX.md): question-to-file map
+- [JSON index](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/kb-index.json): metadata, sections and sources for every page
+
+## Reference
+
+- [Guideline Change Log](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guideline-changes.md): Recent guideline changes
+- [Trusted Sources](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/sources.md): All medical questions, clinical answer rules, source quality
+
+## Allergy
+
+- [Drug Allergy and Cross-Reactivity](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/allergy/cross-reactivity.md): Drug allergy, penicillin/cephalosporin, sulfa, contrast
+
+## Clinical reference
+
+- [Clinical Scores](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/clinical-scores.md): Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, NEWS2, GCS, Wells)
+- [Clinical Formulas](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/formulas.md): Medical calculations
+- [Adult Lab Reference Ranges](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/lab-reference-ranges.md): Lab measurements and typical reference intervals
+- [Medical Coding Systems](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/medical-coding.md): ICD-10/ICD-11, SNOMED, LOINC, ATC
+- [Non-sugar sweeteners - sucralose and acesulfame K (evidence update, 2026)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md): Sucralose, acesulfame K, non-sugar sweeteners, diet drinks
+- [Unsafe Abbreviations](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/unsafe-abbreviations.md): Medication orders and unsafe shorthand
+
+## Conditions
+
+- [Asthma](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/asthma.md): Asthma, wheeze, inhalers, AIR and MART
+- [Atrial Fibrillation (AF)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atrial-fibrillation.md): Atrial fibrillation (AF), anticoagulation, rate and rhythm control
+- [Chronic Kidney Disease (CKD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/chronic-kidney-disease.md): Chronic kidney disease (CKD), albuminuria, eGFR stages
+- [Community-Acquired Pneumonia (CAP)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/community-acquired-pneumonia.md): Pneumonia (CAP), chest infection, CURB-65 treatment
+- [Chronic Obstructive Pulmonary Disease (COPD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/copd.md): COPD, emphysema, chronic bronchitis, long-term oxygen
+- [Depression (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/depression.md): Depression, low mood, antidepressant choice and stopping
+- [Dyslipidemia and Cardiovascular Prevention](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dyslipidemia.md): High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins
+- [Heart Failure (chronic)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/heart-failure.md): Heart failure, HFrEF, HFpEF, NT-proBNP
+- [Hypertension (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypertension.md): Hypertension
+- [Hypothyroidism (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md): Hypothyroidism, underactive thyroid, TSH
+- [Stroke and Transient Ischaemic Attack (TIA)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stroke-tia.md): Stroke, TIA, mini-stroke, thrombolysis, thrombectomy
+- [Type 2 Diabetes (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-2-diabetes.md): Type 2 diabetes, hypoglycemia, sick-day rules
+- [Urinary Tract Infection (UTI)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/urinary-tract-infection.md): Urinary tract infection (UTI), cystitis, pyelonephritis, bacteriuria
+
+## First aid
+
+- [First Aid](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/first-aid/first-aid.md): First aid, CPR, choking, burns, seizure, anaphylaxis, snake bite, heat stroke
+
+## Guidelines
+
+- [Answering Protocol](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guidelines/answering-protocol.md): All medical questions, clinical answer rules, source quality
+
+## Infections
+
+- [Antimicrobial Stewardship and Common Infections](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/infections/antimicrobial-stewardship.md): Antibiotic choice, resistance, AWaRe
+
+## Integrations
+
+- [Agent Access](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/agent-access.md): Searching this repository from an AI agent (command line, MCP server, JSON index, llms.txt)
+- [Medical MCP Servers and Connectors](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/mcp-servers.md): Current drug labels, research and clinical trials
+- [Plugins and Skills](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/plugins-and-skills.md): Agent skills and connector options
+- [Free Public Medical APIs](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/public-apis.md): Current drug labels, research and clinical trials
+
+## Interactions
+
+- [Major Drug–Drug Interactions](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/interactions/major-interactions.md): Major drug interactions
+
+## Medicines
+
+- [Drug Names by Region](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/drug-names-by-region.md): Brand vs generic, INN vs US names
+- [Herb, Supplement, and Food–Drug Interactions](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/herb-drug-interactions.md): Herbal/supplement/food interactions
+- [High-Alert Medications](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/high-alert-medications.md): Medication safety and high-risk drug classes
+- [Look-Alike / Sound-Alike Drug Names](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/look-alike-sound-alike.md): Confusable drug names
+
+## Medicines: monographs
+
+- [ACE Inhibitors (lisinopril, ramipril, enalapril)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ace-inhibitors.md): Lisinopril, ramipril, enalapril (ACE inhibitors)
+- [Alendronate (bisphosphonates)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/alendronate.md): Alendronate, bisphosphonates, administration, osteonecrosis of the jaw
+- [Allopurinol](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/allopurinol.md): Allopurinol, gout urate-lowering, HLA-B*58:01
+- [Amiodarone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amiodarone.md): Amiodarone, pulmonary/thyroid/liver toxicity, warfarin and digoxin interactions
+- [Amitriptyline (tricyclic antidepressants)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amitriptyline.md): Amitriptyline, tricyclic antidepressants, neuropathic pain, overdose
+- [Amlodipine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amlodipine.md): Amlodipine
+- [Amoxicillin (± clavulanate)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amoxicillin.md): Amoxicillin, co-amoxiclav
+- [Antipsychotics](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/antipsychotics.md): Antipsychotics, clozapine
+- [Apixaban](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/apixaban.md): Apixaban, DOACs
+- [Aspirin (low-dose antiplatelet)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/aspirin.md): Aspirin (low-dose), antiplatelet, primary prevention
+- [Atorvastatin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/atorvastatin.md): Atorvastatin, statins
+- [Azithromycin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azithromycin.md): Azithromycin, macrolides
+- [Baclofen](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/baclofen.md): Baclofen, spasticity, withdrawal, intrathecal pump, toxicity in renal impairment
+- [Bisoprolol (beta-blockers)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bisoprolol.md): Bisoprolol, metoprolol, beta-blockers
+- [Bupropion](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bupropion.md): Bupropion, smoking cessation, seizure risk, maximum dose, CYP2D6 interactions
+- [Buspirone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/buspirone.md): Buspirone, anxiolytic dosing, MAOI contraindication, CYP3A4 inhibitors and grapefruit
+- [Carbamazepine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/carbamazepine.md): Carbamazepine, HLA-B*15:02, enzyme induction, trigeminal neuralgia
+- [Carbimazole (thionamides)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/carbimazole.md): Carbimazole, methimazole, propylthiouracil (antithyroid), agranulocytosis
+- [Cefalexin (cephalexin)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/cefalexin.md): Cefalexin (cephalexin), first-generation cephalosporins, penicillin allergy
+- [Cetirizine (non-sedating antihistamines)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/cetirizine.md): Cetirizine, loratadine, fexofenadine (antihistamines)
+- [Ciprofloxacin (fluoroquinolones)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ciprofloxacin.md): Ciprofloxacin, fluoroquinolones
+- [Citalopram](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/citalopram.md): Citalopram, escitalopram, QT prolongation, maximum dose in older adults
+- [Clarithromycin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clarithromycin.md): Clarithromycin, macrolides, CYP3A4 interactions, statins and colchicine
+- [Clindamycin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clindamycin.md): Clindamycin, lincosamides, C. difficile boxed warning, oesophageal irritation, CYP3A4 inducers
+- [Clonidine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clonidine.md): Clonidine, central alpha-2 agonists, rebound hypertension on withdrawal, beta-blocker sequencing, mg vs micrograms, child poisoning
+- [Clopidogrel (P2Y12 inhibitors)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clopidogrel.md): Clopidogrel, P2Y12 inhibitors, CYP2C19
+- [Colchicine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/colchicine.md): Colchicine, gout flares
+- [Systemic Corticosteroids (prednisolone)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/corticosteroids.md): Prednisolone, steroid equivalents, tapering
+- [Cyclobenzaprine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/cyclobenzaprine.md): Cyclobenzaprine, muscle relaxants, short-term use only, MAOI and serotonin syndrome, tricyclic-like cardiac contraindications, older adults
+- [Dabigatran](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/dabigatran.md): Dabigatran, direct thrombin inhibitor, renal dosing, idarucizumab
+- [Diazepam (benzodiazepines)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/diazepam.md): Diazepam, benzodiazepines, opioid co-prescribing, withdrawal
+- [Digoxin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/digoxin.md): Digoxin, levels and toxicity
+- [Diltiazem (rate-limiting calcium-channel blockers)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/diltiazem.md): Diltiazem, verapamil (rate-limiting calcium-channel blockers), AV block, simvastatin dose limit
+- [Donepezil](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/donepezil.md): Donepezil, cholinesterase inhibitors, dementia, bradycardia
+- [Doxycycline](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/doxycycline.md): Doxycycline, tetracyclines
+- [Enoxaparin (low molecular weight heparins)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/enoxaparin.md): Enoxaparin, dalteparin (LMWH), renal dosing, protamine
+- [Ezetimibe](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ezetimibe.md): Ezetimibe, cholesterol absorption inhibitor, statin add-on, bile acid sequestrant timing, ciclosporin, hepatic impairment
+- [Famotidine (H2-receptor antagonists)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/famotidine.md): Famotidine, H2-receptor antagonists, renal dosing
+- [Ferrous sulfate (oral iron)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ferrous-sulfate.md): Ferrous sulfate, oral iron, iron-deficiency anemia, iron overdose
+- [Finasteride (5-alpha-reductase inhibitors)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/finasteride.md): Finasteride, dutasteride (5-alpha-reductase inhibitors), PSA
+- [Flucloxacillin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/flucloxacillin.md): Flucloxacillin, anti-staphylococcal penicillin, cholestatic jaundice, paracetamol metabolic acidosis
+- [Fluconazole](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluconazole.md): Fluconazole, azole antifungals, CYP interactions
+- [Fluoxetine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluoxetine.md): Fluoxetine, SSRIs, 5-week MAOI washout, CYP2D6 inhibition, hyponatremia, bleeding
+- [Furosemide (loop diuretics)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/furosemide.md): Furosemide, loop diuretics, bumetanide
+- [Gabapentin and pregabalin (gabapentinoids)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gabapentinoids.md): Gabapentin, pregabalin (gabapentinoids)
+- [Gliclazide (sulfonylureas)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gliclazide.md): Gliclazide, glimepiride, glipizide (sulfonylureas), hypoglycemia
+- [Hydralazine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydralazine.md): Hydralazine, direct vasodilators, drug-induced lupus, reflex tachycardia, coronary artery disease contraindication, BiDil
+- [Hydroxychloroquine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydroxychloroquine.md): Hydroxychloroquine, retinal screening
+- [Hydroxyzine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydroxyzine.md): Hydroxyzine, sedating antihistamines, QT prolongation, MHRA maximum daily dose, older adults, early pregnancy
+- [Ibuprofen](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ibuprofen.md): Ibuprofen
+- [Insulin Types](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/insulin.md): Insulin types
+- [Isosorbide mononitrate (oral nitrates)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/isosorbide-mononitrate.md): Isosorbide mononitrate, oral nitrates, angina, nitrate-free interval, PDE5 inhibitor and riociguat contraindication
+- [Lamotrigine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lamotrigine.md): Lamotrigine, titration, rash
+- [Levetiracetam](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levetiracetam.md): Levetiracetam
+- [Levothyroxine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levothyroxine.md): Levothyroxine
+- [Lithium](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lithium.md): Lithium
+- [Losartan (ARBs)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/losartan.md): Losartan, valsartan, candesartan (ARBs)
+- [Meloxicam](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/meloxicam.md): Meloxicam, NSAID boxed warnings, 15 mg daily maximum, CABG contraindication, pregnancy after 20 weeks
+- [Metformin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metformin.md): Metformin
+- [Methotrexate (low-dose, non-oncology)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/methotrexate.md): Methotrexate (weekly dosing), DMARD monitoring
+- [Methylphenidate](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/methylphenidate.md): Methylphenidate, ADHD stimulants, abuse and misuse, MAOI contraindication, cardiac risk, growth
+- [Metoclopramide](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metoclopramide.md): Metoclopramide, dose and duration limits, tardive dyskinesia
+- [Metronidazole](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metronidazole.md): Metronidazole, anaerobes, alcohol interaction
+- [Mirtazapine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/mirtazapine.md): Mirtazapine, agranulocytosis, sedation
+- [Montelukast](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/montelukast.md): Montelukast, leukotriene antagonists, neuropsychiatric warning
+- [Naproxen](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/naproxen.md): Naproxen, NSAID boxed warnings, CABG contraindication, pregnancy after 20 weeks, lithium and methotrexate
+- [Nifedipine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/nifedipine.md): Nifedipine, dihydropyridine calcium-channel blockers, immediate-release not for acute blood pressure lowering, extended-release GI obstruction
+- [Nitrofurantoin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/nitrofurantoin.md): Nitrofurantoin, uncomplicated cystitis
+- [Omeprazole (proton pump inhibitors)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/omeprazole.md): Omeprazole, PPIs
+- [Ondansetron](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ondansetron.md): Ondansetron, antiemetics, QT
+- [Opioids (morphine, oxycodone, tramadol, codeine)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/opioids.md): Opioids, morphine equivalents, tramadol, codeine
+- [Oseltamivir](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/oseltamivir.md): Oseltamivir, influenza treatment and prophylaxis, renal dosing, neuropsychiatric events, live attenuated influenza vaccine timing
+- [Oxybutynin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/oxybutynin.md): Oxybutynin, bladder antimuscarinics, overactive bladder, anticholinergic burden in older adults
+- [Paracetamol (acetaminophen)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/paracetamol.md): Paracetamol/acetaminophen
+- [Paroxetine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/paroxetine.md): Paroxetine, SSRIs, CYP2D6 inhibition and tamoxifen, first-trimester cardiac malformations, discontinuation syndrome, thioridazine and pimozide
+- [Phenoxymethylpenicillin (penicillin V)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/phenoxymethylpenicillin.md): Phenoxymethylpenicillin (penicillin V), acute sore throat, NICE NG84 dosing, penicillin allergy, methotrexate interaction
+- [Phenytoin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/phenytoin.md): Phenytoin, levels, non-linear kinetics, IV infusion rate
+- [Pioglitazone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pioglitazone.md): Pioglitazone, thiazolidinediones, heart failure boxed warning, bladder cancer, gemfibrozil dose limit
+- [Propranolol](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/propranolol.md): Propranolol, non-selective beta-blockers, asthma contraindication, migraine prophylaxis, abrupt withdrawal, masked hypoglycaemia
+- [Rivaroxaban](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rivaroxaban.md): Rivaroxaban, factor Xa inhibitors, renal dosing, take with food
+- [Rosuvastatin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rosuvastatin.md): Rosuvastatin, statin dose limits, Asian ancestry, ciclosporin and gemfibrozil, 40 mg contraindications
+- [Salbutamol (albuterol)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/salbutamol.md): Salbutamol/albuterol, asthma relievers
+- [Semaglutide](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/semaglutide.md): Semaglutide (Ozempic, Wegovy, Rybelsus), GLP-1 receptor agonists, dose escalation, thyroid C-cell boxed warning, pancreatitis, NAION, aspiration with anaesthesia
+- [Sertraline](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sertraline.md): Sertraline, SSRIs
+- [SGLT2 inhibitors (empagliflozin, dapagliflozin)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sglt2-inhibitors.md): Empagliflozin, dapagliflozin (SGLT2 inhibitors), euglycemic DKA
+- [Sildenafil (PDE5 inhibitors)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sildenafil.md): Sildenafil, tadalafil (PDE5 inhibitors), nitrate contraindication, alpha-blockers
+- [Simvastatin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/simvastatin.md): Simvastatin, statin dose limits with interacting drugs, strong CYP3A4 inhibitor contraindication, 80 mg restriction
+- [Sitagliptin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sitagliptin.md): Sitagliptin, DPP-4 inhibitors (gliptins), renal dosing, pancreatitis
+- [Spironolactone (mineralocorticoid receptor antagonists)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/spironolactone.md): Spironolactone, eplerenone (MRAs)
+- [Sumatriptan (triptans)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sumatriptan.md): Sumatriptan, triptans, migraine, cardiovascular contraindications
+- [Tamsulosin (alpha-blockers)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tamsulosin.md): Tamsulosin, alpha-blockers, BPH, floppy iris
+- [Terbinafine (oral)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/terbinafine.md): Terbinafine (oral), onychomycosis, hepatotoxicity, taste and smell loss, CYP2D6 inhibition
+- [Thiazide and thiazide-like diuretics](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/thiazides.md): Indapamide, chlortalidone, hydrochlorothiazide (thiazides)
+- [Ticagrelor](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ticagrelor.md): Ticagrelor, P2Y12 inhibitors, aspirin dose, CYP3A interactions, dyspnea
+- [Tizanidine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tizanidine.md): Tizanidine, muscle relaxants, spasticity, fluvoxamine and ciprofloxacin contraindication, hypotension, withdrawal
+- [Topiramate](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/topiramate.md): Topiramate, migraine prevention, pregnancy prevention programme, angle-closure glaucoma
+- [Tranexamic acid](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tranexamic-acid.md): Tranexamic acid, antifibrinolytics, heavy menstrual bleeding, IV-only route error
+- [Trazodone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/trazodone.md): Trazodone, antidepressant dosing, priapism, QT prolongation, MAOIs
+- [Trimethoprim and co-trimoxazole](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/trimethoprim.md): Trimethoprim, co-trimoxazole
+- [Valaciclovir (valacyclovir) and aciclovir](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/valaciclovir.md): Valaciclovir (valacyclovir), aciclovir (acyclovir), herpes simplex and zoster, renal dosing, neurotoxicity
+- [Valproate (sodium valproate, valproic acid)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/valproate.md): Valproate
+- [Venlafaxine (SNRIs)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/venlafaxine.md): Venlafaxine, duloxetine (SNRIs), blood pressure, discontinuation
+- [Warfarin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/warfarin.md): Warfarin
+- [Zolpidem and zopiclone (Z-drugs)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/zolpidem.md): Zolpidem, zopiclone (Z-drugs), insomnia, complex sleep behaviors, next-day impairment
+
+## Mental health
+
+- [Mental Health Crisis Support](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/mental-health/crisis-support.md): Suicide/self-harm and crisis lines
+
+## Pharmacogenomics
+
+- [Pharmacogenomics — Key Gene–Drug Pairs](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/pharmacogenomics/gene-drug-pairs.md): Genetic testing before prescribing
+
+## Regional
+
+- [Pakistan — Regional Context](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/regional/pakistan.md): Pakistan-specific context
+
+## Special populations
+
+- [Older Adults](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/older-adults.md): Older adults
+- [Pediatrics](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/pediatrics.md): Children and adolescents
+- [Pregnancy and Lactation](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/pregnancy-lactation.md): Pregnancy and breastfeeding
+- [Renal and Hepatic Impairment](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/renal-hepatic.md): Kidney/liver disease and dosing considerations
+
+## Toxicology
+
+- [Poisoning and Antidotes](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/toxicology/antidotes.md): Poisoning, overdose, antidotes
+
+## Vaccination
+
+- [Vaccination](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/vaccination/vaccination.md): Vaccines and schedules

@@ -1,6 +1,7 @@
 ---
 title: Pharmacogenomics — Key Gene–Drug Pairs
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - CPIC guidelines (cpicpgx.org)
   - FDA Table of Pharmacogenetic Associations

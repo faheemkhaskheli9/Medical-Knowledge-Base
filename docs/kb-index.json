@@ -1,0 +1,3826 @@
+{
+ "name": "Medical Knowledge Base",
+ "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
+ "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
+ "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
+ "page_count": 149,
+ "pages": [
+  {
+   "path": "docs/allergy/cross-reactivity.md",
+   "title": "Drug Allergy and Cross-Reactivity",
+   "topics": [
+    "Drug allergy, penicillin/cephalosporin, sulfa, contrast"
+   ],
+   "folder": "allergy",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "AAAAI/ACAAI Drug Allergy Practice Parameter 2022",
+    "CDC influenza vaccine recommendations (egg allergy)",
+    "ACR Manual on Contrast Media"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/allergy/cross-reactivity.md",
+   "sections": [
+    "Penicillin allergy",
+    "Beta-lactam cross-reactivity",
+    "Other common questions"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/clinical-scores.md",
+   "title": "Clinical Scores",
+   "topics": [
+    "Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, NEWS2, GCS, Wells)"
+   ],
+   "folder": "clinical-reference",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "Lip GY et al. Chest 2010 (CHA2DS2-VASc)",
+    "2024 ESC Atrial Fibrillation Guidelines (CHA2DS2-VA)",
+    "2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline",
+    "Pisters R et al. Chest 2010 (HAS-BLED)",
+    "Lim WS et al. Thorax 2003 (CURB-65)",
+    "Singer M et al. JAMA 2016 (Sepsis-3, qSOFA); Surviving Sepsis Campaign 2026",
+    "Royal College of Physicians. National Early Warning Score (NEWS) 2, 2017",
+    "Teasdale G, Jennett B. Lancet 1974 (GCS)",
+    "Wells PS et al. Thromb Haemost 2000 (Wells PE)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/clinical-scores.md",
+   "sections": [
+    "CHA₂DS₂-VASc — stroke risk in atrial fibrillation",
+    "HAS-BLED — bleeding risk on anticoagulation",
+    "CURB-65 — community-acquired pneumonia severity",
+    "qSOFA",
+    "NEWS2 — acute illness in adults (≥ 16 years, not pregnant)",
+    "Glasgow Coma Scale (GCS)",
+    "Wells score — pulmonary embolism"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/formulas.md",
+   "title": "Clinical Formulas",
+   "topics": [
+    "Medical calculations"
+   ],
+   "folder": "clinical-reference",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "Cockcroft DW, Gault MH. Nephron 1976",
+    "Inker LA et al. NEJM 2021 (CKD-EPI 2021 race-free equation)",
+    "Mosteller RD. NEJM 1987"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/formulas.md",
+   "sections": [
+    "Unit conversions"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/lab-reference-ranges.md",
+   "title": "Adult Lab Reference Ranges",
+   "topics": [
+    "Lab measurements and typical reference intervals"
+   ],
+   "folder": "clinical-reference",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "Typical adult ranges from standard clinical references; ranges vary by laboratory"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/lab-reference-ranges.md",
+   "sections": [
+    "Electrolytes & renal",
+    "Glucose & diabetes (ADA)",
+    "Hematology",
+    "Liver",
+    "Other"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/medical-coding.md",
+   "title": "Medical Coding Systems",
+   "topics": [
+    "ICD-10/ICD-11, SNOMED, LOINC, ATC"
+   ],
+   "folder": "clinical-reference",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO ICD-10 and ICD-11",
+    "CMS ICD-10-CM",
+    "SNOMED International",
+    "Regenstrief Institute (LOINC)",
+    "NLM RxNorm; WHO ATC/DDD"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/medical-coding.md",
+   "sections": [
+    "Common ICD-10 codes",
+    "Common LOINC codes",
+    "Common SNOMED CT concepts",
+    "ATC structure (example: metformin A10BA02)"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md",
+   "title": "Non-sugar sweeteners - sucralose and acesulfame K (evidence update, 2026)",
+   "topics": [
+    "Sucralose, acesulfame K, non-sugar sweeteners, diet drinks"
+   ],
+   "folder": "clinical-reference",
+   "region": "global",
+   "last_reviewed": "2026-11-18",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO guideline on use of non-sugar sweeteners (2023)",
+    "EFSA re-evaluations of acesulfame K (2025) and sucralose (2026)",
+    "FDA acceptable daily intakes",
+    "Full list at the end of the page"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md",
+   "sections": [
+    "Bottom line",
+    "Regulatory thresholds (units matter)",
+    "Example: a Pakistan Coke Zero label",
+    "Human evidence by outcome",
+    "Metabolic markers and microbiome: mixed; low-to-moderate short-term certainty",
+    "Body weight: modest short-term substitution effect, unclear durable benefit",
+    "Cancer: no established causal link at permitted intakes; observational signals not dismissed",
+    "Heating: separate concern from cold beverages",
+    "Other considerations",
+    "Adversarial appraisal / research gaps",
+    "Primary sources and reading links"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/unsafe-abbreviations.md",
+   "title": "Unsafe Abbreviations",
+   "topics": [
+    "Medication orders and unsafe shorthand"
+   ],
+   "folder": "clinical-reference",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "The Joint Commission \"Do Not Use\" List",
+    "ISMP List of Error-Prone Abbreviations"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/unsafe-abbreviations.md",
+   "sections": []
+  },
+  {
+   "path": "docs/conditions/asthma.md",
+   "title": "Asthma",
+   "topics": [
+    "Asthma, wheeze, inhalers, AIR and MART"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE/BTS/SIGN NG245 Asthma (November 2024)",
+    "BTS/SIGN 158 British guideline on the management of asthma (2019) - acute severity features",
+    "GINA 2026 Global Strategy for Asthma Management and Prevention (summary level only)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/asthma.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG245)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/atrial-fibrillation.md",
+   "title": "Atrial Fibrillation (AF)",
+   "topics": [
+    "Atrial fibrillation (AF), anticoagulation, rate and rhythm control"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG196 Atrial fibrillation (2021)",
+    "2024 ESC Guidelines for Atrial Fibrillation",
+    "2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atrial-fibrillation.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "1. Stroke prevention",
+    "2. Rate control (first line for most)",
+    "3. Rhythm control",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/chronic-kidney-disease.md",
+   "title": "Chronic Kidney Disease (CKD)",
+   "topics": [
+    "Chronic kidney disease (CKD), albuminuria, eGFR stages"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG203 Chronic kidney disease (2021, with later updates)",
+    "KDIGO 2024 CKD Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/chronic-kidney-disease.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/community-acquired-pneumonia.md",
+   "title": "Community-Acquired Pneumonia (CAP)",
+   "topics": [
+    "Pneumonia (CAP), chest infection, CURB-65 treatment"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG250 Pneumonia - diagnosis and management (2025)",
+    "ATS 2025 Clinical Practice Guideline, Community-Acquired Pneumonia (Am J Respir Crit Care Med)",
+    "ATS/IDSA 2019 Community-Acquired Pneumonia Guideline",
+    "MHRA fluoroquinolone restrictions (January 2024)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/community-acquired-pneumonia.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/copd.md",
+   "title": "Chronic Obstructive Pulmonary Disease (COPD)",
+   "topics": [
+    "COPD, emphysema, chronic bronchitis, long-term oxygen"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG115 COPD in over 16s (accessed December 2026)",
+    "NICE NG114 Acute exacerbation of COPD - antimicrobial prescribing",
+    "BTS Guideline for oxygen use in adults in healthcare and emergency settings (2017)",
+    "GOLD 2027 Report - key changes summary (November 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/copd.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG115)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/depression.md",
+   "title": "Depression (adults)",
+   "topics": [
+    "Depression, low mood, antidepressant choice and stopping"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG222 Depression in adults (2022)",
+    "DSM-5-TR major depressive disorder criteria",
+    "FDA antidepressant class labelling (suicidality boxed warning)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/depression.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/dyslipidemia.md",
+   "title": "Dyslipidemia and Cardiovascular Prevention",
+   "topics": [
+    "High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG238 Cardiovascular disease - risk assessment and reduction (2023, updated)",
+    "2026 ACC/AHA Dyslipidemia Guideline (press-release level only)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dyslipidemia.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/heart-failure.md",
+   "title": "Heart Failure (chronic)",
+   "topics": [
+    "Heart failure, HFrEF, HFpEF, NT-proBNP"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG106 Chronic heart failure in adults (updated 2025) and TA1182 (finerenone, 2026)",
+    "2026 ESC Guidelines for the Management of Heart Failure (summary level only)",
+    "2022 AHA/ACC/HFSA Heart Failure Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/heart-failure.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NG106)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/hypertension.md",
+   "title": "Hypertension (adults)",
+   "topics": [
+    "Hypertension"
+   ],
+   "folder": "conditions",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "2025 AHA/ACC High Blood Pressure Guideline",
+    "2024 ESC Guidelines for Elevated Blood Pressure and Hypertension",
+    "NICE NG136 Hypertension in adults"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypertension.md",
+   "sections": [
+    "Diagnosis — thresholds differ by guideline",
+    "Red flags",
+    "Management",
+    "Targets",
+    "Monitoring",
+    "Pregnancy"
+   ]
+  },
+  {
+   "path": "docs/conditions/hypothyroidism.md",
+   "title": "Hypothyroidism (adults)",
+   "topics": [
+    "Hypothyroidism, underactive thyroid, TSH"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG145 Thyroid disease (2019, updated)",
+    "FDA levothyroxine labelling (interactions, boxed warning on weight loss use)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/stroke-tia.md",
+   "title": "Stroke and Transient Ischaemic Attack (TIA)",
+   "topics": [
+    "Stroke, TIA, mini-stroke, thrombolysis, thrombectomy"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG128 Stroke and TIA in over 16s (accessed December 2026)",
+    "UK National Clinical Guideline for Stroke (secondary prevention)",
+    "2026 AHA/ASA Guideline for Early Management of Acute Ischemic Stroke (summary level only)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stroke-tia.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Suspected TIA (symptoms fully resolved)",
+    "Acute stroke management (hospital)",
+    "Secondary prevention",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/type-2-diabetes.md",
+   "title": "Type 2 Diabetes (adults)",
+   "topics": [
+    "Type 2 diabetes, hypoglycemia, sick-day rules"
+   ],
+   "folder": "conditions",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "ADA Standards of Care in Diabetes 2027 (December 2026; summary level only)",
+    "KDIGO 2022 Diabetes in CKD Guideline",
+    "NICE NG28 Type 2 diabetes in adults (updated February 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-2-diabetes.md",
+   "sections": [
+    "Diagnosis (ADA)",
+    "Red flags",
+    "Management",
+    "Initial medicines — NICE NG28 (UK, February 2026)",
+    "ADA 2027 changes to know",
+    "Targets (individualize)",
+    "Hypoglycemia (ADA)",
+    "Sick-day guidance",
+    "Annual monitoring"
+   ]
+  },
+  {
+   "path": "docs/conditions/urinary-tract-infection.md",
+   "title": "Urinary Tract Infection (UTI)",
+   "topics": [
+    "Urinary tract infection (UTI), cystitis, pyelonephritis, bacteriuria"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG109 Lower UTI - antimicrobial prescribing",
+    "NICE NG111 Acute pyelonephritis - antimicrobial prescribing",
+    "UKHSA Diagnosis of urinary tract infections - quick reference tools for primary care",
+    "IDSA 2025 Complicated UTI Guideline (definitions)",
+    "IDSA/ESCMID 2010 Uncomplicated cystitis and pyelonephritis guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/urinary-tract-infection.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/first-aid/first-aid.md",
+   "title": "First Aid",
+   "topics": [
+    "First aid, CPR, choking, burns, seizure, anaphylaxis, snake bite, heat stroke"
+   ],
+   "folder": "first-aid",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "AHA 2025 Guidelines for CPR and ECC (October 2025)",
+    "European Resuscitation Council Guidelines",
+    "IFRC International First Aid, Resuscitation and Education Guidelines"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/first-aid/first-aid.md",
+   "sections": [
+    "CPR — unresponsive and not breathing normally",
+    "Choking (conscious)",
+    "Severe bleeding",
+    "Burns",
+    "Anaphylaxis",
+    "Seizure",
+    "Low blood sugar (conscious, able to swallow)",
+    "Heat stroke",
+    "Snake bite"
+   ]
+  },
+  {
+   "path": "docs/guideline-changes.md",
+   "title": "Guideline Change Log",
+   "topics": [
+    "Recent guideline changes"
+   ],
+   "folder": ".",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Listed per entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guideline-changes.md",
+   "sections": []
+  },
+  {
+   "path": "docs/guidelines/answering-protocol.md",
+   "title": "Answering Protocol",
+   "topics": [
+    "All medical questions, clinical answer rules, source quality"
+   ],
+   "folder": "guidelines",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Project editorial policy (AGENTS.md)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guidelines/answering-protocol.md",
+   "sections": [
+    "Common mistakes to avoid"
+   ]
+  },
+  {
+   "path": "docs/guidelines/red-flags.md",
+   "title": "Emergency Red Flags",
+   "topics": [
+    "Symptoms, triage, urgent warning signs: chest pain, breathlessness, face droop, severe headache, bleeding, fever in infants, sepsis, meningitis"
+   ],
+   "folder": "guidelines",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "AHA/ASA stroke guidance (BE-FAST)",
+    "Surviving Sepsis Campaign 2026",
+    "NICE NG143 Fever in under 5s",
+    "WAO anaphylaxis guidance 2020"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guidelines/red-flags.md",
+   "sections": []
+  },
+  {
+   "path": "docs/index.md",
+   "title": "Medical Knowledge Base",
+   "topics": [],
+   "folder": ".",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Listed on each page"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/index.md",
+   "sections": []
+  },
+  {
+   "path": "docs/infections/antimicrobial-stewardship.md",
+   "title": "Antimicrobial Stewardship and Common Infections",
+   "topics": [
+    "Antibiotic choice, resistance, AWaRe"
+   ],
+   "folder": "infections",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO AWaRe Antibiotic Book (2022) and AWaRe classification",
+    "IDSA guidelines (uncomplicated cystitis; skin and soft tissue infections)",
+    "ATS/IDSA 2019 Community-Acquired Pneumonia Guideline; ATS 2025 update (not endorsed by IDSA)",
+    "IDSA 2025 Complicated UTI Guideline (definitions)",
+    "NICE NG250 (2025), NG109, NG111",
+    "AAP 2013 Acute Otitis Media Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/infections/antimicrobial-stewardship.md",
+   "sections": [
+    "Principles",
+    "WHO AWaRe classification",
+    "Common infections — typical empiric options (adults)",
+    "Resistance alerts"
+   ]
+  },
+  {
+   "path": "docs/integrations/agent-access.md",
+   "title": "Agent Access",
+   "topics": [
+    "Searching this repository from an AI agent (command line, MCP server, JSON index, llms.txt)"
+   ],
+   "folder": "integrations",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Project documentation"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/agent-access.md",
+   "sections": [
+    "MCP server",
+    "Command line",
+    "JSON index",
+    "Rules for agents"
+   ]
+  },
+  {
+   "path": "docs/integrations/mcp-servers.md",
+   "title": "Medical MCP Servers and Connectors",
+   "topics": [
+    "Current drug labels, research and clinical trials"
+   ],
+   "folder": "integrations",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Provider documentation for each connector listed"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/mcp-servers.md",
+   "sections": [
+    "This knowledge base",
+    "Hosted connectors (Healthcare & Life Sciences)",
+    "Self-hosted / custom servers",
+    "EHR integration"
+   ]
+  },
+  {
+   "path": "docs/integrations/plugins-and-skills.md",
+   "title": "Plugins and Skills",
+   "topics": [
+    "Agent skills and connector options"
+   ],
+   "folder": "integrations",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Project documentation"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/plugins-and-skills.md",
+   "sections": [
+    "Recommended setup",
+    "Available plugin bundles",
+    "Skill ideas to build"
+   ]
+  },
+  {
+   "path": "docs/integrations/public-apis.md",
+   "title": "Free Public Medical APIs",
+   "topics": [
+    "Current drug labels, research and clinical trials"
+   ],
+   "folder": "integrations",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Provider documentation for each API listed"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/integrations/public-apis.md",
+   "sections": []
+  },
+  {
+   "path": "docs/interactions/major-interactions.md",
+   "title": "Major Drug–Drug Interactions",
+   "topics": [
+    "Major drug interactions"
+   ],
+   "folder": "interactions",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA labeling for listed drugs",
+    "Stockley's Drug Interactions",
+    "FDA Drug Safety Communication 2016 (opioids + benzodiazepines)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/interactions/major-interactions.md",
+   "sections": []
+  },
+  {
+   "path": "docs/medicines/drug-names-by-region.md",
+   "title": "Drug Names by Region",
+   "topics": [
+    "Brand vs generic, INN vs US names"
+   ],
+   "folder": "medicines",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO International Nonproprietary Names (INN)",
+    "BNF; DailyMed; DRAP drug registration database"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/drug-names-by-region.md",
+   "sections": [
+    "INN vs US names",
+    "Common brand examples",
+    "Combination names"
+   ]
+  },
+  {
+   "path": "docs/medicines/herb-drug-interactions.md",
+   "title": "Herb, Supplement, and Food–Drug Interactions",
+   "topics": [
+    "Herbal/supplement/food interactions"
+   ],
+   "folder": "medicines",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NIH National Center for Complementary and Integrative Health (NCCIH)",
+    "Stockley's Herbal Medicines Interactions",
+    "MHRA and FDA drug safety communications"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/herb-drug-interactions.md",
+   "sections": []
+  },
+  {
+   "path": "docs/medicines/high-alert-medications.md",
+   "title": "High-Alert Medications",
+   "topics": [
+    "Medication safety and high-risk drug classes"
+   ],
+   "folder": "medicines",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "ISMP List of High-Alert Medications in Acute Care Settings",
+    "ISMP List of High-Alert Medications in Community/Ambulatory Care"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/high-alert-medications.md",
+   "sections": []
+  },
+  {
+   "path": "docs/medicines/look-alike-sound-alike.md",
+   "title": "Look-Alike / Sound-Alike Drug Names",
+   "topics": [
+    "Confusable drug names"
+   ],
+   "folder": "medicines",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "ISMP List of Confused Drug Names",
+    "WHO Medication Without Harm"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/look-alike-sound-alike.md",
+   "sections": []
+  },
+  {
+   "path": "docs/medicines/monographs/ace-inhibitors.md",
+   "title": "ACE Inhibitors (lisinopril, ramipril, enalapril)",
+   "topics": [
+    "Lisinopril, ramipril, enalapril (ACE inhibitors)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA labeling (lisinopril, ramipril, enalapril)",
+    "BNF ACE inhibitors",
+    "KDIGO 2024 CKD Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ace-inhibitors.md",
+   "sections": [
+    "Typical adult dosing (hypertension)",
+    "Contraindications",
+    "Adverse effects",
+    "Monitoring",
+    "Sick-day rule"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/alendronate.md",
+   "title": "Alendronate (bisphosphonates)",
+   "topics": [
+    "Alendronate, bisphosphonates, administration, osteonecrosis of the jaw"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (INN alendronic acid in UK)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA alendronate sodium (Fosamax) labeling (administration, renal impairment, warnings)",
+    "BNF alendronic acid monograph",
+    "NICE TA464 Bisphosphonates for treating osteoporosis (2017)",
+    "American Society for Bone and Mineral Research (ASBMR) task force report on managing long-term bisphosphonate therapy (2016)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/alendronate.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/allopurinol.md",
+   "title": "Allopurinol",
+   "topics": [
+    "Allopurinol, gout urate-lowering, HLA-B*58:01"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "ACR 2020 Guideline for the Management of Gout",
+    "BSR 2017 / EULAR 2016 gout recommendations",
+    "FDA allopurinol labeling",
+    "CPIC 2015 guideline for HLA-B and allopurinol"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/allopurinol.md",
+   "sections": [
+    "Dosing (adult, oral, once daily)",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/amiodarone.md",
+   "title": "Amiodarone",
+   "topics": [
+    "Amiodarone, pulmonary/thyroid/liver toxicity, warfarin and digoxin interactions"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA amiodarone hydrochloride tablets (Pacerone and generic) labeling, including boxed warning (pulmonary, hepatic and cardiac toxicity)",
+    "FDA amiodarone injection (Nexterone) labeling",
+    "FDA 2015 Drug Safety Communication on serious bradycardia with sofosbuvir-containing hepatitis C regimens and amiodarone",
+    "BNF amiodarone monograph"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amiodarone.md",
+   "sections": [
+    "Indications",
+    "Dosing (oral, adult, FDA tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/amitriptyline.md",
+   "title": "Amitriptyline (tricyclic antidepressants)",
+   "topics": [
+    "Amitriptyline, tricyclic antidepressants, neuropathic pain, overdose"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (low-dose use for pain is common in UK practice)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA amitriptyline hydrochloride tablets labeling (boxed warning, contraindications)",
+    "BNF amitriptyline hydrochloride monograph",
+    "NICE CG173 Neuropathic pain in adults: pharmacological management (updated 2020)",
+    "CPIC guideline for CYP2D6 and CYP2C19 genotypes and tricyclic antidepressants (2016)",
+    "American Geriatrics Society Beers Criteria (2023)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amitriptyline.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Pharmacogenomics",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/amlodipine.md",
+   "title": "Amlodipine",
+   "topics": [
+    "Amlodipine"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA amlodipine labeling",
+    "BNF Amlodipine"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amlodipine.md",
+   "sections": [
+    "Dosing",
+    "Cautions",
+    "Adverse effects",
+    "Interactions",
+    "Pregnancy"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/amoxicillin.md",
+   "title": "Amoxicillin (± clavulanate)",
+   "topics": [
+    "Amoxicillin, co-amoxiclav"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA amoxicillin and amoxicillin-clavulanate labeling (DailyMed)",
+    "BNF Amoxicillin; Co-amoxiclav",
+    "AAP 2013 Acute Otitis Media Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amoxicillin.md",
+   "sections": [
+    "Dosing",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Pregnancy / lactation"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/antipsychotics.md",
+   "title": "Antipsychotics",
+   "topics": [
+    "Antipsychotics, clozapine"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA antipsychotic labeling (boxed warning in dementia)",
+    "NICE CG178 Psychosis and schizophrenia in adults",
+    "Maudsley Prescribing Guidelines"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/antipsychotics.md",
+   "sections": [
+    "Boxed warning",
+    "Key adverse effects by drug (relative)",
+    "Emergencies",
+    "Metabolic monitoring",
+    "Clozapine (treatment-resistant schizophrenia)"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/apixaban.md",
+   "title": "Apixaban",
+   "topics": [
+    "Apixaban, DOACs"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA apixaban (Eliquis) labeling",
+    "EHRA Practical Guide on NOACs/DOACs"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/apixaban.md",
+   "sections": [
+    "Dosing (adult)",
+    "Do not use",
+    "Interactions",
+    "Reversal",
+    "Peri-procedural",
+    "Pregnancy / lactation"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/aspirin.md",
+   "title": "Aspirin (low-dose antiplatelet)",
+   "topics": [
+    "Aspirin (low-dose), antiplatelet, primary prevention"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA aspirin labeling; FDA advisory on ibuprofen and low-dose aspirin (2006)",
+    "BNF aspirin monograph; MHRA advice on aspirin in under-16s (Reye's syndrome)",
+    "USPSTF 2022 Aspirin Use to Prevent Cardiovascular Disease",
+    "NICE NG133 Hypertension in pregnancy (aspirin for pre-eclampsia risk)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/aspirin.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/atorvastatin.md",
+   "title": "Atorvastatin",
+   "topics": [
+    "Atorvastatin, statins"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA atorvastatin labeling",
+    "2018 AHA/ACC Cholesterol Guideline",
+    "FDA 2021 statin pregnancy labeling update"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/atorvastatin.md",
+   "sections": [
+    "Dosing",
+    "Contraindications",
+    "Major interactions",
+    "Adverse effects",
+    "Monitoring"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/azithromycin.md",
+   "title": "Azithromycin",
+   "topics": [
+    "Azithromycin, macrolides"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA azithromycin labeling; FDA Drug Safety Communication 2013 (QT)",
+    "CDC STI Treatment Guidelines 2021"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azithromycin.md",
+   "sections": [
+    "Dosing (adult)",
+    "Warnings",
+    "Interactions",
+    "Pregnancy / lactation"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/baclofen.md",
+   "title": "Baclofen",
+   "topics": [
+    "Baclofen, spasticity, withdrawal, intrathecal pump, toxicity in renal impairment"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US oral dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA baclofen tablets labeling",
+    "FDA baclofen oral suspension (Ozobax) labeling",
+    "FDA intrathecal baclofen (Lioresal Intrathecal, Gablofen) labeling, including boxed warning (abrupt discontinuation)",
+    "UK baclofen tablets SmPC (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/baclofen.md",
+   "sections": [
+    "Dosing (adult, oral, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/bisoprolol.md",
+   "title": "Bisoprolol (beta-blockers)",
+   "topics": [
+    "Bisoprolol, metoprolol, beta-blockers"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "EMA/MHRA bisoprolol SmPC",
+    "ESC 2021 Heart Failure Guideline",
+    "NICE NG136 Hypertension; NICE CG126 Stable angina"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bisoprolol.md",
+   "sections": [
+    "Dosing (adult, oral, once daily)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Monitoring",
+    "Pregnancy / lactation"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/bupropion.md",
+   "title": "Bupropion",
+   "topics": [
+    "Bupropion, smoking cessation, seizure risk, maximum dose, CYP2D6 interactions"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; in the UK bupropion is licensed only for smoking cessation)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA bupropion hydrochloride extended-release tablets (XL) labeling, including boxed warning (suicidal thoughts and behaviors)",
+    "FDA Zyban (bupropion hydrochloride sustained-release) labeling",
+    "UK Zyban SmPC (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bupropion.md",
+   "sections": [
+    "Dosing (adult, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/buspirone.md",
+   "title": "Buspirone",
+   "topics": [
+    "Buspirone, anxiolytic dosing, MAOI contraindication, CYP3A4 inhibitors and grapefruit"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA BuSpar (buspirone hydrochloride) labeling (accessdata.fda.gov, 2001, 2007 and 2010 revisions)",
+    "FDA generic buspirone hydrochloride tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/buspirone.md",
+   "sections": [
+    "Dosing (adult, FDA, anxiety)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/carbamazepine.md",
+   "title": "Carbamazepine",
+   "topics": [
+    "Carbamazepine, HLA-B*15:02, enzyme induction, trigeminal neuralgia"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA carbamazepine (Tegretol, Tegretol-XR and generic) tablets, chewable tablets, extended-release and suspension labeling, including boxed warning (serious dermatologic reactions and HLA-B*1502; aplastic anemia and agranulocytosis)",
+    "CPIC guideline for HLA genotype and carbamazepine/oxcarbazepine (2017 update)",
+    "BNF carbamazepine monograph; MHRA Drug Safety Update on antiepileptic drugs in pregnancy",
+    "LactMed (NLM) carbamazepine entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/carbamazepine.md",
+   "sections": [
+    "Dosing (oral, FDA tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/carbimazole.md",
+   "title": "Carbimazole (thionamides)",
+   "topics": [
+    "Carbimazole, methimazole, propylthiouracil (antithyroid), agranulocytosis"
+   ],
+   "folder": "medicines/monographs",
+   "region": "UK/EU/global (carbimazole is not marketed in the US — methimazole, its active metabolite, is used there)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "UK SmPC carbimazole 5 mg and 20 mg tablets (electronic Medicines Compendium)",
+    "MHRA Drug Safety Update February 2019 — carbimazole: increased risk of congenital malformations; recommendations on contraception; risk of acute pancreatitis",
+    "MHRA Direct Healthcare Professional Communication on carbimazole (August 2025)",
+    "FDA methimazole and propylthiouracil labeling (boxed warning, severe liver injury, propylthiouracil)",
+    "BNF carbimazole monograph"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/carbimazole.md",
+   "sections": [
+    "Dosing (oral, adult, UK SmPC)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/cefalexin.md",
+   "title": "Cefalexin (cephalexin)",
+   "topics": [
+    "Cefalexin (cephalexin), first-generation cephalosporins, penicillin allergy"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (INN cefalexin; US name cephalexin)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA cephalexin (Keflex) capsules labeling (dosing, renal impairment table)",
+    "BNF / BNFc cefalexin monograph",
+    "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing (2018)",
+    "WHO AWaRe antibiotic book (2022)",
+    "LactMed (NLM) cephalexin entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/cefalexin.md",
+   "sections": [
+    "Dosing (oral)",
+    "Indications",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/cetirizine.md",
+   "title": "Cetirizine (non-sedating antihistamines)",
+   "topics": [
+    "Cetirizine, loratadine, fexofenadine (antihistamines)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK pediatric schedules differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA cetirizine OTC Drug Facts labeling; FDA Drug Safety Communication 2025 (pruritus after stopping long-term cetirizine or levocetirizine)",
+    "BNF / BNFc cetirizine hydrochloride monograph; UK SmPC (cetirizine 10 mg tablets)",
+    "FDA fexofenadine (Allegra) labeling",
+    "LactMed (NLM) cetirizine entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/cetirizine.md",
+   "sections": [
+    "Dosing (oral)",
+    "Other agents (adult doses)",
+    "Indications",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ciprofloxacin.md",
+   "title": "Ciprofloxacin (fluoroquinolones)",
+   "topics": [
+    "Ciprofloxacin, fluoroquinolones"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA fluoroquinolone labeling and Drug Safety Communications (2016, 2018)",
+    "MHRA fluoroquinolone restrictions (2019, 2024)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ciprofloxacin.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Reserve for when alternatives are unsuitable",
+    "Serious adverse effects (boxed warning)",
+    "Interactions",
+    "Special populations"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/citalopram.md",
+   "title": "Citalopram",
+   "topics": [
+    "Citalopram, escitalopram, QT prolongation, maximum dose in older adults"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK age cut-offs for the lower maximum differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA citalopram (Celexa) tablets labeling, including boxed warning (suicidal thoughts and behaviors)",
+    "UK citalopram tablets SmPC (emc)",
+    "MHRA Drug Safety Update — citalopram and escitalopram: QT interval prolongation",
+    "CPIC guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4 and HTR2A genotypes and serotonin reuptake inhibitor antidepressants"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/citalopram.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/clarithromycin.md",
+   "title": "Clarithromycin",
+   "topics": [
+    "Clarithromycin, macrolides, CYP3A4 interactions, statins and colchicine"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (UK doses shown; local antimicrobial guidance applies)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA clarithromycin (Biaxin) labeling",
+    "FDA Drug Safety Communication (22 February 2018) — potential increased long-term risks with clarithromycin in patients with heart disease",
+    "UK clarithromycin 250 mg and 500 mg film-coated tablets SmPCs (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clarithromycin.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/clindamycin.md",
+   "title": "Clindamycin",
+   "topics": [
+    "Clindamycin, lincosamides, C. difficile boxed warning, oesophageal irritation, CYP3A4 inducers"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US oral dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA clindamycin hydrochloride (Cleocin HCl) capsules labeling (DailyMed / accessdata.fda.gov), including boxed warning",
+    "FDA generic clindamycin hydrochloride capsules labeling (DailyMed)",
+    "FDA clindamycin injection (Cleocin Phosphate) labeling",
+    "FDA topical clindamycin (Cleocin T) labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clindamycin.md",
+   "sections": [
+    "Dosing (adult, oral capsules, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/clonidine.md",
+   "title": "Clonidine",
+   "topics": [
+    "Clonidine, central alpha-2 agonists, rebound hypertension on withdrawal, beta-blocker sequencing, mg vs micrograms, child poisoning"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown in mg; UK and other labels express doses in micrograms)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Catapres (clonidine hydrochloride tablets) labeling (accessdata.fda.gov, 2010; current labeling on DailyMed)",
+    "FDA Catapres-TTS (clonidine transdermal system) labeling (DailyMed)",
+    "FDA Kapvay (clonidine hydrochloride extended-release tablets) labeling (accessdata.fda.gov)",
+    "Australian Catapres product information (TGA)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clonidine.md",
+   "sections": [
+    "Dosing (adult, FDA Catapres immediate-release tablets, hypertension)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/clopidogrel.md",
+   "title": "Clopidogrel (P2Y12 inhibitors)",
+   "topics": [
+    "Clopidogrel, P2Y12 inhibitors, CYP2C19"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA clopidogrel labeling (boxed warning, CYP2C19)",
+    "CPIC 2022 guideline for CYP2C19 and clopidogrel",
+    "ESC 2023 Acute Coronary Syndromes Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/clopidogrel.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/colchicine.md",
+   "title": "Colchicine",
+   "topics": [
+    "Colchicine, gout flares"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK doses differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA colchicine labeling (Colcrys; Lodoco 0.5 mg cardiovascular indication, 2023)",
+    "BNF colchicine monograph",
+    "ACR 2020 Guideline for the Management of Gout; EULAR 2016 gout recommendations"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/colchicine.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/corticosteroids.md",
+   "title": "Systemic Corticosteroids (prednisolone)",
+   "topics": [
+    "Prednisolone, steroid equivalents, tapering"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "BNF Corticosteroids, general use",
+    "Society for Endocrinology Steroid Emergency Card guidance (2020)",
+    "ACR 2022 Glucocorticoid-Induced Osteoporosis Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/corticosteroids.md",
+   "sections": [
+    "Equivalent anti-inflammatory doses",
+    "Use",
+    "When to taper (BNF — gradual withdrawal advised if any)",
+    "Adrenal insufficiency risk",
+    "Adverse effects",
+    "Prevention"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/cyclobenzaprine.md",
+   "title": "Cyclobenzaprine",
+   "topics": [
+    "Cyclobenzaprine, muscle relaxants, short-term use only, MAOI and serotonin syndrome, tricyclic-like cardiac contraindications, older adults"
+   ],
+   "folder": "medicines/monographs",
+   "region": "US/Canada (not licensed in the UK)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Flexeril (cyclobenzaprine hydrochloride tablets) labeling (accessdata.fda.gov; brand discontinued in the US)",
+    "FDA generic cyclobenzaprine hydrochloride tablets labeling (DailyMed)",
+    "FDA Amrix (cyclobenzaprine extended-release capsules) labeling (accessdata.fda.gov)",
+    "Health Canada cyclobenzaprine product monograph"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/cyclobenzaprine.md",
+   "sections": [
+    "Dosing (adult, FDA immediate-release tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/dabigatran.md",
+   "title": "Dabigatran",
+   "topics": [
+    "Dabigatran, direct thrombin inhibitor, renal dosing, idarucizumab"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and EU renal cut-offs and reduced-dose criteria differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA dabigatran etexilate (Pradaxa) capsules labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)",
+    "EMA Pradaxa SmPC (110 mg and 150 mg hard capsules); UK Pradaxa SmPC (emc)",
+    "FDA idarucizumab (Praxbind) labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/dabigatran.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/diazepam.md",
+   "title": "Diazepam (benzodiazepines)",
+   "topics": [
+    "Diazepam, benzodiazepines, opioid co-prescribing, withdrawal"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA diazepam (Valium) tablets labeling, including the 2020 class boxed warning (abuse, misuse, addiction, dependence and withdrawal) and 2016 opioid co-prescribing boxed warning",
+    "BNF diazepam monograph",
+    "NICE CG113 Generalised anxiety disorder and panic disorder in adults: management (updated 2019)",
+    "American Geriatrics Society Beers Criteria (2023)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/diazepam.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/digoxin.md",
+   "title": "Digoxin",
+   "topics": [
+    "Digoxin, levels and toxicity"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA digoxin labeling",
+    "BNF digoxin monograph",
+    "ESC 2021 Heart Failure Guideline; ESC 2024 Atrial Fibrillation Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/digoxin.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Levels",
+    "Contraindications",
+    "Toxicity",
+    "Interactions",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/diltiazem.md",
+   "title": "Diltiazem (rate-limiting calcium-channel blockers)",
+   "topics": [
+    "Diltiazem, verapamil (rate-limiting calcium-channel blockers), AV block, simvastatin dose limit"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; many modified-release products with different dosing)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA diltiazem (Cardizem tablets, Cardizem CD capsules) labeling",
+    "FDA simvastatin (Zocor) labeling — dosing restrictions with diltiazem",
+    "UK diltiazem SmPCs (emc)",
+    "MHRA Drug Safety Update (2012) — simvastatin dose limitations with amlodipine or diltiazem"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/diltiazem.md",
+   "sections": [
+    "Dosing (adult, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/donepezil.md",
+   "title": "Donepezil",
+   "topics": [
+    "Donepezil, cholinesterase inhibitors, dementia, bradycardia"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (23 mg dose is US-only)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA donepezil (Aricept, Aricept ODT) labeling",
+    "UK Aricept and donepezil SmPCs (emc)",
+    "NICE TA217 / NG97 Dementia"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/donepezil.md",
+   "sections": [
+    "Dosing (adult, Alzheimer's dementia)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/doxycycline.md",
+   "title": "Doxycycline",
+   "topics": [
+    "Doxycycline, tetracyclines"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA doxycycline labeling",
+    "CDC STI Treatment Guidelines 2021; CDC Yellow Book (malaria prophylaxis)",
+    "AAP Red Book (short courses in young children)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/doxycycline.md",
+   "sections": [
+    "Dosing (adult)",
+    "How to take",
+    "Warnings",
+    "Pregnancy / lactation",
+    "Interactions"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/enoxaparin.md",
+   "title": "Enoxaparin (low molecular weight heparins)",
+   "topics": [
+    "Enoxaparin, dalteparin (LMWH), renal dosing, protamine"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US labels in mg, UK in mg and units)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA enoxaparin (Lovenox) labeling (boxed warning, renal dosing, protamine)",
+    "BNF enoxaparin monograph",
+    "ASRA Pain Medicine guidelines on regional anesthesia in patients on antithrombotic therapy (4th edition, 2018)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/enoxaparin.md",
+   "sections": [
+    "Dosing (adult, subcutaneous)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / reversal",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ezetimibe.md",
+   "title": "Ezetimibe",
+   "topics": [
+    "Ezetimibe, cholesterol absorption inhibitor, statin add-on, bile acid sequestrant timing, ciclosporin, hepatic impairment"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Zetia (ezetimibe tablets) labeling (accessdata.fda.gov, 2012 and 2023 revisions)",
+    "FDA generic ezetimibe tablets labeling (DailyMed)",
+    "UK ezetimibe 10 mg tablets SmPC (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ezetimibe.md",
+   "sections": [
+    "Dosing (adult, FDA Zetia label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/famotidine.md",
+   "title": "Famotidine (H2-receptor antagonists)",
+   "topics": [
+    "Famotidine, H2-receptor antagonists, renal dosing"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA famotidine tablets labeling (dosing, renal impairment Table 2, CNS adverse reactions)",
+    "FDA famotidine OTC Drug Facts labeling",
+    "FDA 2020 request to withdraw all ranitidine products (NDMA)",
+    "BNF famotidine monograph",
+    "LactMed (NLM) famotidine entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/famotidine.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ferrous-sulfate.md",
+   "title": "Ferrous sulfate (oral iron)",
+   "topics": [
+    "Ferrous sulfate, oral iron, iron-deficiency anemia, iron overdose"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (UK doses shown; salt strengths and elemental iron content vary by product and country)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "BNF ferrous sulfate monograph and iron salts table; UK SmPC ferrous sulfate and ferrous fumarate tablets",
+    "NICE Clinical Knowledge Summary — Anaemia, iron deficiency (management)",
+    "US ferrous sulfate tablet labeling — required warning on accidental iron overdose in children (21 CFR 101.17(e))",
+    "FDA levothyroxine (Levoxyl) labeling — separation from iron and calcium"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ferrous-sulfate.md",
+   "sections": [
+    "Indications",
+    "Dosing (oral, adult, UK)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/finasteride.md",
+   "title": "Finasteride (5-alpha-reductase inhibitors)",
+   "topics": [
+    "Finasteride, dutasteride (5-alpha-reductase inhibitors), PSA"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA finasteride 5 mg (Proscar) labeling (2026 revision) and finasteride 1 mg (Propecia) labeling",
+    "UK SmPC Proscar 5 mg film-coated tablets (electronic Medicines Compendium)",
+    "MHRA Drug Safety Update and press release on finasteride psychiatric and sexual side effects (2024 onward)",
+    "BNF finasteride monograph"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/finasteride.md",
+   "sections": [
+    "Dosing (oral, adult men)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/flucloxacillin.md",
+   "title": "Flucloxacillin",
+   "topics": [
+    "Flucloxacillin, anti-staphylococcal penicillin, cholestatic jaundice, paracetamol metabolic acidosis"
+   ],
+   "folder": "medicines/monographs",
+   "region": "UK/EU (not marketed in the US — dicloxacillin is the nearest US equivalent; local antimicrobial guidance applies)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "UK flucloxacillin capsules and oral solution SmPCs (emc)",
+    "EMA PRAC assessment and EU flucloxacillin SmPC update — high anion gap metabolic acidosis with paracetamol"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/flucloxacillin.md",
+   "sections": [
+    "Dosing (adult, UK SmPC)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/fluconazole.md",
+   "title": "Fluconazole",
+   "topics": [
+    "Fluconazole, azole antifungals, CYP interactions"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA fluconazole (Diflucan) labeling",
+    "FDA Drug Safety Communication 2011 (high-dose use in pregnancy and birth defects)",
+    "BNF fluconazole monograph",
+    "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (vulvovaginal candidiasis)",
+    "LactMed (NLM) fluconazole entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluconazole.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/fluoxetine.md",
+   "title": "Fluoxetine",
+   "topics": [
+    "Fluoxetine, SSRIs, 5-week MAOI washout, CYP2D6 inhibition, hyponatremia, bleeding"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA fluoxetine (Prozac) labeling (accessdata.fda.gov, 2017–2023 revisions), including boxed warning",
+    "FDA generic fluoxetine tablets labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluoxetine.md",
+   "sections": [
+    "Dosing (adult, FDA, major depressive disorder)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/furosemide.md",
+   "title": "Furosemide (loop diuretics)",
+   "topics": [
+    "Furosemide, loop diuretics, bumetanide"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA furosemide labeling (DailyMed)",
+    "BNF furosemide monograph",
+    "ESC 2021 Heart Failure Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/furosemide.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Adverse effects",
+    "Interactions",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/gabapentinoids.md",
+   "title": "Gabapentin and pregabalin (gabapentinoids)",
+   "topics": [
+    "Gabapentin, pregabalin (gabapentinoids)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA gabapentin and pregabalin labeling; FDA Drug Safety Communication 2019 (respiratory depression)",
+    "MHRA Drug Safety Update 2019 (reclassification as Schedule 3 controlled drugs) and 2022 (pregabalin in pregnancy)",
+    "NICE CG173 Neuropathic pain"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gabapentinoids.md",
+   "sections": [
+    "Dosing (adult, oral, normal renal function)",
+    "Warnings",
+    "Adverse effects",
+    "Interactions",
+    "Pregnancy / lactation",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/gliclazide.md",
+   "title": "Gliclazide (sulfonylureas)",
+   "topics": [
+    "Gliclazide, glimepiride, glipizide (sulfonylureas), hypoglycemia"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (gliclazide is not marketed in the US; glipizide and glimepiride are)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "BNF gliclazide monograph; UK SmPC (gliclazide tablets and modified-release tablets)",
+    "FDA glimepiride (Amaryl) and glipizide (Glucotrol, Glucotrol XL) labeling",
+    "NICE NG28 Type 2 diabetes in adults: management (updated 2022)",
+    "American Geriatrics Society Beers Criteria (2023)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gliclazide.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Indications",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/hydralazine.md",
+   "title": "Hydralazine",
+   "topics": [
+    "Hydralazine, direct vasodilators, drug-induced lupus, reflex tachycardia, coronary artery disease contraindication, BiDil"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; UK contraindications and dose limits differ — check the SmPC)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA generic hydralazine hydrochloride tablets labeling (DailyMed)",
+    "FDA BiDil (isosorbide dinitrate/hydralazine hydrochloride) labeling (accessdata.fda.gov)",
+    "UK hydralazine tablets SmPC (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydralazine.md",
+   "sections": [
+    "Dosing (adult, FDA hydralazine tablets, hypertension)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/hydroxychloroquine.md",
+   "title": "Hydroxychloroquine",
+   "topics": [
+    "Hydroxychloroquine, retinal screening"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA hydroxychloroquine sulfate (Plaquenil) labeling",
+    "BNF hydroxychloroquine sulfate monograph",
+    "American Academy of Ophthalmology 2016 recommendations on screening for chloroquine and hydroxychloroquine retinopathy",
+    "Royal College of Ophthalmologists 2020 guideline, hydroxychloroquine and chloroquine retinopathy monitoring",
+    "ACR 2020 Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydroxychloroquine.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/hydroxyzine.md",
+   "title": "Hydroxyzine",
+   "topics": [
+    "Hydroxyzine, sedating antihistamines, QT prolongation, MHRA maximum daily dose, older adults, early pregnancy"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US label dosing and UK MHRA dose limits differ — see below)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA hydroxyzine hydrochloride tablets labeling (accessdata.fda.gov 2014; DailyMed)",
+    "FDA hydroxyzine pamoate capsules labeling (accessdata.fda.gov SPL)",
+    "MHRA Drug Safety Update (April 2015) — hydroxyzine: risk of QT interval prolongation and torsade de pointes",
+    "UK hydroxyzine hydrochloride film-coated tablets SmPCs and patient leaflet (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/hydroxyzine.md",
+   "sections": [
+    "Dosing",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ibuprofen.md",
+   "title": "Ibuprofen",
+   "topics": [
+    "Ibuprofen"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA ibuprofen labeling (DailyMed)",
+    "FDA Drug Safety Communication 2020 (NSAIDs at ≥ 20 weeks of pregnancy)",
+    "BNF Ibuprofen monograph"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ibuprofen.md",
+   "sections": [
+    "Dosing",
+    "Contraindications / avoid",
+    "Boxed warnings (US)",
+    "Major interactions"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/insulin.md",
+   "title": "Insulin Types",
+   "topics": [
+    "Insulin types"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "ADA Standards of Care in Diabetes",
+    "FDA insulin product labeling",
+    "ISMP high-alert medication guidance"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/insulin.md",
+   "sections": [
+    "Action profiles (subcutaneous, approximate)",
+    "Safety rules",
+    "Hypoglycemia",
+    "Storage",
+    "Sick days"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/isosorbide-mononitrate.md",
+   "title": "Isosorbide mononitrate (oral nitrates)",
+   "topics": [
+    "Isosorbide mononitrate, oral nitrates, angina, nitrate-free interval, PDE5 inhibitor and riociguat contraindication"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; immediate- and extended-release products dosed differently)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA isosorbide mononitrate tablets (Monoket, ISMO and generic immediate-release) labeling (DailyMed / accessdata.fda.gov)",
+    "FDA isosorbide mononitrate extended-release tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/isosorbide-mononitrate.md",
+   "sections": [
+    "Dosing (adult, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/lamotrigine.md",
+   "title": "Lamotrigine",
+   "topics": [
+    "Lamotrigine, titration, rash"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA lamotrigine (Lamictal) labeling (boxed warning, titration tables, HLH 2018, cardiac 2021)",
+    "BNF lamotrigine monograph",
+    "NICE NG217 Epilepsies: diagnosis and management (2022)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lamotrigine.md",
+   "sections": [
+    "Indications",
+    "Dosing (adult, oral) — **slow titration is mandatory**",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/levetiracetam.md",
+   "title": "Levetiracetam",
+   "topics": [
+    "Levetiracetam"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA levetiracetam labeling",
+    "NICE NG217 Epilepsies",
+    "UK Epilepsy and Pregnancy Register / MHRA 2021 antiepileptic safety review"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levetiracetam.md",
+   "sections": [
+    "Dosing (adult, oral or IV)",
+    "Renal adjustment (renally cleared)",
+    "Adverse effects",
+    "Advantages",
+    "Pregnancy"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/levothyroxine.md",
+   "title": "Levothyroxine",
+   "topics": [
+    "Levothyroxine"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "American Thyroid Association 2014 Hypothyroidism Guideline",
+    "ATA 2017 Thyroid Disease in Pregnancy Guideline",
+    "FDA levothyroxine labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levothyroxine.md",
+   "sections": [
+    "Dosing (adult hypothyroidism)",
+    "How to take",
+    "Pregnancy",
+    "Warnings",
+    "Interactions"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/lithium.md",
+   "title": "Lithium",
+   "topics": [
+    "Lithium"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG185 Bipolar disorder",
+    "BNF Lithium; NPSA lithium safety alert",
+    "FDA lithium labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lithium.md",
+   "sections": [
+    "Levels",
+    "Toxicity (usually > 1.5 mmol/L, can occur within range)",
+    "Major interactions (raise lithium levels)",
+    "Monitoring",
+    "Adverse effects",
+    "Pregnancy",
+    "Patient advice"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/losartan.md",
+   "title": "Losartan (ARBs)",
+   "topics": [
+    "Losartan, valsartan, candesartan (ARBs)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA losartan labeling (boxed warning, fetal toxicity)",
+    "NICE NG136 Hypertension",
+    "KDIGO 2024 CKD Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/losartan.md",
+   "sections": [
+    "Dosing (adult, oral, once daily)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/meloxicam.md",
+   "title": "Meloxicam",
+   "topics": [
+    "Meloxicam, NSAID boxed warnings, 15 mg daily maximum, CABG contraindication, pregnancy after 20 weeks"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Mobic (meloxicam tablets) labeling (accessdata.fda.gov, 2021 and 2024 revisions), including boxed warning",
+    "FDA meloxicam oral suspension labeling (accessdata.fda.gov, 2024)",
+    "FDA generic meloxicam tablets and capsules labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/meloxicam.md",
+   "sections": [
+    "Dosing (adult, FDA meloxicam tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/metformin.md",
+   "title": "Metformin",
+   "topics": [
+    "Metformin"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA metformin labeling (2016 renal update)",
+    "ADA Standards of Care in Diabetes",
+    "ACR Manual on Contrast Media"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metformin.md",
+   "sections": [
+    "Dosing (adult, immediate release)",
+    "Renal function (eGFR, mL/min/1.73 m²)",
+    "Iodinated contrast",
+    "Warnings",
+    "Adverse effects"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/methotrexate.md",
+   "title": "Methotrexate (low-dose, non-oncology)",
+   "topics": [
+    "Methotrexate (weekly dosing), DMARD monitoring"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA methotrexate tablet labeling (boxed warning)",
+    "BNF methotrexate monograph; MHRA/NPSA advice on once-weekly dosing",
+    "BSR/BHPR 2017 guideline for the prescription and monitoring of non-biologic DMARDs"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/methotrexate.md",
+   "sections": [
+    "Dosing (adult, oral, **once weekly on the same day**)",
+    "Contraindications",
+    "Warnings (FDA boxed warning, summarized)",
+    "Interactions",
+    "Adverse effects",
+    "Monitoring (BSR/BHPR 2017)",
+    "Pregnancy / lactation",
+    "Overdose / antidote",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/methylphenidate.md",
+   "title": "Methylphenidate",
+   "topics": [
+    "Methylphenidate, ADHD stimulants, abuse and misuse, MAOI contraindication, cardiac risk, growth"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; many modified-release products with different dosing; controlled drug)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA methylphenidate hydrochloride (Ritalin) tablets labeling (accessdata.fda.gov, 2023 and 2025 revisions), including boxed warning",
+    "FDA Ritalin LA (methylphenidate extended-release capsules) labeling",
+    "FDA generic methylphenidate tablets and Methylin chewable tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/methylphenidate.md",
+   "sections": [
+    "Dosing (FDA, immediate-release Ritalin tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/metoclopramide.md",
+   "title": "Metoclopramide",
+   "topics": [
+    "Metoclopramide, dose and duration limits, tardive dyskinesia"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and EU/UK limits differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA metoclopramide (Reglan) labeling (boxed warning, tardive dyskinesia)",
+    "EMA 2013 review of metoclopramide; MHRA Drug Safety Update August 2013 (dose and duration restrictions)",
+    "BNF / BNFc metoclopramide hydrochloride monograph"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metoclopramide.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose / antidote",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/metronidazole.md",
+   "title": "Metronidazole",
+   "topics": [
+    "Metronidazole, anaerobes, alcohol interaction"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK doses differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA metronidazole (Flagyl) labeling (boxed warning, contraindications)",
+    "BNF metronidazole monograph",
+    "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (bacterial vaginosis, trichomoniasis)",
+    "IDSA/SHEA 2021 focused update on Clostridioides difficile infection"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metronidazole.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/mirtazapine.md",
+   "title": "Mirtazapine",
+   "topics": [
+    "Mirtazapine, agranulocytosis, sedation"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA mirtazapine (Remeron, RemeronSolTab) labeling (boxed warning, QT prolongation, agranulocytosis)",
+    "BNF mirtazapine monograph",
+    "NICE NG222 Depression in adults: treatment and management (2022)",
+    "LactMed (NLM) mirtazapine entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/mirtazapine.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/montelukast.md",
+   "title": "Montelukast",
+   "topics": [
+    "Montelukast, leukotriene antagonists, neuropsychiatric warning"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA montelukast (Singulair) labeling; FDA Drug Safety Communication 2020 (boxed warning, neuropsychiatric events)",
+    "BNF / BNFc montelukast monograph",
+    "GINA Global Strategy for Asthma Management and Prevention (current report)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/montelukast.md",
+   "sections": [
+    "Dosing (oral, once daily, in the evening for asthma)",
+    "Indications and place in therapy",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/naproxen.md",
+   "title": "Naproxen",
+   "topics": [
+    "Naproxen, NSAID boxed warnings, CABG contraindication, pregnancy after 20 weeks, lithium and methotrexate"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US prescription dosing shown; over-the-counter products have separate labeling)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Naprosyn, EC-Naprosyn and Anaprox DS labeling (accessdata.fda.gov, 2021 and 2024 revisions), including boxed warning",
+    "FDA Naprosyn suspension labeling",
+    "FDA naproxen and naproxen sodium generic labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/naproxen.md",
+   "sections": [
+    "Dosing (adult, FDA Naprosyn tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/nifedipine.md",
+   "title": "Nifedipine",
+   "topics": [
+    "Nifedipine, dihydropyridine calcium-channel blockers, immediate-release not for acute blood pressure lowering, extended-release GI obstruction"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Procardia XL (nifedipine extended-release tablets) labeling (accessdata.fda.gov, 2010–2021 revisions; DailyMed)",
+    "FDA Procardia (nifedipine capsules) labeling (accessdata.fda.gov, 2013) and generic nifedipine capsules labeling (DailyMed)",
+    "FDA generic nifedipine extended-release tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/nifedipine.md",
+   "sections": [
+    "Dosing (adult, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/nitrofurantoin.md",
+   "title": "Nitrofurantoin",
+   "topics": [
+    "Nitrofurantoin, uncomplicated cystitis"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
+    "IDSA 2010 uncomplicated cystitis guideline",
+    "MHRA Drug Safety Update 2014 (renal impairment)",
+    "FDA nitrofurantoin labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/nitrofurantoin.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Renal impairment",
+    "Contraindications",
+    "Adverse effects",
+    "Interactions",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/omeprazole.md",
+   "title": "Omeprazole (proton pump inhibitors)",
+   "topics": [
+    "Omeprazole, PPIs"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA omeprazole labeling",
+    "ACG 2022 GERD Guideline",
+    "ACG 2024 H. pylori Guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/omeprazole.md",
+   "sections": [
+    "Dosing (adult)",
+    "Red flags needing endoscopy/referral",
+    "Long-term risks",
+    "Interactions"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ondansetron.md",
+   "title": "Ondansetron",
+   "topics": [
+    "Ondansetron, antiemetics, QT"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA ondansetron (Zofran) labeling; FDA Drug Safety Communication 2012 (QT, 32 mg IV dose withdrawn)",
+    "BNF ondansetron monograph",
+    "MHRA Drug Safety Update 2019 (first-trimester use and orofacial clefts)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ondansetron.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/opioids.md",
+   "title": "Opioids (morphine, oxycodone, tramadol, codeine)",
+   "topics": [
+    "Opioids, morphine equivalents, tramadol, codeine"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "CDC Clinical Practice Guideline for Prescribing Opioids for Pain (2022)",
+    "FDA opioid labeling and boxed warnings",
+    "BNF Opioid analgesics; Faculty of Pain Medicine Opioids Aware"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/opioids.md",
+   "sections": [
+    "Starting doses — opioid-naive adults (oral, immediate release)",
+    "Approximate oral morphine equivalents",
+    "Boxed warnings / key risks",
+    "Safe prescribing (CDC 2022)",
+    "Side-effect management",
+    "Renal impairment"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/oseltamivir.md",
+   "title": "Oseltamivir",
+   "topics": [
+    "Oseltamivir, influenza treatment and prophylaxis, renal dosing, neuropsychiatric events, live attenuated influenza vaccine timing"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; national influenza guidance, e.g. CDC, UKHSA, may differ for high-risk and hospitalised patients)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Tamiflu (oseltamivir phosphate capsules and oral suspension) labeling (Genentech prescribing information; accessdata.fda.gov)",
+    "FDA generic oseltamivir phosphate capsules labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/oseltamivir.md",
+   "sections": [
+    "Dosing (adults and adolescents 13 years and older, FDA label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/oxybutynin.md",
+   "title": "Oxybutynin",
+   "topics": [
+    "Oxybutynin, bladder antimuscarinics, overactive bladder, anticholinergic burden in older adults"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA oxybutynin chloride tablets labeling",
+    "FDA Ditropan XL (oxybutynin chloride extended-release) labeling",
+    "UK oxybutynin hydrochloride tablets SmPC (emc)",
+    "NICE NG123 Urinary incontinence and pelvic organ prolapse in women (2019)",
+    "Iyen B et al. Risk of dementia associated with anticholinergic drugs for overactive bladder in adults aged ≥55 years. BMJ Medicine 2024"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/oxybutynin.md",
+   "sections": [
+    "Dosing",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/paracetamol.md",
+   "title": "Paracetamol (acetaminophen)",
+   "topics": [
+    "Paracetamol/acetaminophen"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA acetaminophen labeling (DailyMed)",
+    "BNF Paracetamol monograph",
+    "Rumack-Matthew nomogram"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/paracetamol.md",
+   "sections": [
+    "Dosing",
+    "Key warnings",
+    "Overdose",
+    "Pregnancy / lactation"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/paroxetine.md",
+   "title": "Paroxetine",
+   "topics": [
+    "Paroxetine, SSRIs, CYP2D6 inhibition and tamoxifen, first-trimester cardiac malformations, discontinuation syndrome, thioridazine and pimozide"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Paxil (paroxetine hydrochloride tablets and oral suspension) labeling (accessdata.fda.gov, 2021, 2023 and 2024 revisions), including boxed warning",
+    "FDA Paxil CR (paroxetine extended-release tablets) labeling (accessdata.fda.gov, 2024)",
+    "FDA generic paroxetine tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/paroxetine.md",
+   "sections": [
+    "Dosing (adult, FDA Paxil tablets/oral suspension)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/phenoxymethylpenicillin.md",
+   "title": "Phenoxymethylpenicillin (penicillin V)",
+   "topics": [
+    "Phenoxymethylpenicillin (penicillin V), acute sore throat, NICE NG84 dosing, penicillin allergy, methotrexate interaction"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (UK sore-throat dosing shown; US labels use different regimens — check the label)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG84 Sore throat (acute): antimicrobial prescribing (2018), Table 1",
+    "BNF phenoxymethylpenicillin monograph (dosing in specific populations)",
+    "FDA generic penicillin V potassium tablets and oral solution labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/phenoxymethylpenicillin.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/phenytoin.md",
+   "title": "Phenytoin",
+   "topics": [
+    "Phenytoin, levels, non-linear kinetics, IV infusion rate"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA phenytoin sodium extended capsules (Dilantin and generic) labeling",
+    "FDA phenytoin sodium injection (Dilantin) labeling, including boxed warning (cardiovascular risk with rapid infusion)",
+    "CPIC guideline for CYP2C9 and HLA-B genotypes and phenytoin dosing (2020 update)",
+    "BNF phenytoin monograph; Health Canada phenytoin product monographs"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/phenytoin.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/pioglitazone.md",
+   "title": "Pioglitazone",
+   "topics": [
+    "Pioglitazone, thiazolidinediones, heart failure boxed warning, bladder cancer, gemfibrozil dose limit"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA pioglitazone (Actos) labeling (DailyMed / accessdata.fda.gov), including boxed warning (congestive heart failure)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pioglitazone.md",
+   "sections": [
+    "Dosing (adult, FDA Actos label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/propranolol.md",
+   "title": "Propranolol",
+   "topics": [
+    "Propranolol, non-selective beta-blockers, asthma contraindication, migraine prophylaxis, abrupt withdrawal, masked hypoglycaemia"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA propranolol hydrochloride tablets labeling (DailyMed; accessdata.fda.gov 2007 and Inderal 2011 labels)",
+    "FDA Inderal XL and InnoPran XL (propranolol extended-release capsules) labeling (accessdata.fda.gov; DailyMed), including boxed warning"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/propranolol.md",
+   "sections": [
+    "Dosing (adult, FDA immediate-release tablets)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/rivaroxaban.md",
+   "title": "Rivaroxaban",
+   "topics": [
+    "Rivaroxaban, factor Xa inhibitors, renal dosing, take with food"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and EU renal cut-offs and some durations differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA rivaroxaban (Xarelto) tablets and oral suspension labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)",
+    "EMA Xarelto SmPC (10 mg, 15 mg and 20 mg film-coated tablets)",
+    "EHRA Practical Guide on the use of NOACs/DOACs in patients with atrial fibrillation"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rivaroxaban.md",
+   "sections": [
+    "Dosing (adult, FDA unless stated)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/rosuvastatin.md",
+   "title": "Rosuvastatin",
+   "topics": [
+    "Rosuvastatin, statin dose limits, Asian ancestry, ciclosporin and gemfibrozil, 40 mg contraindications"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; UK SmPCs add 40 mg-specific contraindications)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA rosuvastatin (Crestor) labeling (accessdata.fda.gov; 2024 and later revisions)",
+    "UK rosuvastatin film-coated tablets SmPCs (emc), including 40 mg products"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/rosuvastatin.md",
+   "sections": [
+    "Dosing (FDA Crestor label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/salbutamol.md",
+   "title": "Salbutamol (albuterol)",
+   "topics": [
+    "Salbutamol/albuterol, asthma relievers"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "Global Initiative for Asthma (GINA) 2024",
+    "FDA albuterol labeling; BNF Salbutamol"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/salbutamol.md",
+   "sections": [
+    "Dosing (metered-dose inhaler, 100 mcg/puff; US labels 90 mcg/actuation)",
+    "Key guidance (GINA)",
+    "Adverse effects",
+    "Emergency signs"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/semaglutide.md",
+   "title": "Semaglutide",
+   "topics": [
+    "Semaglutide (Ozempic, Wegovy, Rybelsus), GLP-1 receptor agonists, dose escalation, thyroid C-cell boxed warning, pancreatitis, NAION, aspiration with anaesthesia"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; EU product information adds NAION)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Ozempic (semaglutide injection) labeling (accessdata.fda.gov, 2017, 2025 and 2026 revisions), including boxed warning",
+    "FDA Wegovy (semaglutide injection and tablets) labeling, DailyMed version 19, June 2026",
+    "FDA Rybelsus and Ozempic tablets labeling, DailyMed version 14, August 2026",
+    "EMA PRAC conclusion on NAION as a very rare side effect of semaglutide medicines (June 2025)",
+    "WHO medical product alert on semaglutide and NAION (27 June 2025)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/semaglutide.md",
+   "sections": [
+    "Dosing (adult, FDA labels)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/sertraline.md",
+   "title": "Sertraline",
+   "topics": [
+    "Sertraline, SSRIs"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA sertraline labeling (incl. boxed warning)",
+    "NICE NG222 Depression in adults",
+    "LactMed: Sertraline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sertraline.md",
+   "sections": [
+    "Dosing (adult)",
+    "Boxed warning",
+    "Contraindications / interactions",
+    "Adverse effects",
+    "Stopping",
+    "Pregnancy / lactation"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/sglt2-inhibitors.md",
+   "title": "SGLT2 inhibitors (empagliflozin, dapagliflozin)",
+   "topics": [
+    "Empagliflozin, dapagliflozin (SGLT2 inhibitors), euglycemic DKA"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA empagliflozin (Jardiance) and dapagliflozin (Farxiga) labeling",
+    "FDA Drug Safety Communications on ketoacidosis (2015, 2020 surgery advice) and Fournier's gangrene (2018)",
+    "ADA Standards of Care in Diabetes; KDIGO 2024 CKD Guideline; ESC 2021/2023 Heart Failure Guidelines"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sglt2-inhibitors.md",
+   "sections": [
+    "Dosing (adult, oral, once daily)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/sildenafil.md",
+   "title": "Sildenafil (PDE5 inhibitors)",
+   "topics": [
+    "Sildenafil, tadalafil (PDE5 inhibitors), nitrate contraindication, alpha-blockers"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; age-based dosing differs between US and EU)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA sildenafil citrate (Viagra) tablets labeling",
+    "FDA sildenafil (Revatio) labeling (pulmonary arterial hypertension)",
+    "EMA Viagra SmPC"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sildenafil.md",
+   "sections": [
+    "Dosing (adult, erectile dysfunction, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/simvastatin.md",
+   "title": "Simvastatin",
+   "topics": [
+    "Simvastatin, statin dose limits with interacting drugs, strong CYP3A4 inhibitor contraindication, 80 mg restriction"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; UK dose limits with interacting drugs differ — check the SmPC)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA simvastatin (Zocor) labeling (accessdata.fda.gov, 2022 and 2023 revisions; DailyMed)",
+    "FDA generic simvastatin tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/simvastatin.md",
+   "sections": [
+    "Dosing (adult, FDA Zocor label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/sitagliptin.md",
+   "title": "Sitagliptin",
+   "topics": [
+    "Sitagliptin, DPP-4 inhibitors (gliptins), renal dosing, pancreatitis"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA sitagliptin (Januvia) tablets labeling",
+    "EMA Januvia SmPC",
+    "ADA Standards of Care in Diabetes (current year)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sitagliptin.md",
+   "sections": [
+    "Dosing (adult, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/spironolactone.md",
+   "title": "Spironolactone (mineralocorticoid receptor antagonists)",
+   "topics": [
+    "Spironolactone, eplerenone (MRAs)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "ESC 2021 Heart Failure Guideline",
+    "NICE NG136 Hypertension (resistant hypertension step 4)",
+    "FDA spironolactone labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/spironolactone.md",
+   "sections": [
+    "Dosing (adult, oral, once daily)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Monitoring",
+    "Pregnancy / lactation",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/sumatriptan.md",
+   "title": "Sumatriptan (triptans)",
+   "topics": [
+    "Sumatriptan, triptans, migraine, cardiovascular contraindications"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK maximum daily oral doses differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA sumatriptan (Imitrex) tablets, injection and nasal spray labeling",
+    "BNF sumatriptan monograph; UK SmPC (sumatriptan tablets)",
+    "NICE CG150 Headaches in over 12s: diagnosis and management (updated 2021)",
+    "LactMed (NLM) sumatriptan entry"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sumatriptan.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Overdose",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/tamsulosin.md",
+   "title": "Tamsulosin (alpha-blockers)",
+   "topics": [
+    "Tamsulosin, alpha-blockers, BPH, floppy iris"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK doses expressed differently)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA tamsulosin (Flomax) labeling",
+    "BNF tamsulosin hydrochloride monograph; UK SmPC (tamsulosin modified-release capsules)",
+    "NICE CG97 Lower urinary tract symptoms in men: management (updated 2015)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tamsulosin.md",
+   "sections": [
+    "Dosing (adult men, oral)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Older adults",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/terbinafine.md",
+   "title": "Terbinafine (oral)",
+   "topics": [
+    "Terbinafine (oral), onychomycosis, hepatotoxicity, taste and smell loss, CYP2D6 inhibition"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; topical terbinafine is not covered)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Lamisil (terbinafine hydrochloride) tablets labeling (accessdata.fda.gov, 2012, 2017 and 2019 revisions)",
+    "FDA generic terbinafine tablets labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/terbinafine.md",
+   "sections": [
+    "Dosing (adult, FDA tablets, onychomycosis)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/thiazides.md",
+   "title": "Thiazide and thiazide-like diuretics",
+   "topics": [
+    "Indapamide, chlortalidone, hydrochlorothiazide (thiazides)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG136 Hypertension in adults (2019, updated 2023)",
+    "2017 ACC/AHA High Blood Pressure Guideline",
+    "FDA hydrochlorothiazide and chlorthalidone labeling; FDA 2020 label update on non-melanoma skin cancer (hydrochlorothiazide)",
+    "BNF indapamide and bendroflumethiazide monographs"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/thiazides.md",
+   "sections": [
+    "Dosing (adult, oral, once daily in the morning)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/ticagrelor.md",
+   "title": "Ticagrelor",
+   "topics": [
+    "Ticagrelor, P2Y12 inhibitors, aspirin dose, CYP3A interactions, dyspnea"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown; EU/UK SmPC indications and durations differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA ticagrelor (Brilinta) tablets labeling, including boxed warning (bleeding risk)",
+    "EMA Brilique SmPC"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ticagrelor.md",
+   "sections": [
+    "Dosing (adult, FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/tizanidine.md",
+   "title": "Tizanidine",
+   "topics": [
+    "Tizanidine, muscle relaxants, spasticity, fluvoxamine and ciprofloxacin contraindication, hypotension, withdrawal"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Zanaflex (tizanidine hydrochloride) capsules and tablets labeling (accessdata.fda.gov, 2013, 2024 and 2025 revisions; DailyMed)",
+    "FDA generic tizanidine tablets and capsules labeling (DailyMed)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tizanidine.md",
+   "sections": [
+    "Dosing (adult, FDA Zanaflex)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/topiramate.md",
+   "title": "Topiramate",
+   "topics": [
+    "Topiramate, migraine prevention, pregnancy prevention programme, angle-closure glaucoma"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (UK/EU Pregnancy Prevention Programme requirements are region-specific)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA topiramate (Topamax) tablets and sprinkle capsules labeling",
+    "MHRA Drug Safety Update (June 2024) — topiramate: introduction of new safety measures, including a Pregnancy Prevention Programme",
+    "EMA DHPC — topiramate: new restrictions to prevent exposure during pregnancy"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/topiramate.md",
+   "sections": [
+    "Dosing (FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/tranexamic-acid.md",
+   "title": "Tranexamic acid",
+   "topics": [
+    "Tranexamic acid, antifibrinolytics, heavy menstrual bleeding, IV-only route error"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK oral regimens and renal tables differ)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA tranexamic acid tablets (Lysteda) labeling",
+    "FDA tranexamic acid injection (Cyklokapron) labeling, including boxed warning (intravenous use only)",
+    "FDA update to health care professionals — risk of inadvertent intrathecal (spinal) administration of tranexamic acid injection",
+    "UK tranexamic acid 500 mg tablets and Cyklokapron injection SmPCs (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tranexamic-acid.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/trazodone.md",
+   "title": "Trazodone",
+   "topics": [
+    "Trazodone, antidepressant dosing, priapism, QT prolongation, MAOIs"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA trazodone hydrochloride tablets labeling (DailyMed / accessdata.fda.gov), including boxed warning"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/trazodone.md",
+   "sections": [
+    "Dosing (adult, FDA, major depressive disorder)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/trimethoprim.md",
+   "title": "Trimethoprim and co-trimoxazole",
+   "topics": [
+    "Trimethoprim, co-trimoxazole"
+   ],
+   "folder": "medicines/monographs",
+   "region": "UK (dosing); global (safety)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
+    "BNF trimethoprim and co-trimoxazole monographs; MHRA advice on co-trimoxazole restrictions",
+    "FDA sulfamethoxazole/trimethoprim (Bactrim) labeling"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/trimethoprim.md",
+   "sections": [
+    "Dosing (adult, oral)",
+    "Contraindications",
+    "Warnings",
+    "Interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/valaciclovir.md",
+   "title": "Valaciclovir (valacyclovir) and aciclovir",
+   "topics": [
+    "Valaciclovir (valacyclovir), aciclovir (acyclovir), herpes simplex and zoster, renal dosing, neurotoxicity"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US dosing shown for valaciclovir; INN \"valaciclovir\"/\"aciclovir\", US \"valacyclovir\"/\"acyclovir\")",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA valacyclovir (Valtrex) tablets labeling",
+    "UK valaciclovir and aciclovir tablets SmPCs (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/valaciclovir.md",
+   "sections": [
+    "Dosing (valaciclovir, adult, normal renal function, FDA)",
+    "Renal impairment — herpes zoster example (FDA)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/valproate.md",
+   "title": "Valproate (sodium valproate, valproic acid)",
+   "topics": [
+    "Valproate"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "MHRA Drug Safety Updates on valproate (2018, 2024)",
+    "EMA PRAC valproate recommendations (2018, 2024)",
+    "FDA valproate labeling (boxed warnings)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/valproate.md",
+   "sections": [
+    "Dosing (epilepsy, adult — specialist-initiated)",
+    "Boxed warnings / serious risks",
+    "Major interactions",
+    "Monitoring"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/venlafaxine.md",
+   "title": "Venlafaxine (SNRIs)",
+   "topics": [
+    "Venlafaxine, duloxetine (SNRIs), blood pressure, discontinuation"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA venlafaxine extended-release capsules (Effexor XR) labeling, including boxed warning (suicidal thoughts and behaviors)",
+    "FDA venlafaxine immediate-release tablets labeling",
+    "MHRA review of venlafaxine cardiovascular safety and toxicity in overdose (2004–2006)",
+    "BNF venlafaxine monograph; NICE NG222 Depression in adults (2022)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/venlafaxine.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/warfarin.md",
+   "title": "Warfarin",
+   "topics": [
+    "Warfarin"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA warfarin labeling",
+    "CHEST antithrombotic guidelines",
+    "ACC/AHA valvular heart disease guideline"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/warfarin.md",
+   "sections": [
+    "Target INR",
+    "Major interactions",
+    "Reversal",
+    "Pregnancy"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/zolpidem.md",
+   "title": "Zolpidem and zopiclone (Z-drugs)",
+   "topics": [
+    "Zolpidem, zopiclone (Z-drugs), insomnia, complex sleep behaviors, next-day impairment"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US zolpidem dosing shown; zopiclone is not marketed in the US — eszopiclone is a related US product)",
+   "last_reviewed": "2026-10-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA zolpidem tartrate (Ambien, Ambien CR) labeling, including boxed warning (complex sleep behaviors)",
+    "FDA Drug Safety Communication (2013) — lower recommended dose of zolpidem for women",
+    "UK zolpidem and zopiclone SmPCs (emc)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/zolpidem.md",
+   "sections": [
+    "Dosing (adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/mental-health/crisis-support.md",
+   "title": "Mental Health Crisis Support",
+   "topics": [
+    "Suicide/self-harm and crisis lines"
+   ],
+   "folder": "mental-health",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO Preventing suicide: a resource for media professionals (2023)",
+    "988 Suicide & Crisis Lifeline; Samaritans; Lifeline Australia",
+    "Find A Helpline (findahelpline.com)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/mental-health/crisis-support.md",
+   "sections": [
+    "If someone is in immediate danger",
+    "Emergency and crisis numbers (verify — numbers can change)",
+    "How an assistant should respond (safe-messaging)"
+   ]
+  },
+  {
+   "path": "docs/pharmacogenomics/gene-drug-pairs.md",
+   "title": "Pharmacogenomics — Key Gene–Drug Pairs",
+   "topics": [
+    "Genetic testing before prescribing"
+   ],
+   "folder": "pharmacogenomics",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "CPIC guidelines (cpicpgx.org)",
+    "FDA Table of Pharmacogenetic Associations"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/pharmacogenomics/gene-drug-pairs.md",
+   "sections": []
+  },
+  {
+   "path": "docs/regional/pakistan.md",
+   "title": "Pakistan — Regional Context",
+   "topics": [
+    "Pakistan-specific context"
+   ],
+   "folder": "regional",
+   "region": "PK",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "Drug Regulatory Authority of Pakistan (DRAP)",
+    "National Institute of Health (NIH) Islamabad advisories",
+    "Federal Directorate of Immunization (EPI Pakistan)",
+    "WHO EMRO - Pakistan HPV vaccine introduction (September 2025)",
+    "WHO Pakistan; Global Polio Eradication Initiative"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/regional/pakistan.md",
+   "sections": [
+    "Regulators and references",
+    "Public health priorities",
+    "Medication safety concerns"
+   ]
+  },
+  {
+   "path": "docs/sources.md",
+   "title": "Trusted Sources",
+   "topics": [
+    "All medical questions, clinical answer rules, source quality"
+   ],
+   "folder": ".",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Listed on the page"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/sources.md",
+   "sections": [
+    "Evidence hierarchy (highest first)",
+    "Drug information",
+    "Clinical knowledge",
+    "Citation format"
+   ]
+  },
+  {
+   "path": "docs/special-populations/older-adults.md",
+   "title": "Older Adults",
+   "topics": [
+    "Older adults"
+   ],
+   "folder": "special-populations",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "AGS Beers Criteria (2023 update)",
+    "STOPP/START criteria v3 (2023)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/older-adults.md",
+   "sections": [
+    "Potentially inappropriate examples (Beers)",
+    "Principles"
+   ]
+  },
+  {
+   "path": "docs/special-populations/pediatrics.md",
+   "title": "Pediatrics",
+   "topics": [
+    "Children and adolescents"
+   ],
+   "folder": "special-populations",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "BNF for Children",
+    "WHO Model List of Essential Medicines for Children"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/pediatrics.md",
+   "sections": [
+    "Avoid in children (examples)"
+   ]
+  },
+  {
+   "path": "docs/special-populations/pregnancy-lactation.md",
+   "title": "Pregnancy and Lactation",
+   "topics": [
+    "Pregnancy and breastfeeding"
+   ],
+   "folder": "special-populations",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Pregnancy and Lactation Labeling Rule (PLLR, 2015)",
+    "LactMed (NLM)",
+    "UK Teratology Information Service (UKTIS)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/pregnancy-lactation.md",
+   "sections": [
+    "Known teratogens / avoid in pregnancy (examples)",
+    "Generally preferred options (verify per case)"
+   ]
+  },
+  {
+   "path": "docs/special-populations/renal-hepatic.md",
+   "title": "Renal and Hepatic Impairment",
+   "topics": [
+    "Kidney/liver disease and dosing considerations"
+   ],
+   "folder": "special-populations",
+   "region": "global",
+   "last_reviewed": "2026-10-19",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "KDIGO 2024 CKD Guideline",
+    "FDA guidance on pharmacokinetics in renal/hepatic impairment"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/special-populations/renal-hepatic.md",
+   "sections": [
+    "Renal",
+    "CKD stages (KDIGO, eGFR mL/min/1.73 m²)",
+    "Hepatic"
+   ]
+  },
+  {
+   "path": "docs/toxicology/antidotes.md",
+   "title": "Poisoning and Antidotes",
+   "topics": [
+    "Poisoning, overdose, antidotes"
+   ],
+   "folder": "toxicology",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "Goldfrank's Toxicologic Emergencies",
+    "WHO Model List of Essential Medicines (antidotes section)",
+    "FDA Update on the Safety of Andexxa (2025)",
+    "TOXBASE / national poison center guidance"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/toxicology/antidotes.md",
+   "sections": []
+  },
+  {
+   "path": "docs/vaccination/vaccination.md",
+   "title": "Vaccination",
+   "topics": [
+    "Vaccines and schedules"
+   ],
+   "folder": "vaccination",
+   "region": "global",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO recommendations for routine immunization — summary tables (December 2025)",
+    "WHO EMRO - Pakistan HPV vaccine introduction (September 2025)",
+    "Federal Directorate of Immunization (EPI) Pakistan",
+    "WHO Weekly Epidemiological Record position papers"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/vaccination/vaccination.md",
+   "sections": [
+    "WHO routine childhood antigens (all countries)",
+    "Pakistan EPI — childhood schedule (verify with EPI before use)",
+    "Adults (common recommendations; verify locally)",
+    "Contraindications and precautions"
+   ]
+  }
+ ]
+}

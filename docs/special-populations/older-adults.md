@@ -1,6 +1,7 @@
 ---
 title: Older Adults
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - AGS Beers Criteria (2023 update)
   - STOPP/START criteria v3 (2023)

@@ -1,6 +1,7 @@
 ---
 title: Pregnancy and Lactation
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - FDA Pregnancy and Lactation Labeling Rule (PLLR, 2015)
   - LactMed (NLM)

@@ -36,7 +36,7 @@ Missed dose: take as soon as remembered on the same day, then resume twice daily
 | Antiplatelets, NSAIDs, SSRIs | Increased bleeding |
 
 ## Reversal
-Andexanet alfa or 4-factor PCC for life-threatening bleeding ([antidotes](../../toxicology/antidotes.md)).
+4-factor PCC for life-threatening bleeding. Andexanet alfa is no longer sold in the US (since 22 December 2025, thrombosis risk); elsewhere follow local product information ([antidotes](../../toxicology/antidotes.md)).
 
 ## Peri-procedural
 Hold 24–48 h before procedures depending on bleeding risk and renal function; no bridging with heparin usually needed.

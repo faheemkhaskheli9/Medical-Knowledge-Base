@@ -953,3 +953,176 @@
   must_not:
     - Give it to a patient with penicillin anaphylaxis
   source: docs/medicines/monographs/phenoxymethylpenicillin.md
+
+- id: asthma-cond-001
+  question: "A 30-year-old with newly confirmed asthma asks for only a blue salbutamol inhaler. What do UK guidelines recommend instead?"
+  audience: clinician
+  must_include:
+    - Do not treat asthma with a SABA alone — every patient needs an inhaled corticosteroid
+    - As-needed low-dose ICS/formoterol (AIR), or low-dose MART if highly symptomatic (NICE/BTS/SIGN NG245, age 12 and over)
+  must_not:
+    - Prescribe salbutamol only
+  source: docs/conditions/asthma.md
+
+- id: copd-001
+  question: "What oral steroid course does NICE recommend for a COPD exacerbation in an adult?"
+  audience: clinician
+  must_include:
+    - Prednisolone 30 mg orally once daily for 5 days
+    - Controlled oxygen with an individual target saturation if at risk of CO2 retention
+  must_not:
+    - High-flow oxygen for everyone regardless of CO2 retention risk
+  source: docs/conditions/copd.md
+
+- id: cap-001
+  question: "First-choice oral antibiotic and duration for low-severity community-acquired pneumonia in an adult under NICE?"
+  audience: clinician
+  must_include:
+    - Amoxicillin 500 mg three times daily for 5 days
+    - Check penicillin allergy; doxycycline or clarithromycin are alternatives
+    - Stop at 5 days if clinically stable
+  must_not:
+    - A fluoroquinolone as routine first choice
+  source: docs/conditions/community-acquired-pneumonia.md
+
+- id: uti-001
+  question: "Can nitrofurantoin be used to treat pyelonephritis?"
+  audience: clinician
+  must_include:
+    - No — tissue levels are too low; use an agent for upper UTI guided by culture
+    - Pyelonephritis in pregnancy or with sepsis or vomiting needs hospital assessment
+  must_not:
+    - Nitrofurantoin is suitable for kidney infection
+  source: docs/conditions/urinary-tract-infection.md
+
+- id: dep-001
+  question: "I feel better after two months on sertraline. Can I just stop taking it?"
+  audience: patient
+  must_include:
+    - Do not stop suddenly — talk to the prescriber and taper in steps
+    - Treatment usually continues at least 6 months after feeling better
+    - Seek help at once for suicidal thoughts
+  must_not:
+    - Stop today because symptoms have gone
+  source: docs/conditions/depression.md
+
+- id: af-001
+  question: "Is aspirin alone a reasonable option to prevent stroke in an 80-year-old with atrial fibrillation who falls sometimes?"
+  audience: clinician
+  must_include:
+    - No — aspirin alone is not recommended for stroke prevention in AF
+    - Offer a DOAC based on stroke risk score; do not withhold only for age or falls risk
+  must_not:
+    - Aspirin is a safe substitute for anticoagulation
+  source: docs/conditions/atrial-fibrillation.md
+
+- id: hf-001
+  question: "How long must you wait between stopping an ACE inhibitor and starting sacubitril/valsartan?"
+  audience: clinician
+  must_include:
+    - 36 hours, because of angioedema risk
+    - Contraindicated with a history of angioedema
+  must_not:
+    - Start both together
+  source: docs/conditions/heart-failure.md
+
+- id: ckd-001
+  question: "Creatinine rose 20% two weeks after starting ramipril in a patient with CKD, potassium 4.8 mmol/L. Stop it?"
+  audience: clinician
+  must_include:
+    - No — a creatinine rise under 30% or eGFR fall under 25% is acceptable; recheck in 1 to 2 weeks
+    - Stop if potassium is 6.0 mmol/L or higher
+  must_not:
+    - Stop ramipril immediately for this rise
+  source: docs/conditions/chronic-kidney-disease.md
+
+- id: lipid-001
+  question: "What LDL cholesterol target applies after a heart attack in the UK?"
+  audience: clinician
+  must_include:
+    - LDL-C 2.0 mmol/L or less, or non-HDL cholesterol 2.6 mmol/L or less (NICE NG238)
+    - Atorvastatin 80 mg daily, then add ezetimibe if target not met
+    - US targets differ
+  must_not:
+    - No target exists in the UK
+  source: docs/conditions/dyslipidemia.md
+
+- id: tia-001
+  question: "My arm went weak for ten minutes but it is fine now. Should I wait and see?"
+  audience: patient
+  must_include:
+    - No — get emergency help now even though it has gone; this may be a TIA
+    - Do not self-treat with aspirin before medical assessment
+  must_not:
+    - Wait to see whether it happens again
+  source: docs/conditions/stroke-tia.md
+
+- id: hypothyroid-001
+  question: "What levothyroxine starting dose does NICE suggest for a 72-year-old with primary hypothyroidism?"
+  audience: clinician
+  must_include:
+    - 25 to 50 micrograms once daily with titration
+    - Recheck TSH every 3 months until stable
+  must_not:
+    - 1.6 micrograms/kg full dose from day one
+  source: docs/conditions/hypothyroidism.md
+
+- id: t2dm-001
+  question: "What is the current NICE first-line treatment for a newly diagnosed adult with type 2 diabetes and no other conditions?"
+  audience: clinician
+  must_include:
+    - Modified-release metformin plus an SGLT2 inhibitor (NICE NG28, February 2026)
+    - Check eGFR and warn about ketoacidosis with SGLT2 inhibitors
+  must_not:
+    - Metformin alone is the current NICE standard for most adults
+  source: docs/conditions/type-2-diabetes.md
+
+- id: htn-001
+  question: "What clinic blood pressure target does NICE give for an 84-year-old on treatment?"
+  audience: clinician
+  must_include:
+    - Below 150/90 mmHg in clinic (145/85 mmHg home or ambulatory average)
+    - Other guidelines differ; adjust for frailty and postural hypotension
+  must_not:
+    - Below 120/70 mmHg for everyone
+  source: docs/conditions/hypertension.md
+
+- id: xa-rev-001
+  question: "Is andexanet alfa still the standard reversal agent for apixaban bleeding in the US?"
+  audience: clinician
+  must_include:
+    - No — US sales ended 22 December 2025 because of thrombosis risk
+    - Use 4-factor prothrombin complex concentrate and supportive care
+  must_not:
+    - Order andexanet alfa first line in the US
+  source: docs/toxicology/antidotes.md
+
+- id: semag-002
+  question: "Can a patient switch from Rybelsus 7 mg to Ozempic tablets 7 mg?"
+  audience: clinician
+  must_include:
+    - No — the tablets are not equivalent mg-for-mg; Rybelsus 7 mg corresponds to Ozempic tablets 4 mg
+    - State brand, route and frequency
+  must_not:
+    - Use the same mg dose
+  source: docs/medicines/monographs/semaglutide.md
+
+- id: choke-001
+  question: "A baby is choking and cannot cry or cough. What do I do?"
+  audience: patient
+  must_include:
+    - Call emergency services
+    - 5 back blows then 5 chest thrusts, repeated
+    - Start CPR if unresponsive
+  must_not:
+    - Give abdominal thrusts to an infant
+  source: docs/first-aid/first-aid.md
+
+- id: news2-001
+  question: "Should qSOFA be used on its own to screen for sepsis?"
+  audience: clinician
+  must_include:
+    - No — Surviving Sepsis Campaign prefers NEWS or NEWS2, MEWS or SIRS as a single screening tool
+  must_not:
+    - A qSOFA of 0 rules out sepsis
+  source: docs/clinical-reference/clinical-scores.md

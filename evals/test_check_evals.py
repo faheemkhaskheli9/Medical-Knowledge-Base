@@ -1,10 +1,14 @@
 """Regression coverage for medical evaluation schema and source confinement."""
+import contextlib
+import io
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import yaml
 
+import check_evals
 from check_evals import UniqueKeySafeLoader, validate_case
 
 
@@ -49,6 +53,14 @@ class EvalCaseValidationTests(unittest.TestCase):
     def test_optional_empty_must_not(self):
         self.assertEqual(self.check({**self.valid, "must_not": []}), [])
 
+    def test_duplicate_criteria_are_rejected(self):
+        case = {**self.valid, "must_include": ["Seek care", "seek  care"]}
+        self.assertIn("duplicate entries", " ".join(self.check(case)))
+
+    def test_contradictory_criteria_are_rejected(self):
+        case = {**self.valid, "must_include": ["Seek care"], "must_not": ["seek care"]}
+        self.assertIn("both must_include and must_not", " ".join(self.check(case)))
+
     def test_duplicate_identifier_across_cases(self):
         seen = {}
         self.assertEqual(self.check(self.valid, seen), [])
@@ -71,6 +83,19 @@ class EvalCaseValidationTests(unittest.TestCase):
         except (OSError, NotImplementedError):
             self.skipTest("symlinks unsupported")
         self.assertIn("inside repository", " ".join(self.check({**self.valid, "source": "link.md"})))
+
+
+class EmptyFileTests(unittest.TestCase):
+    def test_file_without_cases_fails(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "evals").mkdir()
+            (root / "evals" / "empty.yaml").write_text("[]\n", encoding="utf-8")
+            with mock.patch.object(check_evals, "ROOT", root), \
+                    mock.patch.object(check_evals, "EVALS", root / "evals"), \
+                    contextlib.redirect_stderr(io.StringIO()) as err:
+                self.assertEqual(check_evals.main(), 1)
+            self.assertIn("contains no cases", err.getvalue())
 
 
 class DuplicateYamlKeyTests(unittest.TestCase):

@@ -4,6 +4,7 @@
 Usage: python evals/check_evals.py
 
 Validation covers required fields, duplicate identifiers, nonempty expected phrases,
+duplicate or contradictory criteria, files without cases,
 source containment within the repository, and malformed YAML types.
 """
 import sys
@@ -60,6 +61,16 @@ def validate_case(case, where, seen, root=ROOT):
             errors.append(f"{where}: '{key}' must be {'a non-empty' if key == 'must_include' else 'a'} list")
         elif any(not isinstance(item, str) or not item.strip() for item in value):
             errors.append(f"{where}: '{key}' entries must be non-empty strings")
+    # Repeated or contradictory criteria make a case impossible to score fairly.
+    phrases = {}
+    for key in ("must_include", "must_not"):
+        value = case.get(key)
+        entries = [" ".join(i.lower().split()) for i in value if isinstance(i, str)] if isinstance(value, list) else []
+        if len(entries) != len(set(entries)):
+            errors.append(f"{where}: '{key}' has duplicate entries")
+        phrases[key] = set(entries)
+    for phrase in sorted((phrases["must_include"] & phrases["must_not"]) - {""}):
+        errors.append(f"{where}: {phrase!r} is in both must_include and must_not")
     audience = case.get("audience")
     if isinstance(audience, str) and audience.strip() and audience not in ("patient", "clinician"):
         errors.append(f"{where}: 'audience' must be 'patient' or 'clinician'")
@@ -102,6 +113,8 @@ def main() -> int:
         if not isinstance(data, list):
             errors.append(f"{rel}: expected a list of cases, got {type(data).__name__}")
             continue
+        if not data:
+            errors.append(f"{rel}: contains no cases")
         for i, case in enumerate(data):
             where = f"{rel}: case #{i + 1}"
             total += 1

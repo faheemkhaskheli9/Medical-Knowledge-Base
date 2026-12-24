@@ -1,6 +1,7 @@
 ---
 title: Medical Coding Systems
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - WHO ICD-10 and ICD-11
   - CMS ICD-10-CM

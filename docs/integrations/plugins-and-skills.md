@@ -1,10 +1,20 @@
+---
+title: Plugins and Skills
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
+sources:
+  - Project documentation
+region: global
+---
+
 # Plugins & Skills
 
 ## Recommended setup
 1. **Rules file** — load `AGENTS.md` (repository root) as the project instruction file of your assistant.
 2. **Skill** — copy `skills/medical-answering/` (repository root) into your assistant's skills directory.
 3. **Connectors** — enable PubMed, ClinicalTrials.gov, and ICD-10 at minimum ([mcp-servers.md](mcp-servers.md)).
-4. **Custom MCP server** — add openFDA/RxNorm/DailyMed tools for drug labels.
+4. **Knowledge-base MCP server** — run `python tools/kb.py mcp` ([agent access](agent-access.md)).
+5. **Custom MCP server** — add openFDA/RxNorm/DailyMed tools for drug labels.
 
 ## Available plugin bundles
 | Plugin | Contents |

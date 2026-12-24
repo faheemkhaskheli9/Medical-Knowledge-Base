@@ -1,6 +1,7 @@
 ---
 title: Look-Alike / Sound-Alike Drug Names
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - ISMP List of Confused Drug Names
   - WHO Medication Without Harm

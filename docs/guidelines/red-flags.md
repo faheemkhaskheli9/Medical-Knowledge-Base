@@ -1,9 +1,10 @@
 ---
 title: Emergency Red Flags
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
+reviewed_by: pending clinical review
 sources:
   - AHA/ASA stroke guidance (BE-FAST)
-  - Surviving Sepsis Campaign 2021
+  - Surviving Sepsis Campaign 2026
   - NICE NG143 Fever in under 5s
   - WAO anaphylaxis guidance 2020
 region: global
@@ -18,7 +19,7 @@ If any of these are present, advise **calling local emergency services immediate
 | Possible heart attack | Chest pain/pressure > a few minutes, radiating to arm/jaw/back, with sweating, breathlessness, nausea |
 | Possible stroke (BE-FAST) | **B**alance loss, **E**yes (vision loss), **F**ace droop, **A**rm/leg weakness, **S**peech difficulty, **T**ime to call |
 | Anaphylaxis | Throat/tongue swelling, wheeze, breathing difficulty, hypotension, collapse after allergen exposure — epinephrine IM first-line |
-| Sepsis | Fever or hypothermia with confusion, fast breathing, low blood pressure, mottled skin, very low urine output |
+| Sepsis | Fever or hypothermia with confusion, fast breathing, low blood pressure, mottled skin, very low urine output. Antimicrobials ideally within 1 hour for shock or probable sepsis |
 | Meningitis | Fever + severe headache + neck stiffness, non-blanching rash, photophobia, altered consciousness |
 | Breathing | Severe shortness of breath, cyanosis, inability to speak in sentences, SpO₂ < 92% |
 | Bleeding | Vomiting blood, black/tarry stools, uncontrolled bleeding, bleeding on anticoagulants after head injury |

@@ -1,3 +1,15 @@
+---
+title: Non-sugar sweeteners - sucralose and acesulfame K (evidence update, 2026)
+last_reviewed: 2026-11-18
+reviewed_by: pending clinical review
+sources:
+  - WHO guideline on use of non-sugar sweeteners (2023)
+  - EFSA re-evaluations of acesulfame K (2025) and sucralose (2026)
+  - FDA acceptable daily intakes
+  - Full list at the end of the page
+region: global
+---
+
 # Non-sugar sweeteners: sucralose and acesulfame K (evidence update, 2026)
 
 **Evidence checked:** 2026-11-18. **Scope:** general adult dietary consumption, particularly sugar-free carbonated beverages. This is a research summary, not an individualized medical recommendation.

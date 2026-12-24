@@ -1,6 +1,7 @@
 ---
 title: Drug Allergy and Cross-Reactivity
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - AAAAI/ACAAI Drug Allergy Practice Parameter 2022
   - CDC influenza vaccine recommendations (egg allergy)

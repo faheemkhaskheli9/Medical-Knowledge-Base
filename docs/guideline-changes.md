@@ -1,6 +1,7 @@
 ---
 title: Guideline Change Log
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
 sources:
   - Listed per entry
 region: global
@@ -12,6 +13,25 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Diabetes | ADA Standards 2027: CGM recommended for all people with diabetes | ADA, December 2026 |
+| 2026 | Orforglipron (Foundayo) | New oral GLP-1 RA in the US: weight management (April 2026), type 2 diabetes (December 2026) | FDA |
+| 2026 | COPD | GOLD 2027: LAMA preferred first for group A; GOLD 2026 lowered the group E exacerbation threshold | GOLD key changes |
+| 2026 | Heart failure | ESC 2026 reported to define HFrEF as LVEF < 50%, drop HFmrEF, and make SGLT2 inhibitors and MRAs foundational in HFpEF | ESC 2026 (doi 10.1093/eurheartj/ehag100) |
+| 2026 | Domperidone | Contraindicated in suspected or confirmed phaeochromocytoma (UK) | MHRA, July 2026 |
+| 2026 | Sepsis | Prefer NEWS/NEWS2, MEWS or SIRS over qSOFA alone; antimicrobials within 1 h (shock/probable) or 3 h (possible, no shock) | Surviving Sepsis Campaign 2026 |
+| 2026 | Lipids | ACC/AHA: PREVENT risk categories; LDL-C goals return (< 100, < 70, < 55 mg/dL); Lp(a) once in adulthood | ACC/AHA 2026 |
+| 2026 | Type 2 diabetes | NICE: metformin **plus** SGLT2 inhibitor first line for most adults | NICE NG28, February 2026 |
+| 2026 | Menopausal hormone therapy | Boxed warnings on CVD, breast cancer and dementia removed from initial products; endometrial cancer warning kept for systemic estrogen alone | FDA, February 2026 |
+| 2026 | Semaglutide (Wegovy) | Suicidality warning removed; tablets (25 mg daily) and 7.2 mg weekly injection added | FDA label 2026 |
+| 2026 | Stroke | AHA/ASA: alteplase **or** tenecteplase within 4.5 h; wider thrombectomy eligibility | AHA/ASA, January 2026 |
+| 2026 | US childhood vaccines | CDC reductions (January) stayed by court (March); appeal pending — check live | CDC / AAP |
+| 2025 | Factor Xa reversal | Andexanet alfa withdrawn from US sale (22 December) — use 4-factor PCC | FDA |
+| 2025 | CPR and choking | 5 back blows + 5 abdominal thrusts (adult/child); two-finger infant compressions dropped | AHA 2025 |
+| 2025 | Pneumonia | Shorter courses (3–5 days if stable); steroids considered in severe CAP | NICE NG250; ATS 2025 |
+| 2025 | UTI definitions | Uncomplicated = confined to bladder, afebrile, women or men | IDSA 2025 |
+| 2025 | HPV vaccine, Pakistan | Single dose, girls 9–14, introduced September | WHO EMRO |
+| 2025 | Hypertension | Updated US guideline; target < 130/80 mmHg for most adults | AHA/ACC 2025 |
+| 2024 | Asthma, UK | No SABA-only treatment; AIR and MART first line from age 12 | NICE/BTS/SIGN NG245 |
 | 2024 | AF stroke risk | ESC replaced CHA₂DS₂-VASc with **CHA₂DS₂-VA** (sex removed) | 2024 ESC AF Guidelines |
 | 2024 | Drug interaction API | NLM retired the RxNav drug–drug interaction API (January 2024) | NLM |
 | 2023 | Older adults | AGS Beers Criteria updated | AGS 2023 |

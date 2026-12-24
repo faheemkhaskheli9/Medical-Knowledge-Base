@@ -1,5 +1,10 @@
 ---
 title: Medical Knowledge Base
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
+sources:
+  - Listed on each page
+region: global
 hide:
   - toc
 ---
@@ -51,5 +56,9 @@ A curated, source-cited medical reference for safe and accurate answers about he
 -   :material-connection: **[Integrations](integrations/mcp-servers.md)**
 
     MCP servers, public APIs, plugins, and skills.
+
+-   :material-robot: **[Agent access](integrations/agent-access.md)**
+
+    Search these pages from an AI agent: MCP server, command line, JSON index.
 
 </div>

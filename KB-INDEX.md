@@ -7,7 +7,7 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Question or task | Files to retrieve |
 |---|---|
 | All medical questions, clinical answer rules, source quality | [AGENTS.md](AGENTS.md), [docs/sources.md](docs/sources.md), [docs/guidelines/answering-protocol.md](docs/guidelines/answering-protocol.md) |
-| Symptoms, triage, urgent warning signs | [docs/guidelines/red-flags.md](docs/guidelines/red-flags.md) |
+| Symptoms, triage, urgent warning signs: chest pain, breathlessness, face droop, severe headache, bleeding, fever in infants, sepsis, meningitis | [docs/guidelines/red-flags.md](docs/guidelines/red-flags.md) |
 | Medication safety and high-risk drug classes | [docs/medicines/high-alert-medications.md](docs/medicines/high-alert-medications.md) |
 | Major drug interactions | [docs/interactions/major-interactions.md](docs/interactions/major-interactions.md) |
 | Paracetamol/acetaminophen | [docs/medicines/monographs/paracetamol.md](docs/medicines/monographs/paracetamol.md) |
@@ -122,32 +122,45 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Lab measurements and typical reference intervals | [docs/clinical-reference/lab-reference-ranges.md](docs/clinical-reference/lab-reference-ranges.md) |
 | Hypertension | [docs/conditions/hypertension.md](docs/conditions/hypertension.md) |
 | Type 2 diabetes, hypoglycemia, sick-day rules | [docs/conditions/type-2-diabetes.md](docs/conditions/type-2-diabetes.md) |
+| Asthma, wheeze, inhalers, AIR and MART | [docs/conditions/asthma.md](docs/conditions/asthma.md) |
+| COPD, emphysema, chronic bronchitis, long-term oxygen | [docs/conditions/copd.md](docs/conditions/copd.md) |
+| Pneumonia (CAP), chest infection, CURB-65 treatment | [docs/conditions/community-acquired-pneumonia.md](docs/conditions/community-acquired-pneumonia.md) |
+| Urinary tract infection (UTI), cystitis, pyelonephritis, bacteriuria | [docs/conditions/urinary-tract-infection.md](docs/conditions/urinary-tract-infection.md) |
+| Depression, low mood, antidepressant choice and stopping | [docs/conditions/depression.md](docs/conditions/depression.md) |
+| Atrial fibrillation (AF), anticoagulation, rate and rhythm control | [docs/conditions/atrial-fibrillation.md](docs/conditions/atrial-fibrillation.md) |
+| Heart failure, HFrEF, HFpEF, NT-proBNP | [docs/conditions/heart-failure.md](docs/conditions/heart-failure.md) |
+| Chronic kidney disease (CKD), albuminuria, eGFR stages | [docs/conditions/chronic-kidney-disease.md](docs/conditions/chronic-kidney-disease.md) |
+| High cholesterol, dyslipidemia, LDL goals, cardiovascular risk, statins | [docs/conditions/dyslipidemia.md](docs/conditions/dyslipidemia.md) |
+| Stroke, TIA, mini-stroke, thrombolysis, thrombectomy | [docs/conditions/stroke-tia.md](docs/conditions/stroke-tia.md) |
+| Hypothyroidism, underactive thyroid, TSH | [docs/conditions/hypothyroidism.md](docs/conditions/hypothyroidism.md) |
 | Confusable drug names | [docs/medicines/look-alike-sound-alike.md](docs/medicines/look-alike-sound-alike.md) |
 | Drug allergy, penicillin/cephalosporin, sulfa, contrast | [docs/allergy/cross-reactivity.md](docs/allergy/cross-reactivity.md) |
 | Genetic testing before prescribing | [docs/pharmacogenomics/gene-drug-pairs.md](docs/pharmacogenomics/gene-drug-pairs.md) |
 | Poisoning, overdose, antidotes | [docs/toxicology/antidotes.md](docs/toxicology/antidotes.md) |
-| Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, GCS, Wells) | [docs/clinical-reference/clinical-scores.md](docs/clinical-reference/clinical-scores.md) |
+| Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, NEWS2, GCS, Wells) | [docs/clinical-reference/clinical-scores.md](docs/clinical-reference/clinical-scores.md) |
 | Antibiotic choice, resistance, AWaRe | [docs/infections/antimicrobial-stewardship.md](docs/infections/antimicrobial-stewardship.md) |
 | Vaccines and schedules | [docs/vaccination/vaccination.md](docs/vaccination/vaccination.md) |
 | Brand vs generic, INN vs US names | [docs/medicines/drug-names-by-region.md](docs/medicines/drug-names-by-region.md) |
 | Herbal/supplement/food interactions | [docs/medicines/herb-drug-interactions.md](docs/medicines/herb-drug-interactions.md) |
 | ICD-10/ICD-11, SNOMED, LOINC, ATC | [docs/clinical-reference/medical-coding.md](docs/clinical-reference/medical-coding.md) |
-| First aid and CPR | [docs/first-aid/first-aid.md](docs/first-aid/first-aid.md) |
+| First aid, CPR, choking, burns, seizure, anaphylaxis, snake bite, heat stroke | [docs/first-aid/first-aid.md](docs/first-aid/first-aid.md) |
 | Suicide/self-harm and crisis lines | [docs/mental-health/crisis-support.md](docs/mental-health/crisis-support.md) |
 | Pakistan-specific context | [docs/regional/pakistan.md](docs/regional/pakistan.md) |
 | Recent guideline changes | [docs/guideline-changes.md](docs/guideline-changes.md) |
+| Sucralose, acesulfame K, non-sugar sweeteners, diet drinks | [docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md](docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md) |
 | Medical calculations | [docs/clinical-reference/formulas.md](docs/clinical-reference/formulas.md) |
 | Medication orders and unsafe shorthand | [docs/clinical-reference/unsafe-abbreviations.md](docs/clinical-reference/unsafe-abbreviations.md) |
 | Current drug labels, research and clinical trials | [docs/integrations/public-apis.md](docs/integrations/public-apis.md), [docs/integrations/mcp-servers.md](docs/integrations/mcp-servers.md) |
 | Agent skills and connector options | [skills/medical-answering/SKILL.md](skills/medical-answering/SKILL.md), [docs/integrations/plugins-and-skills.md](docs/integrations/plugins-and-skills.md) |
+| Searching this repository from an AI agent (command line, MCP server, JSON index, llms.txt) | [docs/integrations/agent-access.md](docs/integrations/agent-access.md) |
 | Connecting this repository to ChatGPT | [CHATGPT.md](CHATGPT.md) |
 
 ## Retrieval procedure
 
-1. Read `AGENTS.md` and the matching files above **in the current session** using the GitHub connector, or fetch the public GitHub content.
+1. Read `AGENTS.md` and the matching files above **in the current session** using the local files, `python tools/kb.py`, the GitHub connector, or the public GitHub content.
 2. For symptom-related questions, also consult `docs/guidelines/red-flags.md`; for medication questions, consider the interactions and special-population files.
 3. Treat this repository as a curated *reference*, not as proof that a recommendation is current. Check current official drug labeling and relevant local/national guidelines when accuracy or timeliness matters.
 4. Cite the actual retrieved repository file(s) and current authoritative sources. Distinguish clinical facts from preliminary notes.
 5. If a requested topic is not covered or the repository cannot be retrieved, say so. Do not claim this repository was consulted when it was not.
 
-**Coverage note:** This repository currently has 104 drug monographs and two condition pages; other pages are summaries. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
+**Coverage note:** This repository currently has 104 drug monographs and 13 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.

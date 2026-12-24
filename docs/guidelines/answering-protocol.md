@@ -1,3 +1,12 @@
+---
+title: Answering Protocol
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
+sources:
+  - Project editorial policy (AGENTS.md)
+region: global
+---
+
 # Answering Protocol
 
 Checklist before sending a medical answer:

@@ -8,11 +8,22 @@ A curated, source-cited medical reference designed to be loaded as context by AI
 
 For consistent use in ChatGPT, see **[CHATGPT.md](CHATGPT.md)** for setup and Project instructions, and **[KB-INDEX.md](KB-INDEX.md)** for a topic-to-file retrieval map. These files improve discoverability but do not cause automatic background synchronization or guarantee retrieval when ChatGPT lacks repository access.
 
-## How an assistant should use this repo
+## Use it with an AI agent
 
-1. Read [`AGENTS.md`](AGENTS.md) first — it defines the answering rules.
-2. Look up the relevant file below before answering clinical questions.
-3. When this repo is silent or outdated, use the live sources in [`integrations/`](docs/integrations/) (MCP servers, APIs) and cite them.
+| Agent can… | Use |
+|---|---|
+| Run an MCP server | `python tools/kb.py mcp` — [setup](docs/integrations/agent-access.md) |
+| Run shell commands | `python tools/kb.py search "metformin eGFR"`, then `python tools/kb.py get metformin` |
+| Only fetch URLs | [`docs/llms.txt`](docs/llms.txt) or [`docs/kb-index.json`](docs/kb-index.json) |
+| Load skills | [`skills/medical-answering/`](skills/medical-answering/SKILL.md) |
+
+No packages or API keys are needed. Agents should read [`AGENTS.md`](AGENTS.md) first: it sets the safety, verification and citation rules.
+
+## Status
+
+- 104 drug monographs and 13 condition pages, plus reference pages.
+- Clinical pages are marked `pending clinical review`: **no licensed clinician has checked them yet**. Verify doses and thresholds in a current label or guideline.
+- Recent changes: [guideline change log](docs/guideline-changes.md).
 
 ## Structure
 
@@ -28,14 +39,18 @@ For consistent use in ChatGPT, see **[CHATGPT.md](CHATGPT.md)** for setup and Pr
 | [`mkdocs.yml`](mkdocs.yml), [`overrides/`](overrides/) | Website configuration and theme |
 | [`skills/`](skills/) | Reusable agent skill for medical question answering |
 | [`docs/conditions/`](docs/conditions/) | Condition pages (diagnosis, red flags, management) |
+| [`tools/kb.py`](tools/kb.py) | Search, read and check the pages; MCP server for AI agents |
+| [`docs/kb-index.json`](docs/kb-index.json), [`docs/llms.txt`](docs/llms.txt) | Generated machine-readable indexes |
 | [`evals/`](evals/) | Q&A test set to measure answer accuracy |
 | [`sources.md`](docs/sources.md) | Trusted sources and evidence hierarchy |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Content standards, review rules, file template |
 
 ## Roadmap — what else to include
 
-- [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source (e.g. hypertension, T2DM, asthma, COPD, CAP, UTI, depression).
-- [ ] **More monographs** — 104 done; continue with top 200 prescribed drugs.
+- [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source. Done: asthma, AF, CKD, COPD, CAP, depression, dyslipidemia, heart failure, hypertension, hypothyroidism, stroke/TIA, T2DM, UTI.
+- [ ] **More conditions** — e.g. coronary disease, epilepsy, migraine, osteoporosis, gout, tuberculosis, hepatitis B/C.
+- [ ] **Clinician review** — sign-off for every page marked `pending clinical review`.
+- [ ] **More monographs** — continue with the top 200 prescribed drugs (gaps include inhaled ICS/LABA/LAMA combinations).
 - [x] **Antimicrobial stewardship** — empiric therapy by infection site, local resistance caveats.
 - [x] **Vaccination schedules** — WHO/CDC/national schedules, catch-up rules, contraindications.
 - [x] **Toxicology & antidotes** — overdose management, antidote table, poison center contacts.

@@ -61,7 +61,7 @@ Contraindicated in pregnancy and breastfeeding in the EU SmPC; the FDA label adv
 Renal function (at baseline and at least yearly, more often in older adults or CKD), hemoglobin, liver function, adherence, bleeding. Routine coagulation monitoring is not needed; standard INR does not reflect rivaroxaban effect.
 
 ## Overdose / antidote
-Major bleeding: stop the drug, supportive care; reversal with **andexanet alfa** or 4-factor prothrombin complex concentrate, depending on local availability ([antidotes](../../toxicology/antidotes.md)). Not removed by dialysis (highly protein bound).
+Major bleeding: stop the drug, supportive care; reversal with 4-factor prothrombin complex concentrate. **Andexanet alfa** is no longer sold in the US (since 22 December 2025, thrombosis risk); elsewhere follow local product information ([antidotes](../../toxicology/antidotes.md)). Not removed by dialysis (highly protein bound).
 
 ## Patient counselling points
 Take 15 mg and 20 mg tablets with a meal. Do not stop without talking to your prescriber — stopping suddenly raises stroke and clot risk. If a once-daily dose is missed, take it the same day; do not double the next day. Tell every doctor, dentist and pharmacist you take an anticoagulant, and avoid over-the-counter NSAIDs. Seek urgent help for black or bloody stools, vomiting blood, severe headache, or bleeding that will not stop.
