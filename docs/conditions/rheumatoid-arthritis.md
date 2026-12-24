@@ -38,7 +38,7 @@ Autoimmune inflammation of joints, typically symmetrical small joints, causing d
 | First line | Oral [methotrexate](../medicines/monographs/methotrexate.md), leflunomide or sulfasalazine; [hydroxychloroquine](../medicines/monographs/hydroxychloroquine.md) for mild or palindromic disease |
 | Bridging or flare | Short-term [corticosteroid](../medicines/monographs/corticosteroids.md) |
 | Target not reached | Add another conventional DMARD |
-| Still active (DAS28 ≥ 3.2 after ≥ 2 DMARDs) | Biologic or JAK inhibitor, usually with methotrexate |
+| Still active (DAS28 ≥ 3.2 after ≥ 2 DMARDs) | Biologic (e.g. [adalimumab](../medicines/monographs/adalimumab.md)) or JAK inhibitor, usually with methotrexate |
 
 - **Methotrexate is taken once WEEKLY, never daily.** Folic acid on a different day. Avoid [trimethoprim](../medicines/monographs/trimethoprim.md) (bone-marrow failure).
 - NSAIDs: lowest dose, shortest time, with a PPI.

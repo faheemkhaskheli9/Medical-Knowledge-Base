@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 179,
+ "page_count": 190,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -588,6 +588,33 @@
    ]
   },
   {
+   "path": "docs/conditions/hiv.md",
+   "title": "HIV",
+   "topics": [
+    "HIV, testing, antiretroviral treatment (ART), PrEP, PEP"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG60 HIV testing (accessed December 2026)",
+    "FDA Tivicay and Biktarvy labeling (DailyMed; accessed December 2026)",
+    "DHHS adult and adolescent antiretroviral guidelines, 2026 updates (published summaries)",
+    "WHO HIV clinical management update, January 2026 and lenacapavir guideline, July 2025 (published summaries)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hiv.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/hypertension.md",
    "title": "Hypertension (adults)",
    "topics": [
@@ -627,6 +654,31 @@
     "FDA levothyroxine labelling (interactions, boxed warning on weight loss use)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/inflammatory-bowel-disease.md",
+   "title": "Inflammatory Bowel Disease (Crohn's disease and ulcerative colitis)",
+   "topics": [
+    "Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG129 Crohn's disease (accessed December 2026)",
+    "NICE NG130 Ulcerative colitis (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/inflammatory-bowel-disease.md",
    "sections": [
     "Definition",
     "Diagnosis",
@@ -682,6 +734,55 @@
     "Diagnosis (NG259)",
     "Red flags / when to refer",
     "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/parkinson-disease.md",
+   "title": "Parkinson's Disease",
+   "topics": [
+    "Parkinson's disease, levodopa, impulse control disorders"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG71 Parkinson's disease in adults (accessed December 2026)",
+    "FDA Sinemet labeling (DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/parkinson-disease.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NG71)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/psoriasis.md",
+   "title": "Psoriasis",
+   "topics": [
+    "Psoriasis, topical steroid limits, biologics"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG153 Psoriasis (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/psoriasis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (CG153)",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -785,6 +886,30 @@
     "Suspected TIA (symptoms fully resolved)",
     "Acute stroke management (hospital)",
     "Secondary prevention",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/suspected-cancer.md",
+   "title": "Suspected Cancer: warning symptoms and referral",
+   "topics": [
+    "Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US/European differences noted)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG12 Suspected cancer (accessed December 2026, including 2025 and 2026 updates)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/suspected-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis (NG12 adult criteria)",
+    "Management",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -1237,6 +1362,31 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/adalimumab.md",
+   "title": "Adalimumab",
+   "topics": [
+    "Adalimumab (Humira), TNF inhibitor"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Humira labeling (AbbVie, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/adalimumab.md",
+   "sections": [
+    "Dosing (subcutaneous, adult, US label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/alendronate.md",
    "title": "Alendronate (bisphosphonates)",
    "topics": [
@@ -1500,6 +1650,32 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/azathioprine.md",
+   "title": "Azathioprine",
+   "topics": [
+    "Azathioprine (Imuran), TPMT, allopurinol interaction"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Imuran labeling (DailyMed; September 2026 version)",
+    "NICE NG129 Crohn's disease; NG130 Ulcerative colitis (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azathioprine.md",
+   "sections": [
+    "Dosing (oral, adult)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/azithromycin.md",
    "title": "Azithromycin",
    "topics": [
@@ -1547,6 +1723,31 @@
     "Pregnancy / lactation",
     "Monitoring",
     "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md",
+   "title": "Bictegravir/emtricitabine/tenofovir alafenamide",
+   "topics": [
+    "Bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy), HIV"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Biktarvy labeling (Gilead, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings / boxed warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
     "Patient counselling points"
    ]
   },
@@ -2153,6 +2354,31 @@
     "Pregnancy / lactation",
     "Monitoring",
     "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/dolutegravir.md",
+   "title": "Dolutegravir",
+   "topics": [
+    "Dolutegravir (Tivicay), HIV"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Tivicay labeling (ViiV, DailyMed; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/dolutegravir.md",
+   "sections": [
+    "Dosing (oral, US label)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
     "Patient counselling points"
    ]
   },
@@ -2908,6 +3134,32 @@
    ]
   },
   {
+   "path": "docs/medicines/monographs/levodopa-carbidopa.md",
+   "title": "Levodopa with carbidopa (co-careldopa) or benserazide",
+   "topics": [
+    "Levodopa/carbidopa (Sinemet, co-careldopa)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Sinemet labeling (DailyMed; accessed December 2026)",
+    "NICE NG71 Parkinson's disease in adults (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levodopa-carbidopa.md",
+   "sections": [
+    "Dosing (oral, US label, immediate release)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
+    "Patient counselling points"
+   ]
+  },
+  {
    "path": "docs/medicines/monographs/levothyroxine.md",
    "title": "Levothyroxine",
    "topics": [
@@ -3007,6 +3259,32 @@
     "Pregnancy / lactation",
     "Monitoring",
     "Overdose / antidote",
+    "Patient counselling points"
+   ]
+  },
+  {
+   "path": "docs/medicines/monographs/mesalazine.md",
+   "title": "Mesalazine (mesalamine)",
+   "topics": [
+    "Mesalazine/mesalamine (Lialda, Asacol, Pentasa)"
+   ],
+   "folder": "medicines/monographs",
+   "region": "global (US and UK labelling differ where stated)",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "FDA Lialda labeling (DailyMed; accessed December 2026)",
+    "NICE NG130 Ulcerative colitis (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/mesalazine.md",
+   "sections": [
+    "Dosing (Lialda, US label)",
+    "Contraindications",
+    "Warnings",
+    "Major interactions",
+    "Adverse effects",
+    "Pregnancy / lactation",
+    "Monitoring",
     "Patient counselling points"
    ]
   },

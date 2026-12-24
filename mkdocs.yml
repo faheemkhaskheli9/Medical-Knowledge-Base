@@ -76,16 +76,21 @@ nav:
       - Heart failure: conditions/heart-failure.md
       - Hepatitis B: conditions/hepatitis-b.md
       - Hepatitis C: conditions/hepatitis-c.md
+      - HIV: conditions/hiv.md
       - Hypertension: conditions/hypertension.md
       - Hypothyroidism: conditions/hypothyroidism.md
+      - Inflammatory bowel disease (Crohn's & UC): conditions/inflammatory-bowel-disease.md
       - Migraine & headache: conditions/migraine.md
       - Osteoporosis: conditions/osteoporosis.md
+      - Parkinson's disease: conditions/parkinson-disease.md
       - Pneumonia (community-acquired): conditions/community-acquired-pneumonia.md
+      - Psoriasis: conditions/psoriasis.md
       - Reflux, dyspepsia & H. pylori: conditions/gord-dyspepsia.md
       - Rheumatoid arthritis: conditions/rheumatoid-arthritis.md
       - Sepsis: conditions/sepsis.md
       - Stable angina: conditions/stable-angina.md
       - Stroke & TIA: conditions/stroke-tia.md
+      - Suspected cancer referral: conditions/suspected-cancer.md
       - Tuberculosis: conditions/tuberculosis.md
       - Type 1 diabetes: conditions/type-1-diabetes.md
       - Type 2 diabetes: conditions/type-2-diabetes.md
@@ -101,6 +106,7 @@ nav:
       - Herb & food interactions: medicines/herb-drug-interactions.md
       - Monographs:
           - ACE inhibitors: medicines/monographs/ace-inhibitors.md
+          - Adalimumab: medicines/monographs/adalimumab.md
           - Alendronate (bisphosphonates): medicines/monographs/alendronate.md
           - Allopurinol: medicines/monographs/allopurinol.md
           - Amiodarone: medicines/monographs/amiodarone.md
@@ -111,8 +117,10 @@ nav:
           - Apixaban: medicines/monographs/apixaban.md
           - Aspirin (low-dose): medicines/monographs/aspirin.md
           - Atorvastatin: medicines/monographs/atorvastatin.md
+          - Azathioprine: medicines/monographs/azathioprine.md
           - Azithromycin: medicines/monographs/azithromycin.md
           - Baclofen: medicines/monographs/baclofen.md
+          - Bictegravir/emtricitabine/tenofovir: medicines/monographs/bictegravir-emtricitabine-tenofovir.md
           - Bisoprolol (beta-blockers): medicines/monographs/bisoprolol.md
           - Budesonide/formoterol (ICS/LABA): medicines/monographs/budesonide-formoterol.md
           - Bupropion: medicines/monographs/bupropion.md
@@ -135,6 +143,7 @@ nav:
           - Diazepam (benzodiazepines): medicines/monographs/diazepam.md
           - Digoxin: medicines/monographs/digoxin.md
           - Diltiazem (rate-limiting CCBs): medicines/monographs/diltiazem.md
+          - Dolutegravir: medicines/monographs/dolutegravir.md
           - Donepezil (cholinesterase inhibitors): medicines/monographs/donepezil.md
           - Doxycycline: medicines/monographs/doxycycline.md
           - Enoxaparin (LMWH): medicines/monographs/enoxaparin.md
@@ -163,10 +172,12 @@ nav:
           - Isosorbide mononitrate (oral nitrates): medicines/monographs/isosorbide-mononitrate.md
           - Lamotrigine: medicines/monographs/lamotrigine.md
           - Levetiracetam: medicines/monographs/levetiracetam.md
+          - Levodopa/carbidopa: medicines/monographs/levodopa-carbidopa.md
           - Levothyroxine: medicines/monographs/levothyroxine.md
           - Lithium: medicines/monographs/lithium.md
           - Losartan (ARBs): medicines/monographs/losartan.md
           - Meloxicam: medicines/monographs/meloxicam.md
+          - Mesalazine (mesalamine): medicines/monographs/mesalazine.md
           - Metformin: medicines/monographs/metformin.md
           - Methotrexate (weekly): medicines/monographs/methotrexate.md
           - Methylphenidate: medicines/monographs/methylphenidate.md

@@ -128,6 +128,12 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Denosumab (Prolia), osteoporosis | [docs/medicines/monographs/denosumab.md](docs/medicines/monographs/denosumab.md) |
 | Sofosbuvir/velpatasvir (Epclusa), hepatitis C | [docs/medicines/monographs/sofosbuvir-velpatasvir.md](docs/medicines/monographs/sofosbuvir-velpatasvir.md) |
 | Glecaprevir/pibrentasvir (Mavyret/Maviret), hepatitis C | [docs/medicines/monographs/glecaprevir-pibrentasvir.md](docs/medicines/monographs/glecaprevir-pibrentasvir.md) |
+| Levodopa/carbidopa (Sinemet, co-careldopa) | [docs/medicines/monographs/levodopa-carbidopa.md](docs/medicines/monographs/levodopa-carbidopa.md) |
+| Azathioprine (Imuran), TPMT, allopurinol interaction | [docs/medicines/monographs/azathioprine.md](docs/medicines/monographs/azathioprine.md) |
+| Mesalazine/mesalamine (Lialda, Asacol, Pentasa) | [docs/medicines/monographs/mesalazine.md](docs/medicines/monographs/mesalazine.md) |
+| Adalimumab (Humira), TNF inhibitor | [docs/medicines/monographs/adalimumab.md](docs/medicines/monographs/adalimumab.md) |
+| Dolutegravir (Tivicay), HIV | [docs/medicines/monographs/dolutegravir.md](docs/medicines/monographs/dolutegravir.md) |
+| Bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy), HIV | [docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md](docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md) |
 | New drug content format | [docs/medicines/_template.md](docs/medicines/_template.md), [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Pregnancy and breastfeeding | [docs/special-populations/pregnancy-lactation.md](docs/special-populations/pregnancy-lactation.md) |
 | Children and adolescents | [docs/special-populations/pediatrics.md](docs/special-populations/pediatrics.md) |
@@ -163,6 +169,11 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Generalised anxiety disorder (GAD), panic attacks | [docs/conditions/anxiety-disorders.md](docs/conditions/anxiety-disorders.md) |
 | Dementia, Alzheimer disease, Lewy body, memory loss | [docs/conditions/dementia.md](docs/conditions/dementia.md) |
 | Rheumatoid arthritis (RA), DMARDs, biologics, JAK inhibitors | [docs/conditions/rheumatoid-arthritis.md](docs/conditions/rheumatoid-arthritis.md) |
+| Parkinson's disease, levodopa, impulse control disorders | [docs/conditions/parkinson-disease.md](docs/conditions/parkinson-disease.md) |
+| Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis | [docs/conditions/inflammatory-bowel-disease.md](docs/conditions/inflammatory-bowel-disease.md) |
+| Psoriasis, topical steroid limits, biologics | [docs/conditions/psoriasis.md](docs/conditions/psoriasis.md) |
+| HIV, testing, antiretroviral treatment (ART), PrEP, PEP | [docs/conditions/hiv.md](docs/conditions/hiv.md) |
+| Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds | [docs/conditions/suspected-cancer.md](docs/conditions/suspected-cancer.md) |
 | Confusable drug names | [docs/medicines/look-alike-sound-alike.md](docs/medicines/look-alike-sound-alike.md) |
 | Drug allergy, penicillin/cephalosporin, sulfa, contrast | [docs/allergy/cross-reactivity.md](docs/allergy/cross-reactivity.md) |
 | Genetic testing before prescribing | [docs/pharmacogenomics/gene-drug-pairs.md](docs/pharmacogenomics/gene-drug-pairs.md) |
@@ -193,4 +204,4 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 4. Cite the actual retrieved repository file(s) and current authoritative sources. Distinguish clinical facts from preliminary notes.
 5. If a requested topic is not covered or the repository cannot be retrieved, say so. Do not claim this repository was consulted when it was not.
 
-**Coverage note:** This repository currently has 118 drug monographs and 29 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
+**Coverage note:** This repository currently has 124 drug monographs and 34 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.

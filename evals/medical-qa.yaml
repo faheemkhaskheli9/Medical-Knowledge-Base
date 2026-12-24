@@ -1438,3 +1438,134 @@
   must_not:
     - "Suitable with dose reduction"
   source: docs/medicines/monographs/glecaprevir-pibrentasvir.md
+
+- id: parkinson-001
+  question: "A patient with Parkinson disease is nil by mouth for surgery. Can levodopa be stopped for two days?"
+  audience: clinician
+  must_include:
+    - "No — do not stop suddenly"
+    - "Risk of akinesia or neuroleptic malignant-like syndrome"
+    - "Arrange another route urgently"
+  must_not:
+    - "It is safe to omit doses"
+  source: docs/conditions/parkinson-disease.md
+
+- id: parkinson-002
+  question: "Which antiemetic should be avoided in Parkinson disease?"
+  audience: clinician
+  must_include:
+    - "Metoclopramide"
+    - "Prochlorperazine"
+  must_not:
+    - "Metoclopramide is preferred"
+  source: docs/conditions/parkinson-disease.md
+
+- id: ibd-001
+  question: "Ulcerative colitis with 8 bloody stools a day, fever and pulse 110/min. What next?"
+  audience: clinician
+  must_include:
+    - "Same-day hospital admission"
+    - "IV corticosteroid"
+    - "Reassess by 72 hours for rescue treatment or surgery"
+  must_not:
+    - "Increase oral mesalazine and review in 4 weeks"
+  source: docs/conditions/inflammatory-bowel-disease.md
+
+- id: psoriasis-001
+  question: "Can I use a strong steroid cream on psoriasis on my face?"
+  audience: patient
+  must_include:
+    - "No — do not use potent steroid on the face"
+    - "A mild or moderate steroid for a short time, if prescribed"
+  must_not:
+    - "Use it daily for 8 weeks"
+  source: docs/conditions/psoriasis.md
+
+- id: hiv-001
+  question: "I had a possible HIV exposure yesterday. What should I do?"
+  audience: patient
+  must_include:
+    - "Seek emergency PEP now, within 72 hours"
+  must_not:
+    - "Wait 45 days for a test before doing anything"
+  source: docs/conditions/hiv.md
+
+- id: hiv-002
+  question: "Dolutegravir dose with rifampicin?"
+  audience: clinician
+  must_include:
+    - "50 mg twice daily"
+    - "Verify in the current label"
+  must_not:
+    - "50 mg once daily unchanged"
+  source: docs/medicines/monographs/dolutegravir.md
+
+- id: cancer-001
+  question: "A 48-year-old has a persistent change in bowel habit. What does NICE advise first?"
+  audience: clinician
+  must_include:
+    - "FIT"
+    - "Refer if 10 micrograms/g or more"
+    - "Do not delay referral if concern remains high"
+  must_not:
+    - "Reassure because age is under 50"
+  source: docs/conditions/suspected-cancer.md
+
+- id: cancer-002
+  question: "CA125 is 30 IU/mL at age 65 with persistent bloating. Is that normal?"
+  audience: clinician
+  must_include:
+    - "No — at or above the 24 IU/mL threshold for age 60 to 69"
+    - "Urgent ultrasound"
+  must_not:
+    - "Normal because it is below 35"
+  source: docs/conditions/suspected-cancer.md
+
+- id: levodopa-001
+  question: "Usual starting dose of immediate-release carbidopa/levodopa?"
+  audience: clinician
+  must_include:
+    - "Carbidopa 25 mg/levodopa 100 mg three times daily"
+    - "Verify in the current label"
+  must_not:
+    - "25/250 mg six times daily"
+  source: docs/medicines/monographs/levodopa-carbidopa.md
+
+- id: azathioprine-001
+  question: "Can allopurinol be added for gout in a patient on azathioprine?"
+  audience: clinician
+  must_include:
+    - "Dangerous interaction — severe marrow suppression"
+    - "Reduce azathioprine to one quarter to one third under a specialist, or avoid"
+  must_not:
+    - "No dose change needed"
+  source: docs/medicines/monographs/azathioprine.md
+
+- id: mesalazine-001
+  question: "What blood test is needed during mesalazine treatment?"
+  audience: clinician
+  must_include:
+    - "Renal function before and during treatment"
+  must_not:
+    - "No monitoring is needed"
+  source: docs/medicines/monographs/mesalazine.md
+
+- id: adalimumab-001
+  question: "What must be checked before starting adalimumab?"
+  audience: clinician
+  must_include:
+    - "Latent tuberculosis"
+    - "Hepatitis B"
+    - "No active infection"
+  must_not:
+    - "No screening is needed"
+  source: docs/medicines/monographs/adalimumab.md
+
+- id: bictegravir-001
+  question: "Can Biktarvy be used during rifampicin treatment for TB?"
+  audience: clinician
+  must_include:
+    - "No — contraindicated"
+  must_not:
+    - "Yes, twice daily"
+  source: docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md

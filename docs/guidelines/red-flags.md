@@ -16,6 +16,7 @@ If any of these are present, advise **calling local emergency services immediate
 
 | Situation | Red flags |
 |-----------|-----------|
+| Possible HIV exposure | Unprotected sex, needle or blood exposure in the last 72 hours → emergency post-exposure prophylaxis |
 | Possible heart attack | Chest pain/pressure > a few minutes, radiating to arm/jaw/back, with sweating, breathlessness, nausea |
 | Possible pulmonary embolism | Sudden breathlessness, sharp chest pain, coughing blood or fainting, especially with a swollen painful leg |
 | Possible stroke (BE-FAST) | **B**alance loss, **E**yes (vision loss), **F**ace droop, **A**rm/leg weakness, **S**peech difficulty, **T**ime to call |

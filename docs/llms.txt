@@ -47,14 +47,19 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Heart Failure (chronic)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/heart-failure.md): Heart failure, HFrEF, HFpEF, NT-proBNP
 - [Hepatitis B (chronic)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-b.md): Hepatitis B (HBV), HBsAg, antiviral eligibility, reactivation
 - [Hepatitis C](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-c.md): Hepatitis C (HCV), direct-acting antivirals, cure
+- [HIV](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hiv.md): HIV, testing, antiretroviral treatment (ART), PrEP, PEP
 - [Hypertension (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypertension.md): Hypertension
 - [Hypothyroidism (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md): Hypothyroidism, underactive thyroid, TSH
+- [Inflammatory Bowel Disease (Crohn's disease and ulcerative colitis)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/inflammatory-bowel-disease.md): Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis
 - [Migraine and Other Headaches](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/migraine.md): Migraine, headache types, cluster, medication-overuse headache
 - [Osteoporosis and Fragility Fracture](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoporosis.md): Osteoporosis, fragility fracture, FRAX, DXA
+- [Parkinson's Disease](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/parkinson-disease.md): Parkinson's disease, levodopa, impulse control disorders
+- [Psoriasis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/psoriasis.md): Psoriasis, topical steroid limits, biologics
 - [Rheumatoid Arthritis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/rheumatoid-arthritis.md): Rheumatoid arthritis (RA), DMARDs, biologics, JAK inhibitors
 - [Sepsis (age 16 and over)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sepsis.md): Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing
 - [Stable Angina (chronic coronary disease)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stable-angina.md): Stable angina, exertional chest pain, coronary heart disease
 - [Stroke and Transient Ischaemic Attack (TIA)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stroke-tia.md): Stroke, TIA, mini-stroke, thrombolysis, thrombectomy
+- [Suspected Cancer: warning symptoms and referral](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/suspected-cancer.md): Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds
 - [Tuberculosis (TB)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/tuberculosis.md): Tuberculosis (TB), latent TB, drug-resistant TB, 2HRZE/4HR
 - [Type 1 Diabetes (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-1-diabetes.md): Type 1 diabetes, DKA, sick-day rules, CGM, insulin regimen
 - [Type 2 Diabetes (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/type-2-diabetes.md): Type 2 diabetes, hypoglycemia, sick-day rules
@@ -94,6 +99,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 ## Medicines: monographs
 
 - [ACE Inhibitors (lisinopril, ramipril, enalapril)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ace-inhibitors.md): Lisinopril, ramipril, enalapril (ACE inhibitors)
+- [Adalimumab](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/adalimumab.md): Adalimumab (Humira), TNF inhibitor
 - [Alendronate (bisphosphonates)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/alendronate.md): Alendronate, bisphosphonates, administration, osteonecrosis of the jaw
 - [Allopurinol](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/allopurinol.md): Allopurinol, gout urate-lowering, HLA-B*58:01
 - [Amiodarone](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/amiodarone.md): Amiodarone, pulmonary/thyroid/liver toxicity, warfarin and digoxin interactions
@@ -104,8 +110,10 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Apixaban](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/apixaban.md): Apixaban, DOACs
 - [Aspirin (low-dose antiplatelet)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/aspirin.md): Aspirin (low-dose), antiplatelet, primary prevention
 - [Atorvastatin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/atorvastatin.md): Atorvastatin, statins
+- [Azathioprine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azathioprine.md): Azathioprine (Imuran), TPMT, allopurinol interaction
 - [Azithromycin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azithromycin.md): Azithromycin, macrolides
 - [Baclofen](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/baclofen.md): Baclofen, spasticity, withdrawal, intrathecal pump, toxicity in renal impairment
+- [Bictegravir/emtricitabine/tenofovir alafenamide](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md): Bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy), HIV
 - [Bisoprolol (beta-blockers)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bisoprolol.md): Bisoprolol, metoprolol, beta-blockers
 - [Budesonide/formoterol (ICS/LABA inhaler)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/budesonide-formoterol.md): Budesonide/formoterol (Symbicort), ICS/LABA inhaler, MART and AIR
 - [Bupropion](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/bupropion.md): Bupropion, smoking cessation, seizure risk, maximum dose, CYP2D6 interactions
@@ -128,6 +136,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Diazepam (benzodiazepines)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/diazepam.md): Diazepam, benzodiazepines, opioid co-prescribing, withdrawal
 - [Digoxin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/digoxin.md): Digoxin, levels and toxicity
 - [Diltiazem (rate-limiting calcium-channel blockers)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/diltiazem.md): Diltiazem, verapamil (rate-limiting calcium-channel blockers), AV block, simvastatin dose limit
+- [Dolutegravir](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/dolutegravir.md): Dolutegravir (Tivicay), HIV
 - [Donepezil](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/donepezil.md): Donepezil, cholinesterase inhibitors, dementia, bradycardia
 - [Doxycycline](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/doxycycline.md): Doxycycline, tetracyclines
 - [Enoxaparin (low molecular weight heparins)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/enoxaparin.md): Enoxaparin, dalteparin (LMWH), renal dosing, protamine
@@ -156,10 +165,12 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Isosorbide mononitrate (oral nitrates)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/isosorbide-mononitrate.md): Isosorbide mononitrate, oral nitrates, angina, nitrate-free interval, PDE5 inhibitor and riociguat contraindication
 - [Lamotrigine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lamotrigine.md): Lamotrigine, titration, rash
 - [Levetiracetam](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levetiracetam.md): Levetiracetam
+- [Levodopa with carbidopa (co-careldopa) or benserazide](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levodopa-carbidopa.md): Levodopa/carbidopa (Sinemet, co-careldopa)
 - [Levothyroxine](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levothyroxine.md): Levothyroxine
 - [Lithium](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lithium.md): Lithium
 - [Losartan (ARBs)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/losartan.md): Losartan, valsartan, candesartan (ARBs)
 - [Meloxicam](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/meloxicam.md): Meloxicam, NSAID boxed warnings, 15 mg daily maximum, CABG contraindication, pregnancy after 20 weeks
+- [Mesalazine (mesalamine)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/mesalazine.md): Mesalazine/mesalamine (Lialda, Asacol, Pentasa)
 - [Metformin](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/metformin.md): Metformin
 - [Methotrexate (low-dose, non-oncology)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/methotrexate.md): Methotrexate (weekly dosing), DMARD monitoring
 - [Methylphenidate](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/methylphenidate.md): Methylphenidate, ADHD stimulants, abuse and misuse, MAOI contraindication, cardiac risk, growth

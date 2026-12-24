@@ -24,7 +24,7 @@ region: global (UK NICE pathway shown; US/European differences noted)
 
 ## Red flags / when to refer
 - **Vomiting blood, black stools, or collapse → emergency care, same day.**
-- **Difficulty swallowing (any age) → urgent cancer referral (NICE NG12).**
+- **Difficulty swallowing (any age) → urgent [cancer referral](suspected-cancer.md) (NICE NG12).**
 - Age ≥ 55 with weight loss plus reflux, dyspepsia or upper abdominal pain → urgent cancer referral.
 - Persistent vomiting, iron-deficiency anaemia, abdominal mass → urgent assessment.
 

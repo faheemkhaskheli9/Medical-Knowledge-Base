@@ -13,6 +13,11 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Ovarian cancer referral, UK | NICE NG12 replaced the single CA125 cut-off with age-based thresholds; do not rely on CA125 alone at age ≤ 39 | NICE NG12 (2026 update) |
+| 2026 | HIV first-line, US | Dolutegravir/lamivudine recommended regardless of baseline viral load | DHHS, September 2026 (published summaries) |
+| 2026 | HIV treatment, WHO | Dolutegravir-based treatment confirmed as preferred for initial and later regimens | WHO, January 2026 (published summary) |
+| 2025 | HIV prevention | Twice-yearly injectable lenacapavir added as a PrEP option | WHO, July 2025 (published summary) |
+| 2026 | Levodopa/carbidopa, US label | Carries a warning on vitamin B6 deficiency with seizures; check B6 before and during treatment (year is when checked) | FDA Sinemet labeling |
 | 2026 | Insulin detemir, UK | Levemir FlexPen and Penfill discontinued from end of December 2026; do not start, switch current users; NICE withdrew its basal insulin choice recommendations | NICE NG17 |
 | 2026 | Pulmonary embolism, US | First AHA/ACC guideline: categories A–E replace massive/submassive; LMWH over unfractionated heparin; DOAC over warfarin | AHA/ACC, February 2026 |
 | 2026 | Alzheimer disease, UK | NICE to reconsider lecanemab and donanemab after appeals upheld | NICE, March 2026 |
