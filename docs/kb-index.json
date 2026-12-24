@@ -253,14 +253,16 @@
    "path": "docs/conditions/atopic-eczema.md",
    "title": "Atopic Eczema (Atopic Dermatitis)",
    "topics": [
-    "Atopic eczema (atopic dermatitis), emollients, topical steroids in children"
+    "Atopic eczema (atopic dermatitis), emollients, topical steroids, adult systemic treatment, dupilumab, JAK inhibitors"
    ],
    "folder": "conditions",
-   "region": "UK (NICE, children under 12); adult treatment and US guidance were not checked",
+   "region": "UK (NICE) with US label doses; US and European eczema guidelines were not checked",
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
-    "NICE CG57 Atopic eczema in under 12s (last updated 22 September 2025; accessed December 2026)"
+    "NICE CG57 Atopic eczema in under 12s (last updated 22 September 2025; accessed December 2026)",
+    "NICE TA81, TA82, TA534, TA681, TA814 and TA986 recommendations (accessed December 2026)",
+    "FDA tacrolimus ointment (April 2026), Dupixent (April 2026) and Rinvoq (November 2026) labeling (openFDA; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atopic-eczema.md",
    "sections": [
@@ -268,6 +270,7 @@
     "Diagnosis (child)",
     "Red flags / when to refer",
     "Management (NICE CG57, under 12)",
+    "Adults and young people",
     "Food allergy",
     "Patient information"
    ]

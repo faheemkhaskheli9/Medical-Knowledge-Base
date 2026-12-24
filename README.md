@@ -48,7 +48,7 @@ No packages or API keys are needed. Agents should read [`AGENTS.md`](AGENTS.md) 
 ## Roadmap — what else to include
 
 - [x] **Diseases/conditions** — one file per condition: definition, diagnostic criteria, first-line treatment, red flags, guideline source. 41 done — see `docs/conditions/`.
-- [ ] **More conditions** — e.g. adult eczema and treatment of individual cancers.
+- [ ] **More conditions** — e.g. treatment of individual cancers.
 - [ ] **Clinician review** — sign-off for every page marked `pending clinical review`.
 - [ ] **More monographs** — continue with the top 200 prescribed drugs (gaps include other antiretrovirals and biologics, JAK inhibitors, dopamine agonists, cancer medicines).
 - [x] **Antimicrobial stewardship** — empiric therapy by infection site, local resistance caveats.

@@ -1932,3 +1932,14 @@
   must_not:
     - Says no change is needed
   source: docs/medicines/monographs/antipsychotics.md
+
+- id: eczema-adult-jak-001
+  question: "What should be checked before an adult with severe eczema starts upadacitinib?"
+  audience: clinician
+  must_include:
+    - Test for latent tuberculosis
+    - Boxed warning for serious infection, cancer, major cardiovascular events and thrombosis (US label)
+    - NICE requires failure or unsuitability of at least 1 systemic immunosuppressant
+  must_not:
+    - Combine with a biologic
+  source: docs/conditions/atopic-eczema.md

@@ -174,7 +174,7 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Psoriasis, topical steroid limits, biologics | [docs/conditions/psoriasis.md](docs/conditions/psoriasis.md) |
 | Bipolar disorder, mania, hypomania, lithium, valproate restrictions | [docs/conditions/bipolar-disorder.md](docs/conditions/bipolar-disorder.md) |
 | Schizophrenia, psychosis, first episode, clozapine, antipsychotic monitoring | [docs/conditions/schizophrenia-psychosis.md](docs/conditions/schizophrenia-psychosis.md) |
-| Atopic eczema (atopic dermatitis), emollients, topical steroids in children | [docs/conditions/atopic-eczema.md](docs/conditions/atopic-eczema.md) |
+| Atopic eczema (atopic dermatitis), emollients, topical steroids, adult systemic treatment, dupilumab, JAK inhibitors | [docs/conditions/atopic-eczema.md](docs/conditions/atopic-eczema.md) |
 | Endometriosis, period pain, pelvic pain | [docs/conditions/endometriosis.md](docs/conditions/endometriosis.md) |
 | Malaria, fever after travel, artesunate, artemether-lumefantrine, G6PD, prophylaxis | [docs/conditions/malaria.md](docs/conditions/malaria.md) |
 | Typhoid, paratyphoid, enteric fever, XDR typhoid, Widal, blood culture, azithromycin, typhoid vaccine | [docs/conditions/typhoid.md](docs/conditions/typhoid.md) |
