@@ -6,7 +6,7 @@ sources:
   - AHA/ASA stroke guidance (BE-FAST)
   - Surviving Sepsis Campaign 2026
   - NICE NG143 Fever in under 5s
-  - CDC malaria and dengue clinical guidance (search summaries, December 2026)
+  - CDC malaria and dengue clinical guidance (accessed December 2026)
   - WAO anaphylaxis guidance 2020
 region: global
 ---
