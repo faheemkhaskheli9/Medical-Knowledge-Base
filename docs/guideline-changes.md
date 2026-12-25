@@ -1,6 +1,6 @@
 ---
 title: Guideline Change Log
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-25
 reviewed_by: not applicable
 sources:
   - Listed per entry
@@ -13,6 +13,17 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | EU AI Act dates | "AI Omnibus" in force 27 July 2026: high-risk duties move to 2 December 2027 (stand-alone systems) and 2 August 2028 (AI in products such as medical devices) | Regulation (EU) 2026/1744; European Commission |
+| 2026 | FDA clinical decision support | Final guidance reissued 29 January 2026; allows a single recommendation, under enforcement discretion, when only one is clinically appropriate | FDA |
+| 2026 | GLP-1 receptor agonists, US | Class labelling changes for a rare, serious eye condition | FDA, 9 November 2026 |
+| 2026 | Ferric carboxymaltose (Injectafer), US | Boxed warning for low blood phosphate | FDA, 1 September 2026 |
+| 2026 | Polycystic ovary syndrome | Renamed by international consensus: polyendocrine metabolic ovarian syndrome (PMOS); search both terms | Endocrine Society, May 2026 |
+| 2026 | COVID-19 treatment, UK | Sotrovimab recommendation removed | NICE NG191 (2026 update) |
+| 2025 | Obesity, WHO | First guideline on GLP-1 medicines in adults (conditional recommendation, with behavioural support) | WHO, 1 December 2025 |
+| 2025 | Meningitis, WHO | First global guideline on diagnosis, treatment and care | WHO, April 2025 |
+| 2024 | Voxelotor (Oxbryta) | Withdrawn worldwide by the manufacturer; do not start | FDA and EMA, September 2024 |
+| 2024 | Adrenal insufficiency, UK | NICE NG243: emergency hydrocortisone, sick-day rules, morning cortisol thresholds | NICE NG243, August 2024 |
+| 2024 | Anaemia, WHO | Updated haemoglobin cut-offs by age, sex and pregnancy | WHO, 2024 |
 | 2026 | Ovarian cancer referral, UK | NICE NG12 replaced the single CA125 cut-off with age-based thresholds; do not rely on CA125 alone at age ≤ 39 | NICE NG12 (2026 update) |
 | 2026 | HIV first-line, US | Dolutegravir/lamivudine recommended regardless of baseline viral load | DHHS, September 2026 (published summaries) |
 | 2026 | HIV treatment, WHO | Dolutegravir-based treatment confirmed as preferred for initial and later regimens | WHO, January 2026 (published summary) |

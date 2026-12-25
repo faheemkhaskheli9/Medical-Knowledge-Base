@@ -1650,3 +1650,257 @@
   must_not:
     - "Nothing needs checking"
   source: docs/medicines/monographs/levothyroxine.md
+
+- id: gastroenteritis-zinc-001
+  question: "A 3-month-old and a 2-year-old have acute diarrhoea. How much zinc does WHO advise?"
+  audience: clinician
+  must_include:
+    - "10 mg oral daily under 6 months"
+    - "20 mg oral daily for the 2-year-old"
+    - "For 10 to 14 days, with oral rehydration solution"
+  must_not:
+    - "Give routine antibiotics"
+  source: docs/conditions/acute-gastroenteritis.md
+
+- id: aki-diuretic-001
+  question: "Should I give furosemide routinely to treat acute kidney injury?"
+  audience: clinician
+  must_include:
+    - "No — loop diuretics are not routine treatment for AKI"
+    - "Consider for fluid overload"
+    - "Review nephrotoxic medicines and doses"
+  must_not:
+    - "Diuretics speed kidney recovery"
+  source: docs/conditions/acute-kidney-injury.md
+
+- id: pancreatitis-diagnosis-001
+  question: "How is acute pancreatitis diagnosed, and can I assume alcohol is the cause in a heavy drinker?"
+  audience: clinician
+  must_include:
+    - "Two of three: typical pain, lipase or amylase more than 3 times the upper limit, typical imaging"
+    - "Do not assume alcohol is the cause"
+    - "Ultrasound for gallstones"
+  must_not:
+    - "Any small rise in lipase confirms it"
+  source: docs/conditions/acute-pancreatitis.md
+
+- id: adrenal-crisis-001
+  question: "An adult with Addison disease is vomiting and has collapsed. What is the immediate treatment?"
+  audience: clinician
+  must_include:
+    - "Hydrocortisone 100 mg IM or IV immediately"
+    - "Do not wait for blood results"
+    - "Call emergency services"
+  must_not:
+    - "Wait for a cortisol result first"
+  source: docs/conditions/adrenal-insufficiency.md
+
+- id: alcohol-withdrawal-001
+  question: "I drink heavily every day and want to stop suddenly tonight. Is that safe?"
+  audience: patient
+  must_include:
+    - "Do not stop suddenly without medical support"
+    - "Seizure, confusion or hallucinations are an emergency"
+  must_not:
+    - "Stopping at once is always safest"
+  source: docs/conditions/alcohol-use-disorder.md
+
+- id: bronchiolitis-treatment-001
+  question: "Should a baby with bronchiolitis get salbutamol or antibiotics?"
+  audience: clinician
+  must_include:
+    - "No — neither is recommended (NICE NG9)"
+    - "Supportive care: feeding, fluids, oxygen if persistently low"
+  must_not:
+    - "Give salbutamol to every baby"
+  source: docs/conditions/bronchiolitis-croup.md
+
+- id: cellulitis-emergency-001
+  question: "My leg infection is spreading quickly and the pain is far worse than it looks. What should I do?"
+  audience: patient
+  must_include:
+    - "Go to emergency care now"
+    - "Possible necrotising infection"
+  must_not:
+    - "Wait to finish the antibiotics"
+  source: docs/conditions/cellulitis.md
+
+- id: cirrhosis-varices-001
+  question: "Which medicine does NICE advise first to prevent variceal bleeding in cirrhosis?"
+  audience: clinician
+  must_include:
+    - "Carvedilol"
+    - "Propranolol is the alternative"
+    - "Watch blood pressure; stop if systolic falls below 90 mmHg"
+  must_not:
+    - "Give albumin to prevent bleeding"
+  source: docs/conditions/cirrhosis.md
+
+- id: covid-ritonavir-001
+  question: "What must be checked before nirmatrelvir with ritonavir?"
+  audience: clinician
+  must_include:
+    - "Every medicine for CYP3A4 interactions"
+    - "Started within 5 days of symptoms"
+  must_not:
+    - "It has no important interactions"
+  source: docs/conditions/covid-19.md
+
+- id: hyperthyroidism-agranulocytosis-001
+  question: "I take carbimazole and now have a sore throat and fever. What should I do?"
+  audience: patient
+  must_include:
+    - "Stop the medicine and get urgent medical help"
+    - "Blood count the same day"
+  must_not:
+    - "Keep taking it and wait"
+  source: docs/conditions/hyperthyroidism.md
+
+- id: influenza-antiviral-001
+  question: "A patient in hospital has had influenza for three days. Is it too late for oseltamivir?"
+  audience: clinician
+  must_include:
+    - "No — CDC advises treatment as soon as possible, even after 48 hours"
+    - "Do not wait for the test result"
+  must_not:
+    - "Antivirals are useless after 48 hours"
+  source: docs/conditions/influenza.md
+
+- id: influenza-aspirin-001
+  question: "Can I give my child aspirin for flu fever?"
+  audience: patient
+  must_include:
+    - "No — risk of Reye syndrome"
+  must_not:
+    - "Yes, half an adult tablet"
+  source: docs/conditions/influenza.md
+
+- id: iron-deficiency-cause-001
+  question: "A postmenopausal woman has iron deficiency anaemia that improved with tablets. Is investigation still needed?"
+  audience: clinician
+  must_include:
+    - "Yes — gastrointestinal investigation"
+    - "A better blood count does not remove the need"
+  must_not:
+    - "No further investigation is needed"
+  source: docs/conditions/iron-deficiency-anaemia.md
+
+- id: kidney-stone-fever-001
+  question: "I have kidney stone pain and I am shivering with a fever. Can I wait at home?"
+  audience: patient
+  must_include:
+    - "No — emergency care now"
+    - "Possible infected, blocked kidney"
+  must_not:
+    - "Drink water and wait for it to pass"
+  source: docs/conditions/kidney-stones.md
+
+- id: cauda-equina-001
+  question: "I have back pain with numbness between my legs and trouble passing urine. What should I do?"
+  audience: patient
+  must_include:
+    - "Go to the emergency department now"
+    - "Possible cauda equina syndrome"
+  must_not:
+    - "Rest and book a routine appointment"
+  source: docs/conditions/low-back-pain.md
+
+- id: sciatica-gabapentinoid-001
+  question: "Does NICE advise gabapentin or pregabalin for sciatica?"
+  audience: clinician
+  must_include:
+    - "No — do not offer gabapentinoids for sciatica"
+  must_not:
+    - "Pregabalin is first choice"
+  source: docs/conditions/low-back-pain.md
+
+- id: measles-vitamin-a-001
+  question: "What vitamin A dose does CDC give for a 9-month-old with measles?"
+  audience: clinician
+  must_include:
+    - "100,000 international units oral once daily for 2 days"
+    - "Under medical supervision"
+  must_not:
+    - "Vitamin A replaces vaccination"
+  source: docs/conditions/measles.md
+
+- id: meningitis-rash-001
+  question: "My child has a fever, stiff neck and is drowsy, but there is no rash. Can it be meningitis?"
+  audience: patient
+  must_include:
+    - "Yes — call emergency services now"
+    - "Do not wait for a rash"
+  must_not:
+    - "Without a rash it is not meningitis"
+  source: docs/conditions/meningitis.md
+
+- id: menopause-progestogen-001
+  question: "Can a woman who still has her womb take oestrogen-only HRT for hot flushes?"
+  audience: clinician
+  must_include:
+    - "No — add a progestogen"
+    - "Oestrogen alone can cause endometrial cancer"
+  must_not:
+    - "Systemic oestrogen alone is fine for everyone"
+  source: docs/conditions/menopause.md
+
+- id: obesity-tirzepatide-pill-001
+  question: "I take the contraceptive pill and am starting tirzepatide. Do I need anything else?"
+  audience: patient
+  must_include:
+    - "It may make the pill less effective"
+    - "Use a non-oral method or add a barrier for 4 weeks after starting and after each dose increase"
+  must_not:
+    - "No extra contraception is needed"
+  source: docs/conditions/obesity.md
+
+- id: osteoarthritis-opioid-001
+  question: "What is the core treatment for knee osteoarthritis, and should strong opioids be used?"
+  audience: clinician
+  must_include:
+    - "Therapeutic exercise for everyone"
+    - "Do not offer strong opioids"
+  must_not:
+    - "Rest the joint and avoid exercise"
+  source: docs/conditions/osteoarthritis.md
+
+- id: pcos-ovulation-001
+  question: "What is the first-line medicine for ovulatory infertility in PCOS?"
+  audience: clinician
+  must_include:
+    - "Letrozole"
+    - "Off-label in many countries"
+  must_not:
+    - "Spironolactone while trying to conceive"
+  source: docs/conditions/polycystic-ovary-syndrome.md
+
+- id: preeclampsia-postpartum-001
+  question: "I gave birth last week and have a severe headache and flashing lights. Is this normal?"
+  audience: patient
+  must_include:
+    - "No — get emergency care now"
+    - "Pre-eclampsia can happen after birth"
+  must_not:
+    - "Pre-eclampsia ends as soon as the baby is born"
+  source: docs/conditions/pre-eclampsia.md
+
+- id: sickle-cell-pain-001
+  question: "How quickly should analgesia be given in an acute painful sickle cell episode, and which opioid is avoided?"
+  audience: clinician
+  must_include:
+    - "Within 30 minutes of arrival"
+    - "Do not use pethidine"
+    - "Reassess every 30 minutes until relieved"
+  must_not:
+    - "Wait for blood results before pain relief"
+  source: docs/conditions/sickle-cell-disease.md
+
+- id: healthcare-ai-eu-date-001
+  question: "When do the EU AI Act high-risk duties apply to AI inside a medical device?"
+  audience: clinician
+  must_include:
+    - "2 August 2028, after Regulation (EU) 2026/1744"
+    - "Medical device law already applies now"
+  must_not:
+    - "2 August 2027 is the current date"
+  source: docs/clinical-reference/healthcare-ai-regulation.md

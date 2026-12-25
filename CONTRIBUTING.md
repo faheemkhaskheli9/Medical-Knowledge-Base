@@ -40,9 +40,13 @@ pip install -r requirements-docs.txt
 python tools/kb.py build      # regenerate docs/kb-index.json and docs/llms.txt after any docs or KB-INDEX change
 python tools/kb.py check      # front matter, KB-INDEX, nav, page counts, generated files
 python evals/check_evals.py   # evals YAML parses; case ids unique; every `source` file exists
+python evals/score_evals.py check evals/rubrics/pilot.json   # scoring rubric and its source pages
+python tools/claims.py check  # claim records (claims/README.md)
 python -m unittest discover -s evals -p 'test_*.py'
 python -m unittest discover -s tools -p 'test_*.py'
 mkdocs build --strict         # nav and internal links resolve
 ```
 
 When adding a drug or condition, also add a row to [`KB-INDEX.md`](KB-INDEX.md), an entry in the `mkdocs.yml` nav, and at least one case with a unique `id` in [`evals/medical-qa.yaml`](evals/medical-qa.yaml). Update the page counts in `KB-INDEX.md` and `README.md`. When a guideline changes, add a row to [`docs/guideline-changes.md`](docs/guideline-changes.md).
+
+If the rubric check says that a source page has changed, read the case against the new page, correct it if needed, then update its `page_last_reviewed` and the `dataset_sha256` in `evals/fixtures/`.

@@ -34,6 +34,13 @@ class SearchTests(unittest.TestCase):
             "UTI in pregnancy": "urinary-tract-infection.md", "suicidal": "crisis-support.md",
             "afib anticoagulation": "atrial-fibrillation.md", "mini-stroke": "stroke-tia.md",
             "CKD albuminuria": "chronic-kidney-disease.md", "NEWS2": "clinical-scores.md",
+            "flu antivirals": "influenza.md", "covid treatment": "covid-19.md",
+            "iron deficiency anemia": "iron-deficiency-anaemia.md", "PCOS": "polycystic-ovary-syndrome.md",
+            "Addison disease": "adrenal-insufficiency.md", "HRT": "menopause.md",
+            "thyrotoxicosis": "hyperthyroidism.md", "renal colic": "kidney-stones.md",
+            "alcohol withdrawal": "alcohol-use-disorder.md", "sciatica": "low-back-pain.md",
+            "preeclampsia": "pre-eclampsia.md", "AKI creatinine": "acute-kidney-injury.md",
+            "barking cough": "bronchiolitis-croup.md", "diarrhea": "acute-gastroenteritis.md",
         }.items():
             with self.subTest(query=query):
                 self.assertEqual(self.first(query), page)

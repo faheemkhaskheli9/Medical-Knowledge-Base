@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "claims": [
+    {
+      "id": "adrenal-crisis-hydrocortisone-adult",
+      "claim": "In suspected adrenal crisis, give adults hydrocortisone 100 mg IM or IV immediately.",
+      "population": "Adults with suspected adrenal crisis",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Emergency: call emergency services and do not wait for blood results.",
+        "Children need a different dose."
+      ],
+      "applicability": [
+        "Adults only"
+      ],
+      "source": {
+        "page": "docs/conditions/adrenal-insufficiency.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG243 Adrenal insufficiency, identification and management (28 August 2024) (nice.org.uk/guidance/ng243/chapter/recommendations)"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "aki-no-routine-loop-diuretic",
+      "claim": "Do not routinely give loop diuretics to treat acute kidney injury.",
+      "population": "People with acute kidney injury",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Loop diuretics may still be considered for fluid overload."
+      ],
+      "applicability": [
+        "Hospital care"
+      ],
+      "source": {
+        "page": "docs/conditions/acute-kidney-injury.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG148 Acute kidney injury — recommendations (nice.org.uk/guidance/ng148/chapter/Recommendations)"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "influenza-inpatient-antiviral-timing",
+      "claim": "Treat patients in hospital with influenza as soon as possible, even more than 48 hours after symptoms start.",
+      "population": "People in hospital with suspected or confirmed influenza",
+      "jurisdiction": [
+        "US"
+      ],
+      "warnings": [
+        "Do not wait for the test result."
+      ],
+      "applicability": [
+        "Hospital care"
+      ],
+      "source": {
+        "page": "docs/conditions/influenza.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "CDC Influenza antiviral medications, summary for clinicians (cdc.gov/flu/hcp/antivirals/summary-clinicians.html)"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "kidney-stones-adult-ct-timing",
+      "claim": "Offer adults with suspected renal colic low-dose non-contrast CT within 24 hours of presentation.",
+      "population": "Adults with suspected renal colic",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Use ultrasound instead of CT in pregnancy.",
+        "Fever with flank pain is an emergency."
+      ],
+      "applicability": [
+        "Not for pregnancy",
+        "Children: ultrasound first"
+      ],
+      "source": {
+        "page": "docs/conditions/kidney-stones.md",
+        "section": "Diagnosis (NICE NG118)",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG118 Renal and ureteric stones, assessment and management; NICE QS195"
+      },
+      "status": "pending",
+      "risk": "moderate",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "low-back-pain-no-paracetamol-alone",
+      "claim": "Do not offer paracetamol alone for low back pain.",
+      "population": "People aged 16 and over with low back pain",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Check for cauda equina red flags first."
+      ],
+      "applicability": [
+        "Age 16 and over"
+      ],
+      "source": {
+        "page": "docs/conditions/low-back-pain.md",
+        "section": "Management (NICE NG59)",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG59 Low back pain and sciatica in over 16s"
+      },
+      "status": "pending",
+      "risk": "moderate",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "measles-infectious-period",
+      "claim": "A person with measles is infectious from 4 days before to 4 days after the rash appears.",
+      "population": "People with measles",
+      "jurisdiction": [
+        "US"
+      ],
+      "warnings": [
+        "Phone ahead before attending a clinic."
+      ],
+      "applicability": [
+        "Isolation and exposure advice"
+      ],
+      "source": {
+        "page": "docs/conditions/measles.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "CDC Measles, clinical overview and post-exposure prophylaxis pages"
+      },
+      "status": "pending",
+      "risk": "moderate",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "meningitis-antibiotics-one-hour",
+      "claim": "In suspected bacterial meningitis, give IV antibiotics within 1 hour of arrival at hospital.",
+      "population": "People with suspected bacterial meningitis",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Do not delay antibiotics for lumbar puncture."
+      ],
+      "applicability": [
+        "Hospital care"
+      ],
+      "source": {
+        "page": "docs/conditions/meningitis.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG240 Meningitis (bacterial) and meningococcal disease (2024)"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "menopause-hrt-womb-progestogen",
+      "claim": "Give a progestogen with systemic oestrogen to people who have a womb.",
+      "population": "People with a womb who take systemic HRT",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Oestrogen alone can cause endometrial cancer."
+      ],
+      "applicability": [
+        "Systemic HRT, not vaginal oestrogen"
+      ],
+      "source": {
+        "page": "docs/conditions/menopause.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG23 Menopause, identification and management (updated 7 November 2024)"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "pre-eclampsia-first-line-antihypertensive",
+      "claim": "For hypertension in pregnancy, use labetalol first, then nifedipine, then methyldopa.",
+      "population": "Pregnant people with hypertension",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Avoid ACE inhibitors and ARBs in pregnancy.",
+        "Labetalol may be unsuitable in asthma."
+      ],
+      "applicability": [
+        "Pregnancy",
+        "Under maternity care"
+      ],
+      "source": {
+        "page": "docs/conditions/pre-eclampsia.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE NG133 Hypertension in pregnancy"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    },
+    {
+      "id": "sickle-cell-analgesia-30-minutes",
+      "claim": "Give analgesia within 30 minutes of arrival in an acute painful sickle cell episode.",
+      "population": "People with an acute painful sickle cell episode",
+      "jurisdiction": [
+        "UK"
+      ],
+      "warnings": [
+        "Do not use pethidine.",
+        "Look for acute chest syndrome and infection."
+      ],
+      "applicability": [
+        "Hospital care"
+      ],
+      "source": {
+        "page": "docs/conditions/sickle-cell-disease.md",
+        "section": "Management",
+        "page_last_reviewed": "2026-12-25",
+        "citation": "NICE CG143 Sickle cell disease, managing acute painful episodes in hospital; NICE QS58"
+      },
+      "status": "pending",
+      "risk": "high",
+      "evidence_certainty": "not-assessed",
+      "recommendation_strength": "not-assessed",
+      "review_due": null,
+      "attestation": null,
+      "reuse_rights": "Original paraphrase. Reuse rights of the cited source not assessed."
+    }
+  ]
+}

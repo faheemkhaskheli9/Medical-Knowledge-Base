@@ -173,6 +173,28 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis | [docs/conditions/inflammatory-bowel-disease.md](docs/conditions/inflammatory-bowel-disease.md) |
 | Psoriasis, topical steroid limits, biologics | [docs/conditions/psoriasis.md](docs/conditions/psoriasis.md) |
 | HIV, testing, antiretroviral treatment (ART), PrEP, PEP | [docs/conditions/hiv.md](docs/conditions/hiv.md) |
+| Diarrhoea, vomiting, food poisoning, dehydration, ORS, traveller's diarrhoea | [docs/conditions/acute-gastroenteritis.md](docs/conditions/acute-gastroenteritis.md) |
+| Acute kidney injury (AKI), KDIGO stage, sudden rise in creatinine, low urine output | [docs/conditions/acute-kidney-injury.md](docs/conditions/acute-kidney-injury.md) |
+| Acute pancreatitis, raised lipase, gallstone or alcohol pancreatitis | [docs/conditions/acute-pancreatitis.md](docs/conditions/acute-pancreatitis.md) |
+| Adrenal insufficiency, Addison disease, adrenal crisis, steroid sick-day rules | [docs/conditions/adrenal-insufficiency.md](docs/conditions/adrenal-insufficiency.md) |
+| Alcohol dependence, alcohol withdrawal, delirium tremens, Wernicke, relapse prevention | [docs/conditions/alcohol-use-disorder.md](docs/conditions/alcohol-use-disorder.md) |
+| Bronchiolitis, RSV, croup, barking cough, stridor in children | [docs/conditions/bronchiolitis-croup.md](docs/conditions/bronchiolitis-croup.md) |
+| Cellulitis, erysipelas, skin infection | [docs/conditions/cellulitis.md](docs/conditions/cellulitis.md) |
+| Cirrhosis, ascites, variceal bleeding, hepatic encephalopathy, liver failure | [docs/conditions/cirrhosis.md](docs/conditions/cirrhosis.md) |
+| COVID-19, coronavirus, SARS-CoV-2 antivirals | [docs/conditions/covid-19.md](docs/conditions/covid-19.md) |
+| Hyperthyroidism, overactive thyroid, Graves disease, thyroid storm | [docs/conditions/hyperthyroidism.md](docs/conditions/hyperthyroidism.md) |
+| Influenza, seasonal flu, antivirals, oseltamivir timing | [docs/conditions/influenza.md](docs/conditions/influenza.md) |
+| Iron deficiency anaemia, low haemoglobin, low ferritin | [docs/conditions/iron-deficiency-anaemia.md](docs/conditions/iron-deficiency-anaemia.md) |
+| Kidney stones, renal colic, ureteric stone, flank pain | [docs/conditions/kidney-stones.md](docs/conditions/kidney-stones.md) |
+| Low back pain, sciatica, cauda equina | [docs/conditions/low-back-pain.md](docs/conditions/low-back-pain.md) |
+| Measles, vitamin A, post-exposure MMR | [docs/conditions/measles.md](docs/conditions/measles.md) |
+| Meningitis, meningococcal disease, non-blanching rash | [docs/conditions/meningitis.md](docs/conditions/meningitis.md) |
+| Menopause, perimenopause, hot flushes, hormone replacement therapy (HRT) | [docs/conditions/menopause.md](docs/conditions/menopause.md) |
+| Obesity, overweight, weight management, BMI, weight-loss medicines | [docs/conditions/obesity.md](docs/conditions/obesity.md) |
+| Osteoarthritis, knee or hip pain, wear and tear | [docs/conditions/osteoarthritis.md](docs/conditions/osteoarthritis.md) |
+| Polycystic ovary syndrome (PCOS), PMOS, irregular periods, excess hair | [docs/conditions/polycystic-ovary-syndrome.md](docs/conditions/polycystic-ovary-syndrome.md) |
+| Pre-eclampsia, eclampsia, high blood pressure in pregnancy | [docs/conditions/pre-eclampsia.md](docs/conditions/pre-eclampsia.md) |
+| Sickle cell disease, vaso-occlusive crisis, hydroxyurea, splenic sequestration | [docs/conditions/sickle-cell-disease.md](docs/conditions/sickle-cell-disease.md) |
 | Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds | [docs/conditions/suspected-cancer.md](docs/conditions/suspected-cancer.md) |
 | Confusable drug names | [docs/medicines/look-alike-sound-alike.md](docs/medicines/look-alike-sound-alike.md) |
 | Drug allergy, penicillin/cephalosporin, sulfa, contrast | [docs/allergy/cross-reactivity.md](docs/allergy/cross-reactivity.md) |
@@ -189,6 +211,7 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 | Pakistan-specific context | [docs/regional/pakistan.md](docs/regional/pakistan.md) |
 | Recent guideline changes | [docs/guideline-changes.md](docs/guideline-changes.md) |
 | Sucralose, acesulfame K, non-sugar sweeteners, diet drinks | [docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md](docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md) |
+| Healthcare AI regulation, FDA clinical decision support, EU AI Act dates, PCCP | [docs/clinical-reference/healthcare-ai-regulation.md](docs/clinical-reference/healthcare-ai-regulation.md) |
 | Medical calculations | [docs/clinical-reference/formulas.md](docs/clinical-reference/formulas.md) |
 | Medication orders and unsafe shorthand | [docs/clinical-reference/unsafe-abbreviations.md](docs/clinical-reference/unsafe-abbreviations.md) |
 | Current drug labels, research and clinical trials | [docs/integrations/public-apis.md](docs/integrations/public-apis.md), [docs/integrations/mcp-servers.md](docs/integrations/mcp-servers.md) |
@@ -204,4 +227,4 @@ This is a routing index, not a clinical guideline. Read [AGENTS.md](AGENTS.md) f
 4. Cite the actual retrieved repository file(s) and current authoritative sources. Distinguish clinical facts from preliminary notes.
 5. If a requested topic is not covered or the repository cannot be retrieved, say so. Do not claim this repository was consulted when it was not.
 
-**Coverage note:** This repository currently has 124 drug monographs and 34 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
+**Coverage note:** This repository currently has 124 drug monographs and 56 condition pages; other pages are summaries. Pages marked `pending clinical review` have not been checked by a licensed clinician. Absence of a medication or disease is not evidence of safety or lack of guidance. Do not infer exhaustive coverage.
