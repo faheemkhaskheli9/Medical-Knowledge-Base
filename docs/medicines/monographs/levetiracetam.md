@@ -1,8 +1,9 @@
 ---
 title: Levetiracetam
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA levetiracetam tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Keppra labeling (DailyMed; accessed December 2026)
   - FDA levetiracetam labeling
   - NICE NG217 Epilepsies
@@ -16,6 +17,15 @@ region: global
 
 ## Dosing (adult, oral or IV)
 Start 500 mg twice daily; increase by 500 mg twice daily every 2 weeks as needed; max 1500 mg twice daily.
+
+### Children, focal-onset seizures (US label; each dose given twice daily, increased every 2 weeks)
+| Age | Start | Recommended |
+|-----|-------|-------------|
+| 1 to < 6 months | 7 mg/kg | 21 mg/kg |
+| 6 months to < 4 years | 10 mg/kg | 25 mg/kg |
+| 4 to < 16 years | 10 mg/kg | 30 mg/kg (max 3000 mg/day) |
+
+Use oral solution at 20 kg or less.
 
 ## Renal adjustment (renally cleared)
 | CrCl (mL/min) | Dose range |

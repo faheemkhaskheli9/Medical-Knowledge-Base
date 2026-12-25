@@ -1,8 +1,9 @@
 ---
 title: Metoclopramide
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Reglan (February 2026) labeling (openFDA; accessed December 2026)
   - FDA metoclopramide (Reglan) labeling (boxed warning, tardive dyskinesia)
   - EMA 2013 review of metoclopramide; MHRA Drug Safety Update August 2013 (dose and duration restrictions)
   - BNF / BNFc metoclopramide hydrochloride monograph
@@ -18,12 +19,19 @@ region: global (US and EU/UK limits differ)
 |---------|------|
 | EU / UK (nausea and vomiting, including postoperative, migraine-associated, radiotherapy/chemotherapy-induced) | 10 mg PO, IM or IV up to 3 times daily; **max 30 mg (or 0.5 mg/kg) in 24 hours; max 5 days** (EMA/MHRA 2013) |
 | EU / UK body weight under 60 kg | 0.1–0.15 mg/kg up to 3 times daily (EMA 2013) |
-| US — diabetic gastroparesis | 10 mg PO up to 4 times daily, 30 minutes before meals and at bedtime, for 2–8 weeks (FDA) |
-| US — symptomatic gastroesophageal reflux | 10–15 mg PO up to 4 times daily for 4–12 weeks (FDA) |
+| US — diabetic gastroparesis | 10 mg PO 4 times daily, 30 minutes before meals and at bedtime; max 40 mg/day. Shortest possible time; avoid more than 12 weeks (FDA, February 2026) |
+| US — symptomatic gastroesophageal reflux | 10–15 mg PO 4 times daily for 4–12 weeks; max 60 mg/day. Or a single dose of up to 20 mg before a trigger (FDA) |
 | IV administration | Slow bolus over at least 3 minutes (EMA/MHRA) |
 
 - **Do not use for longer than 12 weeks** (FDA boxed warning).
-- Lower doses in older adults, renal or hepatic impairment and CYP2D6 poor metabolisers — use the label or BNF.
+- US dose reductions (each dose 30 minutes before meals and at bedtime when 4 times daily):
+
+| Group (FDA) | Gastroparesis | Reflux |
+|---|---|---|
+| Older adults | Consider starting 5 mg 4 times daily | Consider starting 5 mg 4 times daily |
+| Child-Pugh B or C, CrCl under 60 mL/min, CYP2D6 poor metabolisers, or a strong CYP2D6 inhibitor | 5 mg 4 times daily, max 20 mg/day | 5 mg 4 times daily or 10 mg 3 times daily, max 30 mg/day |
+| End-stage renal disease, including dialysis | 5 mg twice daily, max 10 mg/day | 5 mg 4 times daily or 10 mg twice daily, max 20 mg/day |
+
 - Children: EU/UK — contraindicated under 1 year; ages 1–18 only second-line for delayed chemotherapy-induced or postoperative nausea and vomiting (EMA 2013). Use BNFc.
 
 ## Contraindications
@@ -43,7 +51,8 @@ region: global (US and EU/UK limits differ)
 |------|--------|
 | Levodopa, dopamine agonists | Mutual antagonism — contraindicated in EU/UK |
 | [Antipsychotics](antipsychotics.md) | Extrapyramidal effects, NMS |
-| Strong CYP2D6 inhibitors (fluoxetine, paroxetine, bupropion, quinidine) | Raised metoclopramide levels — lower dose (FDA) |
+| Strong CYP2D6 inhibitors (fluoxetine, paroxetine, bupropion, quinidine) | Raised metoclopramide levels — lower dose. In gastroparesis, avoid with bupropion, fluoxetine and paroxetine (FDA) |
+| MAO inhibitors | Hypertension — avoid (FDA) |
 | Serotonergic drugs (SSRIs, SNRIs, tramadol) | Serotonin syndrome |
 | Alcohol, sedatives, opioids | Additive sedation |
 

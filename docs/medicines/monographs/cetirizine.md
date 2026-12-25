@@ -1,8 +1,9 @@
 ---
 title: Cetirizine (non-sedating antihistamines)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA cetirizine 10 mg OTC (December 2026) labeling (openFDA; accessed December 2026)
   - FDA cetirizine OTC Drug Facts labeling; FDA Drug Safety Communication 2025 (pruritus after stopping long-term cetirizine or levocetirizine)
   - BNF / BNFc cetirizine hydrochloride monograph; UK SmPC (cetirizine 10 mg tablets)
   - FDA fexofenadine (Allegra) labeling

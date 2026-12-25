@@ -40,11 +40,13 @@ Repeat after 5 minutes if no improvement. US practice: 0.01 mg/kg IM, maximum 0.
 ## Warnings
 - **Concentration errors kill:** 1 mg/mL (1:1000) is for IM. IV use needs 0.1 mg/mL (1:10,000) or weaker, given by trained staff with monitoring.
 - Do not inject into buttocks, fingers, hands or feet. Accidental finger injection → emergency care.
+- Rare serious skin infection at the injection site: seek care for spreading redness, swelling, warmth or pain.
 - Antihistamines and steroids do **not** replace epinephrine.
 
 ## Major interactions
 - Non-selective beta-blockers ([propranolol](propranolol.md)): reduced response, severe hypertension; glucagon may be needed.
-- Tricyclics, MAO inhibitors, linezolid: exaggerated effects. Still give it in anaphylaxis.
+- [Digoxin](digoxin.md), diuretics, antiarrhythmics: watch for arrhythmia.
+- Tricyclics, MAO inhibitors, linezolid, levothyroxine: exaggerated effects. Still give it in anaphylaxis.
 
 ## Adverse effects
 Palpitations, tremor, anxiety, pallor, headache; rarely arrhythmia, angina, stroke (mainly overdose or IV error).

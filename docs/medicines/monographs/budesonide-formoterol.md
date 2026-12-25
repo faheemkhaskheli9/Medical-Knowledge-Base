@@ -3,6 +3,7 @@ title: Budesonide/formoterol (ICS/LABA inhaler)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Symbicort (March 2026) labeling (openFDA; accessed December 2026)
   - FDA Symbicort labeling (AstraZeneca, DailyMed; accessed December 2026)
   - UK SmPC Symbicort Turbohaler 200/6 (accessed December 2026)
 region: global (US and UK labelling differ where stated)

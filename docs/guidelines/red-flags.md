@@ -6,6 +6,7 @@ sources:
   - AHA/ASA stroke guidance (BE-FAST)
   - Surviving Sepsis Campaign 2026
   - NICE NG143 Fever in under 5s
+  - CDC malaria and dengue clinical guidance (accessed December 2026)
   - WAO anaphylaxis guidance 2020
 region: global
 ---
@@ -22,6 +23,9 @@ If any of these are present, advise **calling local emergency services immediate
 | Possible stroke (BE-FAST) | **B**alance loss, **E**yes (vision loss), **F**ace droop, **A**rm/leg weakness, **S**peech difficulty, **T**ime to call |
 | Anaphylaxis | Throat/tongue swelling, wheeze, breathing difficulty, hypotension, collapse after allergen exposure — epinephrine IM first-line |
 | Sepsis | Fever or hypothermia with confusion, fast breathing, low blood pressure, mottled skin, very low urine output. Antimicrobials ideally within 1 hour for shock or probable sepsis |
+| Possible malaria | Fever in anyone who was in a malaria area in the past 12 months, even with prophylaxis → [same-day blood test](../conditions/malaria.md) |
+| Possible severe dengue | Suspected [dengue](../conditions/dengue.md) with abdominal pain, repeated vomiting, bleeding or drowsiness, especially as fever settles |
+| Possible typhoid complication | Suspected [typhoid](../conditions/typhoid.md) with severe abdominal pain, black or bloody stools, confusion or collapse |
 | Meningitis | Fever + severe headache + neck stiffness, non-blanching rash, photophobia, altered consciousness |
 | Breathing | Severe shortness of breath, cyanosis, inability to speak in sentences, SpO₂ < 92% |
 | Bleeding | Vomiting blood, black/tarry stools, uncontrolled bleeding, bleeding on anticoagulants after head injury |

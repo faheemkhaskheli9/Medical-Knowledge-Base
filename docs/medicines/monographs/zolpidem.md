@@ -1,8 +1,9 @@
 ---
 title: Zolpidem and zopiclone (Z-drugs)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA zolpidem tablets (November 2026) and Ambien CR (February 2025) labeling (openFDA; accessed December 2026)
   - FDA zolpidem tartrate (Ambien, Ambien CR) labeling, including boxed warning (complex sleep behaviors)
   - FDA Drug Safety Communication (2013) — lower recommended dose of zolpidem for women
   - UK zolpidem and zopiclone SmPCs (emc)
@@ -19,7 +20,8 @@ region: global (US zolpidem dosing shown; zopiclone is not marketed in the US �
 | Zolpidem immediate-release (FDA), women | 5 mg once nightly immediately before bed |
 | Zolpidem immediate-release (FDA), men | 5 mg or 10 mg once nightly; maximum 10 mg daily |
 | Zolpidem extended-release (FDA) | Women 6.25 mg; men 6.25 mg or 12.5 mg once nightly |
-| Zolpidem (FDA), older or debilitated adults, mild to moderate hepatic impairment | 5 mg once nightly |
+| Zolpidem (FDA), older or debilitated adults, mild to moderate hepatic impairment | IR 5 mg or ER 6.25 mg once nightly |
+| Zolpidem (FDA), severe hepatic impairment | Avoid — may contribute to encephalopathy |
 | Zopiclone (UK SmPC), adult | 7.5 mg at bedtime |
 | Zopiclone (UK SmPC), older adults, chronic respiratory insufficiency, hepatic or renal impairment | Start 3.75 mg at bedtime (check SmPC) |
 

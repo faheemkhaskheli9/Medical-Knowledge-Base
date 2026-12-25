@@ -1,8 +1,9 @@
 ---
 title: Digoxin
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA digoxin tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Lanoxin labeling (DailyMed); Digoxin 125 microgram and Cordarone X SmPCs (emc, UK; accessed December 2026)
   - FDA digoxin labeling
   - BNF digoxin monograph
@@ -19,6 +20,11 @@ region: global
 |------------|------|
 | AF rate control — loading (if needed) | 750–1,500 micrograms total; divided doses 6 h apart, about half first, if less urgent or higher risk such as older adults (UK SmPC) |
 | Maintenance (AF or heart failure) | 62.5–250 micrograms once daily, by renal function, age and response |
+
+**US label (weight-based, lean body weight, over 10 years old, normal kidney function):**
+
+- Loading, if used: 10–15 micrograms/kg in total: half first, then a quarter every 6–8 h twice, checking response and toxicity before each dose.
+- Maintenance start: 3.4–5.1 micrograms/kg once daily; may increase every 2 weeks. Example at 70 kg: 187.5 micrograms daily at CrCl 10–20 mL/min, 250 micrograms at 40–60 mL/min.
 
 Reduce dose in renal impairment and older adults; it is renally cleared. Write doses in **micrograms** to avoid 10-fold errors.
 

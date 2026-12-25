@@ -45,6 +45,6 @@ Mostly US options. UK doses and durations: [pneumonia](../conditions/community-a
 | Acute bacterial sinusitis | Only if ≥ 10 days, severe, or worsening after improvement; amoxicillin ± clavulanate | |
 
 ## Resistance alerts
-- **XDR typhoid** (Pakistan, from 2016): resistant to chloramphenicol, ampicillin, co-trimoxazole, fluoroquinolones, and third-generation cephalosporins → azithromycin (uncomplicated) or carbapenem (complicated). See [Pakistan](../regional/pakistan.md).
+- **XDR typhoid** (Pakistan, from 2016): resistant to chloramphenicol, ampicillin, co-trimoxazole, fluoroquinolones, and third-generation cephalosporins → azithromycin (uncomplicated) or carbapenem (complicated). See [typhoid](../conditions/typhoid.md) and [Pakistan](../regional/pakistan.md).
 - **Fluoroquinolones**: boxed warnings (tendinopathy, neuropathy, CNS effects, aortic aneurysm) — reserve when alternatives exist.
 - **Clostridioides difficile** risk is highest with clindamycin, fluoroquinolones, cephalosporins, and broad-spectrum agents.

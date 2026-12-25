@@ -37,6 +37,7 @@ region: global
 - **Rapid IV infusion** (boxed): severe hypotension and cardiac arrhythmias; do not exceed 50 mg/min in adults; continuous cardiac and blood pressure monitoring during and after infusion. IV extravasation can cause tissue injury ("purple glove syndrome").
 - **SJS/TEN:** HLA-B\*15:02 may increase risk in people of Asian ancestry — consider avoiding phenytoin as an alternative to [carbamazepine](carbamazepine.md) in carriers. CYP2C9 poor metabolizers need lower doses ([pharmacogenomics](../../pharmacogenomics/gene-drug-pairs.md)).
 - DRESS / multi-organ hypersensitivity; hepatic injury; blood dyscrasias.
+- **Bradycardia and cardiac arrest** reported with Dilantin at recommended doses and levels as well as in toxicity; most cardiac arrests were in people with heart disease. Angioedema; high blood glucose; may worsen porphyria.
 - Suicidal thoughts and behavior (all antiepileptics). Do not stop abruptly.
 - Long-term use: gum overgrowth (gingival hyperplasia), coarsening of facial features, hirsutism, reduced bone density (osteomalacia), peripheral neuropathy, cerebellar atrophy.
 

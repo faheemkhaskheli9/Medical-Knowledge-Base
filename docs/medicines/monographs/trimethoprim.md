@@ -3,10 +3,11 @@ title: Trimethoprim and co-trimoxazole
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA trimethoprim tablets labeling (openFDA; accessed December 2026)
   - NICE NG109 Urinary tract infection (lower): antimicrobial prescribing
   - BNF trimethoprim and co-trimoxazole monographs; MHRA advice on co-trimoxazole restrictions
   - FDA sulfamethoxazole/trimethoprim (Bactrim) labeling
-region: UK (dosing); global (safety)
+region: UK and US (dosing); global (safety)
 ---
 
 # Trimethoprim and co-trimoxazole
@@ -17,6 +18,7 @@ region: UK (dosing); global (safety)
 | Indication | Dose |
 |------------|------|
 | Lower UTI (cystitis), non-pregnant women | Trimethoprim 200 mg twice daily for 3 days, if low resistance risk (NICE NG109) |
+| Lower UTI, US label | Trimethoprim 100 mg every 12 hours or 200 mg every 24 hours, for 10 days |
 | Lower UTI, men | Trimethoprim 200 mg twice daily for 7 days (NICE NG109) |
 | Co-trimoxazole (where indicated, e.g. *Pneumocystis* treatment/prophylaxis, specific infections) | Usual adult dose 960 mg (800 mg/160 mg) twice daily; *Pneumocystis* treatment uses higher weight-based doses — specialist |
 

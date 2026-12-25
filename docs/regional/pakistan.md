@@ -27,8 +27,8 @@ Medicine names follow INN (paracetamol, salbutamol) — see [drug names by regio
 ## Public health priorities
 | Topic | Key points |
 |-------|------------|
-| **XDR typhoid** | Since 2016, mainly Sindh: resistant to chloramphenicol, ampicillin, co-trimoxazole, fluoroquinolones, ceftriaxone. Azithromycin (uncomplicated) or carbapenem (complicated) per culture. Typhoid conjugate vaccine in EPI. |
-| **Dengue** | Seasonal (post-monsoon). Paracetamol for fever; **avoid aspirin and NSAIDs** (bleeding risk). Warning signs: abdominal pain, persistent vomiting, bleeding, lethargy, falling platelets with rising hematocrit. |
+| **[XDR typhoid](../conditions/typhoid.md)** | Since 2016, mainly Sindh: resistant to chloramphenicol, ampicillin, co-trimoxazole, fluoroquinolones, ceftriaxone. Azithromycin (uncomplicated) or carbapenem (complicated), then adjust to culture (CDC, December 2026). Typhoid conjugate vaccine in EPI. |
+| **[Dengue](../conditions/dengue.md)** | Seasonal (post-monsoon). Paracetamol for fever; **avoid aspirin and NSAIDs** (bleeding risk). Warning signs: abdominal pain, persistent vomiting, bleeding, lethargy, falling platelets with rising hematocrit. |
 | **Polio** | One of two countries where wild poliovirus remains endemic (with Afghanistan) — complete OPV/IPV and campaign doses. WHO still reported wild-virus cases in 2026; get current counts from polioeradication.org. |
 | **Cervical cancer (HPV)** | HPV vaccine introduced September 2025: one dose for girls 9–14, province by province — see [vaccination](../vaccination/vaccination.md). |
 | **[Hepatitis B](../conditions/hepatitis-b.md) and [C](../conditions/hepatitis-c.md)** | High prevalence. National hepatitis C elimination programme launched May 2026 (starting in Islamabad; free testing and treatment). Screen, especially with history of injections/transfusions; HCV is curable with direct-acting antivirals. Unsafe injections and reuse of syringes are major risk factors. |

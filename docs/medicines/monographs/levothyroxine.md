@@ -1,8 +1,9 @@
 ---
 title: Levothyroxine
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA levothyroxine oral solution (Thyquidity, December 2026) labeling (openFDA; accessed December 2026)
   - Eltroxin SmPC (emc, UK; accessed December 2026)
   - FDA Synthroid labeling (DailyMed; accessed December 2026)
   - American Thyroid Association 2014 Hypothyroidism Guideline
@@ -21,6 +22,10 @@ region: global
 | Healthy adult < 60–65 years | Full replacement ~1.6 mcg/kg/day |
 | Older adults | 25–50 mcg/day |
 | Coronary artery disease | 12.5–25 mcg/day, increase slowly |
+
+US label: 12.5–25 mcg/day to start in older adults, heart disease, or severe long-standing hypothyroidism. Doses above 200 mcg/day are seldom needed. In secondary (pituitary) hypothyroidism monitor free T4, not TSH.
+
+**Children (US label, mcg/kg/day):** 0–3 months 10–15; 3–6 months 8–10; 6–12 months 6–8; 1–5 years 5–6; 6–12 years 4–5; over 12 years and still growing 2–3.
 
 Adjust by 12.5–25 mcg; check **TSH 6–8 weeks** after any dose or brand change.
 

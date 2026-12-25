@@ -1,8 +1,9 @@
 ---
 title: Warfarin
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA warfarin tablets (December 2026) labeling (openFDA; accessed December 2026)
   - Warfarin 5 mg SmPC (emc, UK; accessed December 2026)
   - FDA Jantoven labeling (DailyMed; accessed December 2026)
   - FDA warfarin labeling
@@ -21,6 +22,8 @@ region: global
 | Most indications (VTE, AF, bioprosthetic valve) | 2.0–3.0 (target 2.5) |
 | Mechanical aortic valve (bileaflet or tilting disk), sinus rhythm, normal left atrium (US label) | 2.0–3.0 (target 2.5) |
 | Mechanical mitral valve; caged-ball or caged-disk valve; or additional risk factors | 2.5–3.5 (target 3.0) |
+
+INR above 4.0 gives no added benefit in most patients and more bleeding. VTE: at least 3 months; US label advises 3 months after a reversible trigger.
 
 Dosing is individualized by INR; consider lower starting doses in older adults, low body weight, liver disease, heart failure, interacting drugs, or known CYP2C9/VKORC1 variants.
 

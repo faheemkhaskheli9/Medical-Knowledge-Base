@@ -3,6 +3,7 @@ title: Sofosbuvir/velpatasvir
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Epclusa (June 2024) labeling (openFDA; accessed December 2026)
   - FDA Epclusa labeling (Gilead, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)
 ---
@@ -18,7 +19,10 @@ region: global (US and UK labelling differ where stated)
 |---|---|
 | Adult, no cirrhosis or compensated cirrhosis (Child-Pugh A), genotypes 1–6 | **400 mg/100 mg once daily for 12 weeks**, with or without food |
 | Decompensated cirrhosis (Child-Pugh B or C) | Same dose **plus ribavirin**, 12 weeks, specialist care |
-| Child ≥ 3 years | Weight-based; see label |
+| Child ≥ 3 years, under 17 kg | 150 mg/37.5 mg once daily (pellets) |
+| Child ≥ 3 years, 17 to under 30 kg | 200 mg/50 mg once daily |
+| Child ≥ 3 years, 30 kg or more | 400 mg/100 mg once daily |
+| Child under 6 years | Give pellets with food |
 | Renal impairment, including dialysis | No dose change |
 
 ## Contraindications

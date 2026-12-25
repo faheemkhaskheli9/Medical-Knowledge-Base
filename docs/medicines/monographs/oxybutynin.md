@@ -1,8 +1,9 @@
 ---
 title: Oxybutynin
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA oxybutynin tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA oxybutynin chloride tablets labeling
   - FDA Ditropan XL (oxybutynin chloride extended-release) labeling
   - UK oxybutynin hydrochloride tablets SmPC (emc)

@@ -1,8 +1,9 @@
 ---
 title: Diazepam (benzodiazepines)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Valium (December 2026) labeling (openFDA; accessed December 2026)
   - FDA diazepam (Valium) tablets labeling, including the 2020 class boxed warning (abuse, misuse, addiction, dependence and withdrawal) and 2016 opioid co-prescribing boxed warning
   - BNF diazepam monograph
   - NICE CG113 Generalised anxiety disorder and panic disorder in adults: management (updated 2019)
@@ -25,9 +26,12 @@ region: global
 | Older adults or debilitated | Lowest dose (e.g. FDA: 2–2.5 mg once or twice daily; BNF: half the adult dose), increase gradually |
 
 - Status epilepticus and prolonged seizures: rectal, IV or other routes per emergency protocols (buccal or intranasal midazolam are common alternatives) — follow local guidance.
-- Hepatic impairment: reduce dose; avoid in severe impairment. Children: specialist and weight-based (BNFc).
+- Hepatic impairment (FDA): halve the dose in mild or moderate impairment; not recommended in severe impairment.
+- Children 6 months and older (FDA oral label): start 1–2.5 mg three or four times daily and increase gradually. UK: specialist, weight-based (BNFc).
 
 ## Contraindications
+The current US label lists only hypersensitivity and acute narrow-angle glaucoma as contraindications; UK sources list more.
+
 - Severe respiratory insufficiency, sleep apnea syndrome.
 - Myasthenia gravis.
 - Severe hepatic impairment.

@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 213,
+ "page_count": 224,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -400,6 +400,32 @@
    ]
   },
   {
+   "path": "docs/conditions/atopic-eczema.md",
+   "title": "Atopic Eczema (Atopic Dermatitis)",
+   "topics": [
+    "Atopic eczema (atopic dermatitis), emollients, topical steroids, adult systemic treatment, dupilumab, JAK inhibitors"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE) with US label doses; US and European eczema guidelines were not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG57 Atopic eczema in under 12s (last updated 22 September 2025; accessed December 2026)",
+    "NICE TA81, TA82, TA534, TA681, TA814 and TA986 recommendations (accessed December 2026)",
+    "FDA tacrolimus ointment (April 2026), Dupixent (April 2026) and Rinvoq (November 2026) labeling (openFDA; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atopic-eczema.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (child)",
+    "Red flags / when to refer",
+    "Management (NICE CG57, under 12)",
+    "Adults and young people",
+    "Food allergy",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/atrial-fibrillation.md",
    "title": "Atrial Fibrillation (AF)",
    "topics": [
@@ -423,6 +449,56 @@
     "1. Stroke prevention",
     "2. Rate control (first line for most)",
     "3. Rhythm control",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/bipolar-disorder.md",
+   "title": "Bipolar Disorder",
+   "topics": [
+    "Bipolar disorder, mania, hypomania, lithium, valproate restrictions"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); US and other guidance differs and was not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG185 Bipolar disorder (last updated 2 September 2025; accessed December 2026)",
+    "DSM-5-TR duration criteria (from general knowledge, not checked against the manual)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/bipolar-disorder.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NICE CG185, adults, secondary care)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/breast-cancer.md",
+   "title": "Breast Cancer: Treatment Overview",
+   "topics": [
+    "Breast cancer treatment, HER2, triple-negative, tamoxifen, aromatase inhibitor"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG101 Early and locally advanced breast cancer (accessed December 2026; annual mammography advice under review)",
+    "NICE CG81 Advanced breast cancer, 30 June 2026 (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/breast-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -525,6 +601,30 @@
     "Definition",
     "Diagnosis",
     "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/colorectal-cancer.md",
+   "title": "Colorectal (Bowel) Cancer: Treatment Overview",
+   "topics": [
+    "Bowel, colon, rectal cancer treatment, CAPOX, stoma, MSI, RAS, BRAF"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG151 Colorectal cancer (accessed December 2026, including 2026 appraisal links)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/colorectal-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
     "Management",
     "Monitoring and follow-up",
     "Special populations",
@@ -637,6 +737,32 @@
    ]
   },
   {
+   "path": "docs/conditions/dengue.md",
+   "title": "Dengue",
+   "topics": [
+    "Dengue, warning signs, NS1, fluids, no NSAIDs"
+   ],
+   "folder": "conditions",
+   "region": "global (WHO); US (CDC). Follow national protocols where they exist",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO guidelines for clinical management of arboviral diseases, July 2025, and dengue fact sheet (accessed December 2026)",
+    "CDC dengue clinical care (16 December 2026), clinical testing (24 November 2026) and Dengue Case Management Pocket Guide, 2024 (accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dengue.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Special populations",
+    "Monitoring and follow-up",
+    "Prevention",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/depression.md",
    "title": "Depression (adults)",
    "topics": [
@@ -684,6 +810,30 @@
     "Management",
     "Monitoring and follow-up",
     "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/endometriosis.md",
+   "title": "Endometriosis",
+   "topics": [
+    "Endometriosis, period pain, pelvic pain"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); US and other guidance differs and was not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG73 Endometriosis (last updated 11 November 2024; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/endometriosis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NICE NG73)",
+    "Special populations",
+    "Monitoring and follow-up",
     "Patient information"
    ]
   },
@@ -1073,6 +1223,62 @@
    ]
   },
   {
+   "path": "docs/conditions/lung-cancer.md",
+   "title": "Lung Cancer: Treatment Overview",
+   "topics": [
+    "Lung cancer treatment, NSCLC, SCLC, SABR, EGFR, PD-L1"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG122 Lung cancer (accessed December 2026, including 2026 appraisal links)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/lung-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/malaria.md",
+   "title": "Malaria",
+   "topics": [
+    "Malaria, fever after travel, artesunate, artemether-lumefantrine, G6PD, prophylaxis"
+   ],
+   "folder": "conditions",
+   "region": "US (CDC and FDA); WHO and national guidance differ and must be checked locally",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "CDC malaria clinical guidance, treatment tables, severe malaria page and algorithm (17 August 2026; accessed December 2026)",
+    "WHO guidelines for malaria, 10 September 2026, treatment recommendations (accessed December 2026)",
+    "FDA Coartem, Artesunate for Injection, Malarone, chloroquine phosphate, primaquine phosphate and Krintafel labeling (openFDA; accessed December 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/malaria.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Severe malaria, any species",
+    "Uncomplicated *P. falciparum* or unknown species",
+    "Chloroquine-sensitive malaria",
+    "Preventing relapse (*P. vivax*, *P. ovale*)",
+    "Drug cautions",
+    "Prevention",
+    "Special populations",
+    "Monitoring and follow-up",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/measles.md",
    "title": "Measles",
    "topics": [
@@ -1336,6 +1542,30 @@
    ]
   },
   {
+   "path": "docs/conditions/prostate-cancer.md",
+   "title": "Prostate Cancer: Treatment Overview",
+   "topics": [
+    "Prostate cancer treatment, active surveillance, CPG risk group, androgen deprivation"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); drug access and staging differ elsewhere",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG131 Prostate cancer (accessed December 2026; localised and locally advanced section under review)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/prostate-cancer.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/psoriasis.md",
    "title": "Psoriasis",
    "topics": [
@@ -1383,6 +1613,31 @@
     "Diagnosis (NG100)",
     "Red flags / when to refer",
     "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/schizophrenia-psychosis.md",
+   "title": "Schizophrenia and Psychosis",
+   "topics": [
+    "Schizophrenia, psychosis, first episode, clozapine, antipsychotic monitoring"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); US and other guidance differs and was not checked",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG178 Psychosis and schizophrenia in adults (last updated 4 September 2026; accessed December 2026)",
+    "DSM-5-TR duration criteria (from general knowledge, not checked against the manual)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/schizophrenia-psychosis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management (NICE CG178, adults)",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -1595,6 +1850,37 @@
    ]
   },
   {
+   "path": "docs/conditions/typhoid.md",
+   "title": "Typhoid and paratyphoid (enteric) fever",
+   "topics": [
+    "Typhoid, paratyphoid, enteric fever, XDR typhoid, Widal, blood culture, azithromycin, typhoid vaccine"
+   ],
+   "folder": "conditions",
+   "region": "global; doses are from South African (NICD) guidance unless marked; follow national guidance and local resistance",
+   "last_reviewed": "2026-12-24",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "CDC clinical guidance for typhoid and paratyphoid fever (16 December 2026) and Yellow Book chapter (accessed December 2026)",
+    "NICD (South Africa) enteric fever recommendations, June 2022, and surveillance update, 29 July 2026 (accessed December 2026)",
+    "WHO typhoid fact sheet (accessed December 2026)",
+    "FDA ciprofloxacin tablet labeling (openFDA, December 2026 label)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/typhoid.md",
+   "sections": [
+    "Definition",
+    "Symptoms",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Doses (NICD 2022 unless marked)",
+    "Severe disease",
+    "Special populations",
+    "Monitoring and follow-up",
+    "Prevention",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/urinary-tract-infection.md",
    "title": "Urinary Tract Infection (UTI)",
    "topics": [
@@ -1723,6 +2009,7 @@
     "AHA/ASA stroke guidance (BE-FAST)",
     "Surviving Sepsis Campaign 2026",
     "NICE NG143 Fever in under 5s",
+    "CDC malaria and dengue clinical guidance (accessed December 2026)",
     "WAO anaphylaxis guidance 2020"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/guidelines/red-flags.md",
@@ -1946,9 +2233,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA lisinopril, ramipril and enalapril (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Zestril labeling (DailyMed; accessed December 2026)",
     "FDA labeling (lisinopril, ramipril, enalapril)",
     "BNF ACE inhibitors",
@@ -1957,6 +2245,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/ace-inhibitors.md",
    "sections": [
     "Typical adult dosing (hypertension)",
+    "Other indications and kidney doses (US labels)",
     "Boxed warning (US label)",
     "Contraindications",
     "Adverse effects",
@@ -1998,9 +2287,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (INN alendronic acid in UK)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Fosamax (March 2026) labeling (openFDA; accessed December 2026)",
     "FDA alendronate sodium (Fosamax) labeling (administration, renal impairment, warnings)",
     "BNF alendronic acid monograph",
     "NICE TA464 Bisphosphonates for treating osteoporosis (2017)",
@@ -2027,9 +2317,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA allopurinol tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA allopurinol labeling (DailyMed; accessed December 2026)",
     "ACR 2020 Guideline for the Management of Gout",
     "BSR 2017 / EULAR 2016 gout recommendations",
@@ -2055,9 +2346,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA amiodarone tablets (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA amiodarone hydrochloride tablets (Pacerone and generic) labeling, including boxed warning (pulmonary, hepatic and cardiac toxicity)",
     "FDA amiodarone injection (Nexterone) labeling",
     "FDA 2015 Drug Safety Communication on serious bradycardia with sofosbuvir-containing hepatitis C regimens and amiodarone",
@@ -2085,9 +2377,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (low-dose use for pain is common in UK practice)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA amitriptyline tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA amitriptyline hydrochloride tablets labeling (boxed warning, contraindications)",
     "BNF amitriptyline hydrochloride monograph",
     "NICE CG173 Neuropathic pain in adults: pharmacological management (updated 2020)",
@@ -2116,9 +2409,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA amlodipine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "Amlodipine/valsartan 10 mg/160 mg SmPC (emc, UK; accessed December 2026)",
     "FDA amlodipine labeling (DailyMed; accessed December 2026)",
     "FDA amlodipine labeling",
@@ -2145,6 +2439,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA amoxicillin capsules labeling (openFDA; accessed December 2026)",
     "FDA amoxicillin and amoxicillin-clavulanate labeling (DailyMed)",
     "BNF Amoxicillin; Co-amoxiclav",
     "AAP 2013 Acute Otitis Media Guideline"
@@ -2166,9 +2461,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA quetiapine, olanzapine, risperidone, aripiprazole, haloperidol and clozapine (November–December 2026) labeling (openFDA; accessed December 2026)",
     "Clozaril SmPC (emc, UK; accessed December 2026)",
     "FDA haloperidol, Seroquel and Clozaril labeling (DailyMed; accessed December 2026)",
     "FDA antipsychotic labeling (boxed warning in dementia)",
@@ -2177,6 +2473,7 @@
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/antipsychotics.md",
    "sections": [
+    "Adult oral doses (US labels, immediate release)",
     "Contraindications",
     "Boxed warning",
     "Key adverse effects by drug (relative)",
@@ -2193,9 +2490,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Eliquis (December 2026) labeling (openFDA; accessed December 2026)",
     "Apixaban 2.5 mg SmPC (emc, UK; accessed December 2026)",
     "FDA Eliquis labeling (DailyMed; accessed December 2026)",
     "FDA apixaban (Eliquis) labeling",
@@ -2220,9 +2518,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Aspirin 75 mg gastro-resistant tablets SmPC, October 2026 (emc; accessed December 2026)",
     "FDA aspirin labeling; FDA advisory on ibuprofen and low-dose aspirin (2006)",
     "BNF aspirin monograph; MHRA advice on aspirin in under-16s (Reye's syndrome)",
     "USPSTF 2022 Aspirin Use to Prevent Cardiovascular Disease",
@@ -2251,6 +2550,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Lipitor labeling (openFDA; accessed December 2026)",
     "FDA atorvastatin labeling",
     "2018 AHA/ACC Cholesterol Guideline",
     "FDA 2021 statin pregnancy labeling update"
@@ -2299,9 +2599,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA azithromycin tablets and suspension (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Zithromax labeling (DailyMed; accessed December 2026)",
     "FDA azithromycin labeling; FDA Drug Safety Communication 2013 (QT)",
     "CDC STI Treatment Guidelines 2021"
@@ -2309,6 +2610,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/azithromycin.md",
    "sections": [
     "Dosing (adult)",
+    "Children (US label, oral suspension)",
     "Contraindications",
     "Warnings",
     "Interactions",
@@ -2323,9 +2625,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US oral dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA baclofen tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA baclofen tablets labeling",
     "FDA baclofen oral suspension (Ozobax) labeling",
     "FDA intrathecal baclofen (Lioresal Intrathecal, Gablofen) labeling, including boxed warning (abrupt discontinuation)",
@@ -2380,6 +2683,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA bisoprolol fumarate labeling (openFDA; accessed December 2026)",
     "EMA/MHRA bisoprolol SmPC",
     "ESC 2021 Heart Failure Guideline",
     "NICE NG136 Hypertension; NICE CG126 Stable angina"
@@ -2406,6 +2710,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Symbicort (March 2026) labeling (openFDA; accessed December 2026)",
     "FDA Symbicort labeling (AstraZeneca, DailyMed; accessed December 2026)",
     "UK SmPC Symbicort Turbohaler 200/6 (accessed December 2026)"
    ],
@@ -2428,9 +2733,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; in the UK bupropion is licensed only for smoking cessation)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Wellbutrin XL (February 2026) labeling (openFDA; accessed December 2026)",
     "FDA bupropion hydrochloride extended-release tablets (XL) labeling, including boxed warning (suicidal thoughts and behaviors)",
     "FDA Zyban (bupropion hydrochloride sustained-release) labeling",
     "UK Zyban SmPC (emc)"
@@ -2456,9 +2762,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA buspirone (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA BuSpar (buspirone hydrochloride) labeling (accessdata.fda.gov, 2001, 2007 and 2010 revisions)",
     "FDA generic buspirone hydrochloride tablets labeling (DailyMed)"
    ],
@@ -2512,9 +2819,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "UK/EU/global (carbimazole is not marketed in the US — methimazole, its active metabolite, is used there)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Carbimazole 20 mg tablets SmPC, February 2025 (emc; accessed December 2026)",
     "UK SmPC carbimazole 5 mg and 20 mg tablets (electronic Medicines Compendium)",
     "MHRA Drug Safety Update February 2019 — carbimazole: increased risk of congenital malformations; recommendations on contraception; risk of acute pancreatitis",
     "MHRA Direct Healthcare Professional Communication on carbimazole (August 2025)",
@@ -2542,9 +2850,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (INN cefalexin; US name cephalexin)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA cephalexin capsules (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA cephalexin (Keflex) capsules labeling (dosing, renal impairment table)",
     "BNF / BNFc cefalexin monograph",
     "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing (2018)",
@@ -2572,9 +2881,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and UK pediatric schedules differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA cetirizine 10 mg OTC (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA cetirizine OTC Drug Facts labeling; FDA Drug Safety Communication 2025 (pruritus after stopping long-term cetirizine or levocetirizine)",
     "BNF / BNFc cetirizine hydrochloride monograph; UK SmPC (cetirizine 10 mg tablets)",
     "FDA fexofenadine (Allegra) labeling",
@@ -2602,9 +2912,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA ciprofloxacin tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "Ciprofloxacin 250 mg SmPC (emc, UK; accessed December 2026)",
     "FDA Cipro labeling (DailyMed; accessed December 2026)",
     "FDA fluoroquinolone labeling and Drug Safety Communications (2016, 2018)",
@@ -2628,9 +2939,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and UK age cut-offs for the lower maximum differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA citalopram tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA citalopram (Celexa) tablets labeling, including boxed warning (suicidal thoughts and behaviors)",
     "UK citalopram tablets SmPC (emc)",
     "MHRA Drug Safety Update — citalopram and escitalopram: QT interval prolongation",
@@ -2657,9 +2969,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (UK doses shown; local antimicrobial guidance applies)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA clarithromycin extended-release tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA clarithromycin (Biaxin) labeling",
     "FDA Drug Safety Communication (22 February 2018) — potential increased long-term risks with clarithromycin in patients with heart disease",
     "UK clarithromycin 250 mg and 500 mg film-coated tablets SmPCs (emc)"
@@ -2685,9 +2998,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US oral dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Cleocin HCl (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA clindamycin hydrochloride (Cleocin HCl) capsules labeling (DailyMed / accessdata.fda.gov), including boxed warning",
     "FDA generic clindamycin hydrochloride capsules labeling (DailyMed)",
     "FDA clindamycin injection (Cleocin Phosphate) labeling",
@@ -2714,9 +3028,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown in mg; UK and other labels express doses in micrograms)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA clonidine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Catapres (clonidine hydrochloride tablets) labeling (accessdata.fda.gov, 2010; current labeling on DailyMed)",
     "FDA Catapres-TTS (clonidine transdermal system) labeling (DailyMed)",
     "FDA Kapvay (clonidine hydrochloride extended-release tablets) labeling (accessdata.fda.gov)",
@@ -2746,6 +3061,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Plavix labeling (DailyMed; accessed December 2026)",
     "FDA clopidogrel labeling (boxed warning, CYP2C19)",
     "CPIC 2022 guideline for CYP2C19 and clopidogrel",
     "ESC 2023 Acute Coronary Syndromes Guideline"
@@ -2795,9 +3111,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA prednisone (December 2026) labeling (openFDA; accessed December 2026)",
     "Prednesol 5 mg SmPC (emc, UK; accessed December 2026)",
     "FDA prednisone labeling (DailyMed; accessed December 2026)",
     "BNF Corticosteroids, general use",
@@ -2823,9 +3140,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "US/Canada (not licensed in the UK)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA cyclobenzaprine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Flexeril (cyclobenzaprine hydrochloride tablets) labeling (accessdata.fda.gov; brand discontinued in the US)",
     "FDA generic cyclobenzaprine hydrochloride tablets labeling (DailyMed)",
     "FDA Amrix (cyclobenzaprine extended-release capsules) labeling (accessdata.fda.gov)",
@@ -2852,9 +3170,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and EU renal cut-offs and reduced-dose criteria differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA dabigatran capsules (November 2026) and Pradaxa oral pellets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA dabigatran etexilate (Pradaxa) capsules labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)",
     "EMA Pradaxa SmPC (110 mg and 150 mg hard capsules); UK Pradaxa SmPC (emc)",
     "FDA idarucizumab (Praxbind) labeling"
@@ -2905,9 +3224,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Valium (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA diazepam (Valium) tablets labeling, including the 2020 class boxed warning (abuse, misuse, addiction, dependence and withdrawal) and 2016 opioid co-prescribing boxed warning",
     "BNF diazepam monograph",
     "NICE CG113 Generalised anxiety disorder and panic disorder in adults: management (updated 2019)",
@@ -2934,9 +3254,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA digoxin tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Lanoxin labeling (DailyMed); Digoxin 125 microgram and Cordarone X SmPCs (emc, UK; accessed December 2026)",
     "FDA digoxin labeling",
     "BNF digoxin monograph",
@@ -2961,9 +3282,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; many modified-release products with different dosing)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA diltiazem 12-hour extended-release capsules (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA diltiazem (Cardizem tablets, Cardizem CD capsules) labeling",
     "FDA simvastatin (Zocor) labeling — dosing restrictions with diltiazem",
     "UK diltiazem SmPCs (emc)",
@@ -3016,9 +3338,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (23 mg dose is US-only)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Aricept (December 2021) labeling (openFDA; accessed December 2026)",
     "FDA donepezil (Aricept, Aricept ODT) labeling",
     "UK Aricept and donepezil SmPCs (emc)",
     "NICE TA217 / NG97 Dementia"
@@ -3044,9 +3367,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA doxycycline hyclate (November 2026) labeling (openFDA; accessed December 2026)",
     "Doxycycline 100 mg SmPC (emc, UK; accessed December 2026)",
     "FDA doxycycline labeling",
     "CDC STI Treatment Guidelines 2021; CDC Yellow Book (malaria prophylaxis)",
@@ -3070,9 +3394,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US labels in mg, UK in mg and units)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Lovenox (May 2026) labeling (openFDA; accessed December 2026)",
     "FDA enoxaparin (Lovenox) labeling (boxed warning, renal dosing, protamine)",
     "BNF enoxaparin monograph",
     "ASRA Pain Medicine guidelines on regional anesthesia in patients on antithrombotic therapy (4th edition, 2018)"
@@ -3153,6 +3478,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA ethambutol tablets (October 2026) labeling (openFDA; accessed December 2026)",
     "Ethambutol 100 mg SmPC (emc, UK; accessed December 2026)",
     "FDA ethambutol labeling (Marlex, DailyMed; accessed December 2026)"
    ],
@@ -3176,9 +3502,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zetia (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA Zetia (ezetimibe tablets) labeling (accessdata.fda.gov, 2012 and 2023 revisions)",
     "FDA generic ezetimibe tablets labeling (DailyMed)",
     "UK ezetimibe 10 mg tablets SmPC (emc)"
@@ -3204,9 +3531,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA famotidine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA famotidine tablets labeling (dosing, renal impairment Table 2, CNS adverse reactions)",
     "FDA famotidine OTC Drug Facts labeling",
     "FDA 2020 request to withdraw all ranitidine products (NDMA)",
@@ -3233,9 +3561,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (UK doses shown; salt strengths and elemental iron content vary by product and country)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Ferrous sulfate 200 mg tablets SmPCs, September 2021 and January 2026 (emc; accessed December 2026)",
     "BNF ferrous sulfate monograph and iron salts table; UK SmPC ferrous sulfate and ferrous fumarate tablets",
     "NICE Clinical Knowledge Summary — Anaemia, iron deficiency (management)",
     "US ferrous sulfate tablet labeling — required warning on accidental iron overdose in children (21 CFR 101.17(e))",
@@ -3292,9 +3621,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "UK/EU (not marketed in the US — dicloxacillin is the nearest US equivalent; local antimicrobial guidance applies)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Flucloxacillin 500 mg capsules SmPC, December 2024 (emc; accessed December 2026)",
     "UK flucloxacillin capsules and oral solution SmPCs (emc)",
     "EMA PRAC assessment and EU flucloxacillin SmPC update — high anion gap metabolic acidosis with paracetamol"
    ],
@@ -3319,9 +3649,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Diflucan (April 2026) labeling (openFDA; accessed December 2026)",
     "FDA fluconazole (Diflucan) labeling",
     "FDA Drug Safety Communication 2011 (high-dose use in pregnancy and birth defects)",
     "BNF fluconazole monograph",
@@ -3348,9 +3679,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Prozac (January 2026) labeling (openFDA; accessed December 2026)",
     "FDA fluoxetine (Prozac) labeling (accessdata.fda.gov, 2017–2023 revisions), including boxed warning",
     "FDA generic fluoxetine tablets labeling"
    ],
@@ -3378,6 +3710,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Trelegy Ellipta (June 2023) labeling (openFDA; accessed December 2026)",
     "FDA Trelegy Ellipta labeling (GSK, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md",
@@ -3399,9 +3732,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA furosemide tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "Furosemide 20 mg SmPC (emc, UK; accessed December 2026)",
     "FDA furosemide labeling (DailyMed; accessed December 2026)",
     "FDA furosemide labeling (DailyMed)",
@@ -3427,9 +3761,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA gabapentin and pregabalin (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Neurontin and Lyrica labeling (DailyMed; accessed December 2026)",
     "FDA gabapentin and pregabalin labeling; FDA Drug Safety Communication 2019 (respiratory depression)",
     "MHRA Drug Safety Update 2019 (reclassification as Schedule 3 controlled drugs) and 2022 (pregabalin in pregnancy)",
@@ -3438,6 +3773,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/gabapentinoids.md",
    "sections": [
     "Dosing (adult, oral, normal renal function)",
+    "Kidney doses (US labels, total daily dose)",
     "Contraindications",
     "Warnings",
     "Adverse effects",
@@ -3457,6 +3793,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Mavyret (June 2025) labeling (openFDA; accessed December 2026)",
     "FDA Mavyret labeling (AbbVie, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/glecaprevir-pibrentasvir.md",
@@ -3479,9 +3816,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (gliclazide is not marketed in the US; glipizide and glimepiride are)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "Diamicron 80 mg tablets SmPC, February 2020 (emc; accessed December 2026)",
     "BNF gliclazide monograph; UK SmPC (gliclazide tablets and modified-release tablets)",
     "FDA glimepiride (Amaryl) and glipizide (Glucotrol, Glucotrol XL) labeling",
     "NICE NG28 Type 2 diabetes in adults: management (updated 2022)",
@@ -3512,6 +3850,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Nitrostat (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA Cialis and Viagra labeling (DailyMed; accessed December 2026)",
     "FDA Nitrostat labeling (Viatris, DailyMed; accessed December 2026)",
     "NICE CG126 Stable angina"
@@ -3535,9 +3874,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; UK contraindications and dose limits differ — check the SmPC)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA hydralazine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA generic hydralazine hydrochloride tablets labeling (DailyMed)",
     "FDA BiDil (isosorbide dinitrate/hydralazine hydrochloride) labeling (accessdata.fda.gov)",
     "UK hydralazine tablets SmPC (emc)"
@@ -3563,9 +3903,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Plaquenil (April 2026) labeling (openFDA; accessed December 2026)",
     "FDA hydroxychloroquine sulfate (Plaquenil) labeling",
     "BNF hydroxychloroquine sulfate monograph",
     "American Academy of Ophthalmology 2016 recommendations on screening for chloroquine and hydroxychloroquine retinopathy",
@@ -3592,9 +3933,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US label dosing and UK MHRA dose limits differ — see below)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA hydroxyzine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA hydroxyzine hydrochloride tablets labeling (accessdata.fda.gov 2014; DailyMed)",
     "FDA hydroxyzine pamoate capsules labeling (accessdata.fda.gov SPL)",
     "MHRA Drug Safety Update (April 2015) — hydroxyzine: risk of QT interval prolongation and torsade de pointes",
@@ -3624,6 +3966,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA ibuprofen prescription tablets labeling (openFDA; accessed December 2026)",
     "FDA ibuprofen labeling (DailyMed)",
     "FDA Drug Safety Communication 2020 (NSAIDs at ≥ 20 weeks of pregnancy)",
     "BNF Ibuprofen monograph"
@@ -3633,6 +3976,7 @@
     "Dosing",
     "Contraindications / avoid",
     "Boxed warnings (US)",
+    "Other warnings",
     "Major interactions"
    ]
   },
@@ -3699,9 +4043,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; immediate- and extended-release products dosed differently)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA isosorbide mononitrate extended-release (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA isosorbide mononitrate tablets (Monoket, ISMO and generic immediate-release) labeling (DailyMed / accessdata.fda.gov)",
     "FDA isosorbide mononitrate extended-release tablets labeling (DailyMed)"
    ],
@@ -3754,9 +4099,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA levetiracetam tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Keppra labeling (DailyMed; accessed December 2026)",
     "FDA levetiracetam labeling",
     "NICE NG217 Epilepsies",
@@ -3765,6 +4111,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/levetiracetam.md",
    "sections": [
     "Dosing (adult, oral or IV)",
+    "Children, focal-onset seizures (US label; each dose given twice daily, increased every 2 weeks)",
     "Renal adjustment (renally cleared)",
     "Contraindications",
     "Adverse effects",
@@ -3807,9 +4154,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA levothyroxine oral solution (Thyquidity, December 2026) labeling (openFDA; accessed December 2026)",
     "Eltroxin SmPC (emc, UK; accessed December 2026)",
     "FDA Synthroid labeling (DailyMed; accessed December 2026)",
     "American Thyroid Association 2014 Hypothyroidism Guideline",
@@ -3834,9 +4182,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA lithium carbonate extended-release (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA lithium carbonate labeling (DailyMed); Priadel SmPC (emc, UK; accessed December 2026)",
     "NICE CG185 Bipolar disorder",
     "BNF Lithium; NPSA lithium safety alert",
@@ -3845,6 +4194,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/lithium.md",
    "sections": [
     "Levels",
+    "Dosing (US label, extended-release tablets, adults)",
     "Contraindications",
     "Toxicity (usually > 1.5 mmol/L, can occur within range)",
     "Major interactions (raise lithium levels)",
@@ -3887,9 +4237,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA meloxicam tablets (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA Mobic (meloxicam tablets) labeling (accessdata.fda.gov, 2021 and 2024 revisions), including boxed warning",
     "FDA meloxicam oral suspension labeling (accessdata.fda.gov, 2024)",
     "FDA generic meloxicam tablets and capsules labeling (DailyMed)"
@@ -3942,9 +4293,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA metformin tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "Metabet SR SmPC (emc, UK; accessed December 2026)",
     "FDA metformin labeling (DailyMed; accessed December 2026)",
     "FDA metformin labeling (2016 renal update)",
@@ -3969,9 +4321,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA methotrexate tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "Methotrexate tablets US labeling (DailyMed) and Methotrexate Orion SmPC (emc, UK; accessed December 2026)",
     "FDA methotrexate tablet labeling (boxed warning)",
     "BNF methotrexate monograph; MHRA/NPSA advice on once-weekly dosing",
@@ -3998,9 +4351,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; many modified-release products with different dosing; controlled drug)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Ritalin (February 2025) labeling (openFDA; accessed December 2026)",
     "FDA methylphenidate hydrochloride (Ritalin) tablets labeling (accessdata.fda.gov, 2023 and 2025 revisions), including boxed warning",
     "FDA Ritalin LA (methylphenidate extended-release capsules) labeling",
     "FDA generic methylphenidate tablets and Methylin chewable tablets labeling (DailyMed)"
@@ -4026,9 +4380,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and EU/UK limits differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Reglan (February 2026) labeling (openFDA; accessed December 2026)",
     "FDA metoclopramide (Reglan) labeling (boxed warning, tardive dyskinesia)",
     "EMA 2013 review of metoclopramide; MHRA Drug Safety Update August 2013 (dose and duration restrictions)",
     "BNF / BNFc metoclopramide hydrochloride monograph"
@@ -4053,9 +4408,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and UK doses differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA metronidazole tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA metronidazole (Flagyl) labeling (boxed warning, contraindications)",
     "BNF metronidazole monograph",
     "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (bacterial vaginosis, trichomoniasis)",
@@ -4080,9 +4436,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA mirtazapine tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA mirtazapine (Remeron, RemeronSolTab) labeling (boxed warning, QT prolongation, agranulocytosis)",
     "BNF mirtazapine monograph",
     "NICE NG222 Depression in adults: treatment and management (2022)",
@@ -4112,6 +4469,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Singulair labeling (openFDA; accessed December 2026)",
     "FDA montelukast (Singulair) labeling; FDA Drug Safety Communication 2020 (boxed warning, neuropsychiatric events)",
     "BNF / BNFc montelukast monograph",
     "GINA Global Strategy for Asthma Management and Prevention (current report)"
@@ -4136,9 +4494,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US prescription dosing shown; over-the-counter products have separate labeling)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA naproxen and naproxen sodium tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Naprosyn, EC-Naprosyn and Anaprox DS labeling (accessdata.fda.gov, 2021 and 2024 revisions), including boxed warning",
     "FDA Naprosyn suspension labeling",
     "FDA naproxen and naproxen sodium generic labeling (DailyMed)"
@@ -4164,9 +4523,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA nifedipine extended-release (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Procardia XL (nifedipine extended-release tablets) labeling (accessdata.fda.gov, 2010–2021 revisions; DailyMed)",
     "FDA Procardia (nifedipine capsules) labeling (accessdata.fda.gov, 2013) and generic nifedipine capsules labeling (DailyMed)",
     "FDA generic nifedipine extended-release tablets labeling (DailyMed)"
@@ -4195,6 +4555,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Macrobid labeling (openFDA; accessed December 2026)",
     "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
     "IDSA 2010 uncomplicated cystitis guideline",
     "MHRA Drug Safety Update 2014 (renal impairment)",
@@ -4219,9 +4580,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA omeprazole delayed-release capsules (December 2026) labeling (openFDA; accessed December 2026)",
     "Omeprazole 10 mg SmPC (emc, UK; accessed December 2026)",
     "FDA omeprazole labeling (DailyMed; accessed December 2026)",
     "FDA omeprazole labeling",
@@ -4248,6 +4610,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA ondansetron tablets labeling (openFDA; accessed December 2026)",
     "FDA ondansetron (Zofran) labeling; FDA Drug Safety Communication 2012 (QT, 32 mg IV dose withdrawn)",
     "BNF ondansetron monograph",
     "MHRA Drug Safety Update 2019 (first-trimester use and orofacial clefts)"
@@ -4271,9 +4634,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA morphine, tramadol and codeine (November–December 2026) and Oxaydo (oxycodone, January 2026) labeling (openFDA; accessed December 2026)",
     "Codeine phosphate 30 mg, morphine oral solution and tramadol SmPCs (emc, UK; accessed December 2026)",
     "FDA labeling for morphine ER, OxyContin and tramadol (DailyMed; accessed December 2026)",
     "CDC Clinical Practice Guideline for Prescribing Opioids for Pain (2022)",
@@ -4299,9 +4663,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; national influenza guidance, e.g. CDC, UKHSA, may differ for high-risk and hospitalised patients)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Tamiflu (December 2025) labeling (openFDA; accessed December 2026)",
     "FDA Tamiflu (oseltamivir phosphate capsules and oral suspension) labeling (Genentech prescribing information; accessdata.fda.gov)",
     "FDA generic oseltamivir phosphate capsules labeling (DailyMed)"
    ],
@@ -4326,9 +4691,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA oxybutynin tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA oxybutynin chloride tablets labeling",
     "FDA Ditropan XL (oxybutynin chloride extended-release) labeling",
     "UK oxybutynin hydrochloride tablets SmPC (emc)",
@@ -4356,9 +4722,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA acetaminophen injection (September 2026) labeling (openFDA; accessed December 2026)",
     "FDA acetaminophen injection labeling (DailyMed; accessed December 2026)",
     "FDA acetaminophen labeling (DailyMed)",
     "BNF Paracetamol monograph",
@@ -4367,6 +4734,7 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/paracetamol.md",
    "sections": [
     "Dosing",
+    "IV (US label)",
     "Contraindications",
     "Key warnings",
     "Overdose",
@@ -4381,9 +4749,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Paxil CR (September 2026) labeling (openFDA; accessed December 2026)",
     "FDA Paxil (paroxetine hydrochloride tablets and oral suspension) labeling (accessdata.fda.gov, 2021, 2023 and 2024 revisions), including boxed warning",
     "FDA Paxil CR (paroxetine extended-release tablets) labeling (accessdata.fda.gov, 2024)",
     "FDA generic paroxetine tablets labeling (DailyMed)"
@@ -4409,9 +4778,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (UK sore-throat dosing shown; US labels use different regimens — check the label)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA penicillin V potassium tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "NICE NG84 Sore throat (acute): antimicrobial prescribing (2018), Table 1",
     "BNF phenoxymethylpenicillin monograph (dosing in specific populations)",
     "FDA generic penicillin V potassium tablets and oral solution labeling (DailyMed)"
@@ -4469,6 +4839,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Actos (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA pioglitazone (Actos) labeling (DailyMed / accessdata.fda.gov), including boxed warning (congestive heart failure)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pioglitazone.md",
@@ -4495,6 +4866,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA propranolol tablets labeling (openFDA; accessed December 2026)",
     "FDA propranolol hydrochloride tablets labeling (DailyMed; accessdata.fda.gov 2007 and Inderal 2011 labels)",
     "FDA Inderal XL and InnoPran XL (propranolol extended-release capsules) labeling (accessdata.fda.gov; DailyMed), including boxed warning"
    ],
@@ -4522,6 +4894,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA pyrazinamide tablets (March 2026) labeling (openFDA; accessed December 2026)",
     "FDA pyrazinamide tablets labeling (ANI, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/pyrazinamide.md",
@@ -4547,6 +4920,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA rifampin capsules (September 2026) labeling (openFDA; accessed December 2026)",
     "UK SmPC Rifampicin 300 mg capsules (accessed December 2026)",
     "FDA Rifadin labeling (Sanofi, DailyMed; accessed December 2026)",
     "NICE NG33 Tuberculosis"
@@ -4571,9 +4945,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and EU renal cut-offs and some durations differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Xarelto (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA rivaroxaban (Xarelto) tablets and oral suspension labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)",
     "EMA Xarelto SmPC (10 mg, 15 mg and 20 mg film-coated tablets)",
     "EHRA Practical Guide on the use of NOACs/DOACs in patients with atrial fibrillation"
@@ -4599,9 +4974,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; UK SmPCs add 40 mg-specific contraindications)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Crestor (September 2026) labeling (openFDA; accessed December 2026)",
     "FDA rosuvastatin (Crestor) labeling (accessdata.fda.gov; 2024 and later revisions)",
     "UK rosuvastatin film-coated tablets SmPCs (emc), including 40 mg products"
    ],
@@ -4626,9 +5002,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA albuterol HFA (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Ventolin HFA labeling (DailyMed; accessed December 2026)",
     "Global Initiative for Asthma (GINA) 2024",
     "FDA albuterol labeling; BNF Salbutamol"
@@ -4654,6 +5031,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Ozempic (July 2026) labeling (openFDA; accessed December 2026)",
     "FDA Ozempic (semaglutide injection) labeling (accessdata.fda.gov, 2017, 2025 and 2026 revisions), including boxed warning",
     "FDA Wegovy (semaglutide injection and tablets) labeling, DailyMed version 19, June 2026",
     "FDA Rybelsus and Ozempic tablets labeling, DailyMed version 14, August 2026",
@@ -4685,6 +5063,7 @@
    "last_reviewed": "2026-10-19",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zoloft labeling (openFDA; accessed December 2026)",
     "FDA sertraline labeling (incl. boxed warning)",
     "NICE NG222 Depression in adults",
     "LactMed: Sertraline"
@@ -4734,9 +5113,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; age-based dosing differs between US and EU)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Viagra (November 2023) labeling (openFDA; accessed December 2026)",
     "FDA sildenafil citrate (Viagra) tablets labeling",
     "FDA sildenafil (Revatio) labeling (pulmonary arterial hypertension)",
     "EMA Viagra SmPC"
@@ -4762,9 +5142,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; UK dose limits with interacting drugs differ — check the SmPC)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zocor (March 2025) labeling (openFDA; accessed December 2026)",
     "FDA simvastatin (Zocor) labeling (accessdata.fda.gov, 2022 and 2023 revisions; DailyMed)",
     "FDA generic simvastatin tablets labeling (DailyMed)"
    ],
@@ -4789,9 +5170,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Januvia (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA sitagliptin (Januvia) tablets labeling",
     "EMA Januvia SmPC",
     "ADA Standards of Care in Diabetes (current year)"
@@ -4820,6 +5202,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Epclusa (June 2024) labeling (openFDA; accessed December 2026)",
     "FDA Epclusa labeling (Gilead, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/sofosbuvir-velpatasvir.md",
@@ -4845,6 +5228,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Aldactone labeling (DailyMed; accessed December 2026)",
     "ESC 2021 Heart Failure Guideline",
     "NICE NG136 Hypertension (resistant hypertension step 4)",
     "FDA spironolactone labeling"
@@ -4869,9 +5253,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and UK maximum daily oral doses differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Imitrex tablets (December 2025) labeling (openFDA; accessed December 2026)",
     "FDA sumatriptan (Imitrex) tablets, injection and nasal spray labeling",
     "BNF sumatriptan monograph; UK SmPC (sumatriptan tablets)",
     "NICE CG150 Headaches in over 12s: diagnosis and management (updated 2021)",
@@ -4900,6 +5285,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA tamsulosin capsules labeling (openFDA; accessed December 2026)",
     "FDA tamsulosin (Flomax) labeling",
     "BNF tamsulosin hydrochloride monograph; UK SmPC (tamsulosin modified-release capsules)",
     "NICE CG97 Lower urinary tract symptoms in men: management (updated 2015)"
@@ -4953,6 +5339,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA terbinafine tablets (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA Lamisil (terbinafine hydrochloride) tablets labeling (accessdata.fda.gov, 2012, 2017 and 2019 revisions)",
     "FDA generic terbinafine tablets labeling (DailyMed)"
    ],
@@ -4977,9 +5364,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA hydrochlorothiazide, chlorthalidone (December 2026) and indapamide (May 2026) labeling (openFDA; accessed December 2026)",
     "NICE NG136 Hypertension in adults (2019, updated 2023)",
     "2017 ACC/AHA High Blood Pressure Guideline",
     "FDA hydrochlorothiazide and chlorthalidone labeling; FDA 2020 label update on non-melanoma skin cancer (hydrochlorothiazide)",
@@ -5035,6 +5423,7 @@
    "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Spiriva Respimat (August 2026) labeling (openFDA; accessed December 2026)",
     "FDA Spiriva Respimat labeling (Boehringer Ingelheim, DailyMed; accessed December 2026)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/tiotropium.md",
@@ -5056,9 +5445,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA tizanidine (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA Zanaflex (tizanidine hydrochloride) capsules and tablets labeling (accessdata.fda.gov, 2013, 2024 and 2025 revisions; DailyMed)",
     "FDA generic tizanidine tablets and capsules labeling (DailyMed)"
    ],
@@ -5083,9 +5473,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (UK/EU Pregnancy Prevention Programme requirements are region-specific)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Topamax (March 2026) labeling (openFDA; accessed December 2026)",
     "FDA topiramate (Topamax) tablets and sprinkle capsules labeling",
     "MHRA Drug Safety Update (June 2024) — topiramate: introduction of new safety measures, including a Pregnancy Prevention Programme",
     "EMA DHPC — topiramate: new restrictions to prevent exposure during pregnancy"
@@ -5111,9 +5502,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and UK oral regimens and renal tables differ)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA tranexamic acid tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA tranexamic acid tablets (Lysteda) labeling",
     "FDA tranexamic acid injection (Cyklokapron) labeling, including boxed warning (intravenous use only)",
     "FDA update to health care professionals — risk of inadvertent intrathecal (spinal) administration of tranexamic acid injection",
@@ -5143,6 +5535,7 @@
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA trazodone tablets labeling (openFDA; accessed December 2026)",
     "FDA trazodone hydrochloride tablets labeling (DailyMed / accessdata.fda.gov), including boxed warning"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/trazodone.md",
@@ -5165,10 +5558,11 @@
     "Trimethoprim, co-trimoxazole"
    ],
    "folder": "medicines/monographs",
-   "region": "UK (dosing); global (safety)",
+   "region": "UK and US (dosing); global (safety)",
    "last_reviewed": "2026-10-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA trimethoprim tablets labeling (openFDA; accessed December 2026)",
     "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
     "BNF trimethoprim and co-trimoxazole monographs; MHRA advice on co-trimoxazole restrictions",
     "FDA sulfamethoxazole/trimethoprim (Bactrim) labeling"
@@ -5193,9 +5587,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown for valaciclovir; INN \"valaciclovir\"/\"aciclovir\", US \"valacyclovir\"/\"acyclovir\")",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Valtrex (October 2026) labeling (openFDA; accessed December 2026)",
     "FDA valacyclovir (Valtrex) tablets labeling",
     "UK valaciclovir and aciclovir tablets SmPCs (emc)"
    ],
@@ -5203,6 +5598,7 @@
    "sections": [
     "Dosing (valaciclovir, adult, normal renal function, FDA)",
     "Renal impairment — herpes zoster example (FDA)",
+    "Renal impairment — other adult uses (FDA)",
     "Contraindications",
     "Warnings / boxed warnings",
     "Major interactions",
@@ -5221,9 +5617,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA divalproex delayed-release (December 2026) labeling (openFDA; accessed December 2026)",
     "Epilim SmPC (emc, UK; accessed December 2026)",
     "FDA Depakote labeling (DailyMed; accessed December 2026)",
     "MHRA Drug Safety Updates on valproate (2018, 2024)",
@@ -5247,9 +5644,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Effexor XR (August 2023) labeling (openFDA; accessed December 2026)",
     "FDA venlafaxine extended-release capsules (Effexor XR) labeling, including boxed warning (suicidal thoughts and behaviors)",
     "FDA venlafaxine immediate-release tablets labeling",
     "MHRA review of venlafaxine cardiovascular safety and toxicity in overdose (2004–2006)",
@@ -5276,9 +5674,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA warfarin tablets (December 2026) labeling (openFDA; accessed December 2026)",
     "Warfarin 5 mg SmPC (emc, UK; accessed December 2026)",
     "FDA Jantoven labeling (DailyMed; accessed December 2026)",
     "FDA warfarin labeling",
@@ -5303,9 +5702,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US zolpidem dosing shown; zopiclone is not marketed in the US — eszopiclone is a related US product)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-24",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA zolpidem tablets (November 2026) and Ambien CR (February 2025) labeling (openFDA; accessed December 2026)",
     "FDA zolpidem tartrate (Ambien, Ambien CR) labeling, including boxed warning (complex sleep behaviors)",
     "FDA Drug Safety Communication (2013) — lower recommended dose of zolpidem for women",
     "UK zolpidem and zopiclone SmPCs (emc)"

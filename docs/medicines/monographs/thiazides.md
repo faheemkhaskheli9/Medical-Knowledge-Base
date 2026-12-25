@@ -1,8 +1,9 @@
 ---
 title: Thiazide and thiazide-like diuretics
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA hydrochlorothiazide, chlorthalidone (December 2026) and indapamide (May 2026) labeling (openFDA; accessed December 2026)
   - NICE NG136 Hypertension in adults (2019, updated 2023)
   - 2017 ACC/AHA High Blood Pressure Guideline
   - FDA hydrochlorothiazide and chlorthalidone labeling; FDA 2020 label update on non-melanoma skin cancer (hydrochlorothiazide)
@@ -19,7 +20,7 @@ region: global
 ## Dosing (adult, oral, once daily in the morning)
 | Drug | Hypertension dose |
 |------|-------------------|
-| Indapamide | 2.5 mg, or 1.5 mg modified-release (NICE preferred thiazide-like option) |
+| Indapamide | UK: 2.5 mg, or 1.5 mg modified-release (NICE preferred thiazide-like option). US label: start 1.25 mg; after 4 weeks 2.5 mg, then 5 mg if needed (little extra effect, more low sodium) |
 | Chlortalidone | 12.5–25 mg (guidelines; the older US label starts at 25 mg, up to 100 mg) |
 | Hydrochlorothiazide | 12.5–25 mg (max 50 mg; higher doses add adverse effects more than BP lowering) |
 | Bendroflumethiazide | 2.5 mg (NICE: continue if already stable on it, otherwise prefer thiazide-like) |

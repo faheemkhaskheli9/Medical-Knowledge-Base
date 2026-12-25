@@ -1,8 +1,9 @@
 ---
 title: Baclofen
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA baclofen tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA baclofen tablets labeling
   - FDA baclofen oral suspension (Ozobax) labeling
   - FDA intrathecal baclofen (Lioresal Intrathecal, Gablofen) labeling, including boxed warning (abrupt discontinuation)

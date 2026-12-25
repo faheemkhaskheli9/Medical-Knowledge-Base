@@ -1,8 +1,9 @@
 ---
 title: Metformin
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA metformin tablets (December 2026) labeling (openFDA; accessed December 2026)
   - Metabet SR SmPC (emc, UK; accessed December 2026)
   - FDA metformin labeling (DailyMed; accessed December 2026)
   - FDA metformin labeling (2016 renal update)
@@ -19,6 +20,7 @@ region: global
 
 ## Dosing (adult, immediate release)
 - Start 500 mg PO once or twice daily with meals (or 850 mg once daily); increase gradually to reduce GI effects.
+- Children 10 years and over (US label): start 500 mg twice daily with meals; increase by 500 mg weekly; max 2000 mg/day.
 - Max: 2550 mg/day IR (US label); 2000 mg/day extended release.
 
 ## Renal function (eGFR, mL/min/1.73 m²)

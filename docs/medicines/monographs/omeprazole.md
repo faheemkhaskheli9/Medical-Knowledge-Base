@@ -1,8 +1,9 @@
 ---
 title: Omeprazole (proton pump inhibitors)
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA omeprazole delayed-release capsules (December 2026) labeling (openFDA; accessed December 2026)
   - Omeprazole 10 mg SmPC (emc, UK; accessed December 2026)
   - FDA omeprazole labeling (DailyMed; accessed December 2026)
   - FDA omeprazole labeling
@@ -22,6 +23,8 @@ region: global
 | Peptic ulcer | 20–40 mg once daily for 4–8 weeks |
 | *H. pylori* eradication | Twice daily as part of combination therapy per local guideline (bismuth quadruple therapy commonly first-line) |
 | NSAID ulcer prophylaxis | 20 mg once daily |
+
+US label: symptomatic GERD 20 mg once daily for up to 4 weeks; gastric ulcer 40 mg once daily for 4–8 weeks; hypersecretory conditions start 60 mg once daily. Healed esophagitis maintenance is 20 mg once daily, or **10 mg once daily in liver impairment (Child-Pugh A–C) and in Asian patients**.
 
 Take 30–60 minutes **before breakfast**. Review need regularly and step down/deprescribe when appropriate.
 

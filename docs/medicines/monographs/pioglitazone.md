@@ -3,6 +3,7 @@ title: Pioglitazone
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Actos (December 2026) labeling (openFDA; accessed December 2026)
   - FDA pioglitazone (Actos) labeling (DailyMed / accessdata.fda.gov), including boxed warning (congestive heart failure)
 region: global (US dosing shown)
 ---
@@ -14,7 +15,7 @@ region: global (US dosing shown)
 ## Dosing (adult, FDA Actos label)
 | Population | Dose |
 |------------|------|
-| Adult without heart failure | Start 15 mg or 30 mg once daily (older label wording; confirm in the current label); titrate in 15 mg steps based on HbA1c |
+| Adult without heart failure | Start 15 mg or 30 mg once daily; titrate in 15 mg steps based on HbA1c |
 | Maximum | 45 mg once daily |
 | NYHA Class I or II heart failure | Start 15 mg once daily |
 | With gemfibrozil or other strong CYP2C8 inhibitors | Maximum 15 mg daily |
@@ -24,29 +25,34 @@ Tablets: 15 mg, 30 mg, 45 mg.
 
 ## Contraindications
 - **Initiation in established NYHA Class III or IV heart failure.**
-- Other contraindications: see label.
+- Hypersensitivity to pioglitazone.
 - Do not use in patients with **active bladder cancer** (label warning).
 
 ## Warnings / boxed warnings
 - **Boxed warning — congestive heart failure:** thiazolidinediones, including pioglitazone, cause or worsen heart failure in some patients. Not recommended in symptomatic heart failure. After starting or increasing the dose, monitor for fluid retention (weight gain, oedema) and heart-failure signs; if heart failure develops, manage it and consider stopping or reducing pioglitazone.
 - **Urinary bladder tumours:** possible increased risk; do not use in active bladder cancer, and weigh benefit against unknown recurrence risk in patients with a history of bladder cancer.
-- Hepatic effects, fractures and macular oedema have their own label sections — see label.
+- **Liver:** test before starting; use with caution if abnormal. Routine tests are not needed without liver disease.
+- **Fractures:** more common in women (5.1% vs 2.5% with placebo in PROactive).
+- **Macular oedema:** report blurred vision promptly.
+- **Hypoglycaemia** with insulin or sulfonylureas.
 
 ## Major interactions
 | Drug | Effect / action |
 |------|-----------------|
 | Gemfibrozil and other strong CYP2C8 inhibitors | Pioglitazone exposure increased about 3-fold — maximum 15 mg daily |
-| Other interactions (including insulin and insulin secretagogues) | See label and [major interactions](../../interactions/major-interactions.md) |
+| Insulin, sulfonylureas | Hypoglycaemia — their dose may need reducing |
+| Rifampicin (CYP2C8 inducer), topiramate | Lower pioglitazone levels — monitor glucose |
+| Other interactions | See label and [major interactions](../../interactions/major-interactions.md) |
 
 ## Adverse effects
 - Common: see label (fluid retention, weight gain and oedema are highlighted in the warnings).
 - Serious: new or worsening heart failure, bladder tumours.
 
 ## Pregnancy / lactation
-See label and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
+Can restart ovulation in some women who were not ovulating: discuss contraception. See label and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
-HbA1c; weight, oedema and symptoms of heart failure after starting or increasing the dose; history of bladder cancer (label warning); liver tests and other monitoring per label.
+HbA1c; weight, oedema and symptoms of heart failure after starting or increasing the dose; history of bladder cancer (label warning); liver tests before starting.
 
 ## Overdose / antidote
 See label and [antidotes](../../toxicology/antidotes.md).

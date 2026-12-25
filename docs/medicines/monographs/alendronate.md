@@ -1,8 +1,9 @@
 ---
 title: Alendronate (bisphosphonates)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Fosamax (March 2026) labeling (openFDA; accessed December 2026)
   - FDA alendronate sodium (Fosamax) labeling (administration, renal impairment, warnings)
   - BNF alendronic acid monograph
   - NICE TA464 Bisphosphonates for treating osteoporosis (2017)
@@ -37,7 +38,7 @@ Correct hypocalcemia and vitamin D deficiency before starting; ensure adequate c
 ## Warnings
 - **Upper GI injury:** esophagitis, ulcers and erosions — usually from incorrect administration. Stop and seek review for new heartburn, pain on swallowing or retrosternal pain.
 - **Osteonecrosis of the jaw (ONJ):** risk higher with cancer, chemotherapy, corticosteroids, poor oral hygiene and invasive dental work. Dental check before starting if risk factors.
-- **Atypical femoral fractures** with long-term use — report new thigh, hip or groin pain.
+- **Atypical fractures** of the femur and, less often, other bones (US label, February 2026), mainly with long-term use — report new thigh, hip or groin pain.
 - Osteonecrosis of the external auditory canal (rare).
 - Severe bone, joint or muscle pain — consider stopping.
 - **Duration:** reassess the need after about 5 years of oral therapy; a drug holiday may be appropriate for lower-risk patients (FDA, ASBMR).

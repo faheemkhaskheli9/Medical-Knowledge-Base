@@ -1,8 +1,9 @@
 ---
 title: Gliclazide (sulfonylureas)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Diamicron 80 mg tablets SmPC, February 2020 (emc; accessed December 2026)
   - BNF gliclazide monograph; UK SmPC (gliclazide tablets and modified-release tablets)
   - FDA glimepiride (Amaryl) and glipizide (Glucotrol, Glucotrol XL) labeling
   - NICE NG28 Type 2 diabetes in adults: management (updated 2022)
@@ -38,6 +39,7 @@ Type 2 diabetes when metformin is contraindicated or not tolerated, or as add-on
 ## Warnings
 - **Hypoglycemia** — may be severe and prolonged; higher risk with missed meals, alcohol, exercise, older age, renal or hepatic impairment, and interacting drugs. Driving rules apply (e.g. DVLA in the UK).
 - **G6PD deficiency:** hemolytic anemia — consider a non-sulfonylurea alternative.
+- **Fluoroquinolones** (e.g. [ciprofloxacin](ciprofloxacin.md)): high or low glucose, especially in older adults — monitor.
 - Weight gain.
 - **Sick-day rules:** during illness with poor intake, the dose may need to be reduced or withheld — check glucose more often (UK "SADMANS" includes sulfonylureas).
 - Surgery and fasting: follow perioperative diabetes guidance.

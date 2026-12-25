@@ -3,6 +3,7 @@ title: Glecaprevir/pibrentasvir
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Mavyret (June 2025) labeling (openFDA; accessed December 2026)
   - FDA Mavyret labeling (AbbVie, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)
 ---
@@ -25,7 +26,14 @@ region: global (US and UK labelling differ where stated)
 | Genotype 1, previous protease inhibitor only | 12 weeks |
 | Liver or kidney transplant | 12 weeks (16 in some) |
 
-Child ≥ 3 years: weight-based. No change in renal impairment, including dialysis.
+| Child ≥ 3 years, weight | Once-daily dose, with food |
+|---|---|
+| Under 20 kg | 150 mg/60 mg (3 pellet packets) |
+| 20 to under 30 kg | 200 mg/80 mg (4 packets) |
+| 30 to under 45 kg | 250 mg/100 mg (5 packets) |
+| 45 kg or more, or ≥ 12 years | Adult dose |
+
+No change in renal impairment, including dialysis.
 
 ## Contraindications
 - **Moderate or severe hepatic impairment (Child-Pugh B or C), or any previous decompensation.**

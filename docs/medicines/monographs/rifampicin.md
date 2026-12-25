@@ -3,6 +3,7 @@ title: Rifampicin (rifampin)
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA rifampin capsules (September 2026) labeling (openFDA; accessed December 2026)
   - UK SmPC Rifampicin 300 mg capsules (accessed December 2026)
   - FDA Rifadin labeling (Sanofi, DailyMed; accessed December 2026)
   - NICE NG33 Tuberculosis
@@ -27,7 +28,7 @@ region: global (US and UK labelling differ where stated)
 Regimens: [tuberculosis](../../conditions/tuberculosis.md).
 
 ## Contraindications
-Rifamycin hypersensitivity; jaundice (UK). With several antivirals, including atazanavir, darunavir, saquinavir, cabotegravir and lenacapavir (US label).
+Rifamycin hypersensitivity; jaundice (UK). With several antivirals, including atazanavir, darunavir, saquinavir, fostemsavir, cabotegravir and lenacapavir (US label). **Praziquantel** (US label): stop rifampicin 4 weeks before; it can restart 1 day after praziquantel.
 
 ## Warnings
 - Hepatotoxicity, higher with isoniazid or liver disease.

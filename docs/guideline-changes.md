@@ -13,6 +13,11 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 
 | Year | Topic | Change | Source |
 |------|-------|--------|--------|
+| 2026 | Metoclopramide, US label | Diabetic gastroparesis: avoid more than 12 weeks in total; renal, hepatic and CYP2D6 dose tables (check the current label) | FDA Reglan label, February 2026 |
+| 2025 | Valaciclovir, US label | Severe skin reactions (SJS/TEN, DRESS, AGEP) added as a warning and contraindication | FDA Valtrex label, November 2025 |
+| 2026 | Falciparum malaria, artemether–lumefantrine | CDC extended the course from 3 days (6 doses) to **5 days (10 doses)** in August 2026; the FDA label still gives 3 days | CDC treatment tables, 17 August 2026 |
+| 2025 | Dengue and other arboviral diseases | First WHO global guideline: no NSAIDs at any severity; no corticosteroids; capillary refill and lactate to guide IV fluids | WHO July 2025 |
+| 2026 | Typhoid, first-line treatment (US) | CDC names **Iraq as well as Pakistan**, and patients with no travel abroad: azithromycin if uncomplicated, a carbapenem if complicated. No fluoroquinolone before culture results | CDC, 16 December 2026 |
 | 2026 | EU AI Act dates | "AI Omnibus" in force 27 July 2026: high-risk duties move to 2 December 2027 (stand-alone systems) and 2 August 2028 (AI in products such as medical devices) | Regulation (EU) 2026/1744; European Commission |
 | 2026 | FDA clinical decision support | Final guidance reissued 29 January 2026; allows a single recommendation, under enforcement discretion, when only one is clinically appropriate | FDA |
 | 2026 | GLP-1 receptor agonists, US | Class labelling changes for a rare, serious eye condition | FDA, 9 November 2026 |
@@ -39,6 +44,9 @@ Changes that commonly cause outdated answers. Add new entries at the top.
 | 2025 | Sepsis, UK | NICE NG253: 250 mL crystalloid boluses, reassess each, senior advice after 1,000 mL | NICE NG253 |
 | 2025 | Acute coronary syndromes, US | Add a non-statin if LDL-C ≥ 70 mg/dL on maximal statin; reasonable at 55–69 mg/dL | ACC/AHA 2025 |
 | 2024 | Hepatitis B | WHO broadened treatment: APRI > 0.5, or HBV DNA > 2,000 IU/mL with raised ALT | WHO, March 2024 |
+| 2025 | Bipolar disorder, UK | NICE CG185 updated with MHRA valproate limits: no new starts under age 55 without 2 specialists agreeing; contraception advice for men | NICE CG185 (September 2025) |
+| 2025 | Endometriosis, UK | Relugolix–estradiol–norethisterone and linzagolix with add-back therapy recommended as options after medical or surgical treatment | NICE TA1057, TA1067 |
+| 2024 | Endometriosis, UK | Transvaginal ultrasound for all with suspected disease, even if examination is normal; a normal scan does not exclude it | NICE NG73 (November 2024) |
 | 2026 | Diabetes | ADA Standards 2027: CGM recommended for all people with diabetes | ADA, December 2026 |
 | 2026 | Orforglipron (Foundayo) | New oral GLP-1 RA in the US: weight management (April 2026), type 2 diabetes (December 2026) | FDA |
 | 2026 | COPD | GOLD 2027: LAMA preferred first for group A; GOLD 2026 lowered the group E exacerbation threshold | GOLD key changes |

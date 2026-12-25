@@ -1,8 +1,9 @@
 ---
 title: Opioids (morphine, oxycodone, tramadol, codeine)
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA morphine, tramadol and codeine (November–December 2026) and Oxaydo (oxycodone, January 2026) labeling (openFDA; accessed December 2026)
   - Codeine phosphate 30 mg, morphine oral solution and tramadol SmPCs (emc, UK; accessed December 2026)
   - FDA labeling for morphine ER, OxyContin and tramadol (DailyMed; accessed December 2026)
   - CDC Clinical Practice Guideline for Prescribing Opioids for Pain (2022)
@@ -18,10 +19,10 @@ region: global
 ## Starting doses — opioid-naive adults (oral, immediate release)
 | Drug | Typical start | Notes |
 |------|---------------|-------|
-| Morphine | 5–10 mg every 4 h as needed (2.5–5 mg in older/frail) | Avoid in severe renal impairment (active metabolites) |
-| Oxycodone | 5 mg every 4–6 h as needed | ~1.5× potency of oral morphine |
-| Tramadol | 50–100 mg every 4–6 h | Max 400 mg/day; **age > 75 years: max 300 mg/day**; CrCl < 30 mL/min: every 12 h, max 200 mg/day; severe liver impairment: 50 mg every 12 h (US label) |
-| Codeine | 30–60 mg every 4–6 h (UK SmPC: at least 6 h apart, for up to 3 days) | Max 240 mg/day; avoid in children < 12 and CYP2D6 ultrarapid metabolizers |
+| Morphine | 5–10 mg every 4 h as needed (2.5–5 mg in older/frail). US tablet label: 15–30 mg every 4 h | Avoid in severe renal impairment (active metabolites) |
+| Oxycodone | 5 mg every 4–6 h as needed (US label range 5–15 mg) | ~1.5× potency of oral morphine |
+| Tramadol | 50–100 mg every 4–6 h | US label, when rapid relief is not needed: start 25 mg/day and build up over days to 50 mg four times daily. Max 400 mg/day; **age > 75 years: max 300 mg/day**; CrCl < 30 mL/min: every 12 h, max 200 mg/day; severe liver impairment: 50 mg every 12 h (US label) |
+| Codeine | 30–60 mg every 4–6 h (US label: 15–60 mg every 4 h; UK SmPC: at least 6 h apart, for up to 3 days) | Max 240 mg/day; avoid in children < 12 and CYP2D6 ultrarapid metabolizers |
 
 Long-acting/extended-release products and **fentanyl patches are not for opioid-naive patients** or acute pain.
 

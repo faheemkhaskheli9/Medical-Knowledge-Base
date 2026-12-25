@@ -1,8 +1,9 @@
 ---
 title: Antipsychotics
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA quetiapine, olanzapine, risperidone, aripiprazole, haloperidol and clozapine (November–December 2026) labeling (openFDA; accessed December 2026)
   - Clozaril SmPC (emc, UK; accessed December 2026)
   - FDA haloperidol, Seroquel and Clozaril labeling (DailyMed; accessed December 2026)
   - FDA antipsychotic labeling (boxed warning in dementia)
@@ -14,6 +15,18 @@ region: global
 # Antipsychotics
 
 **ATC:** N05A. Second-generation: risperidone, olanzapine, quetiapine, aripiprazole, clozapine. First-generation: haloperidol, chlorpromazine.
+
+## Adult oral doses (US labels, immediate release)
+| Drug | Schizophrenia | Bipolar mania | Adjust |
+|------|---------------|---------------|--------|
+| Quetiapine | Start 25 mg twice daily; 150–750 mg/day | 400–800 mg/day (bipolar depression: 300 mg at bedtime) | Older adults: start 50 mg/day. Liver: start 25 mg/day. Strong CYP3A4 inhibitor: one sixth of the dose, then back up when it is stopped |
+| Olanzapine | Start 5–10 mg once daily; target 10 mg; max 20 mg/day | Start 10–15 mg once daily; 5–20 mg/day | Start 5 mg if frail or prone to low blood pressure |
+| Risperidone | Start 2 mg/day; 4–8 mg/day | Start 2–3 mg/day; 1–6 mg/day | Severe kidney or liver impairment: start 0.5 mg twice daily |
+| Aripiprazole | 10–15 mg once daily; max 30 mg | 15 mg once daily; max 30 mg | CYP2D6 poor metabolizer: half the dose |
+| Haloperidol | 0.5–2 mg two or three times daily (moderate); 3–5 mg (severe) | — | Older or frail: 0.5–2 mg two or three times daily |
+| Clozapine | Start 12.5 mg once or twice daily; target 150–225 mg twice daily by 2 weeks; max 450 mg twice daily | — | Specialist only; if interrupted, re-titrate per label |
+
+Haloperidol 0.5–5 mg above is per dose. Increase slowly and use the lowest effective dose. Doses for children differ: see the label.
 
 ## Contraindications
 - **Haloperidol:** Parkinson's disease, dementia with Lewy bodies, coma or severe CNS depression.

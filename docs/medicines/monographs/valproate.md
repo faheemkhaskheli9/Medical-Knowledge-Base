@@ -1,8 +1,9 @@
 ---
 title: Valproate (sodium valproate, valproic acid)
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA divalproex delayed-release (December 2026) labeling (openFDA; accessed December 2026)
   - Epilim SmPC (emc, UK; accessed December 2026)
   - FDA Depakote labeling (DailyMed; accessed December 2026)
   - MHRA Drug Safety Updates on valproate (2018, 2024)
@@ -20,6 +21,8 @@ region: global
 
 ## Dosing (epilepsy, adult — specialist-initiated)
 Start ~10–15 mg/kg/day in divided doses; increase gradually; usual maintenance 20–30 mg/kg/day. Typical trough level 50–100 mg/L (correlates poorly with effect).
+
+US label (divalproex): increase by 5–10 mg/kg/day each week; **maximum 60 mg/kg/day**. Mania: start 750 mg/day in divided doses, trough 50–125 mcg/mL. Migraine prevention: start 250 mg twice daily, max 1,000 mg/day. Low platelets become much more likely at troughs above 110 mcg/mL (females) or 135 mcg/mL (males).
 
 ## Contraindications
 - Liver disease or significant liver dysfunction (UK: also a family history of severe liver dysfunction); **POLG mitochondrial disorders**; **urea cycle disorders**; hypersensitivity; porphyria (UK).

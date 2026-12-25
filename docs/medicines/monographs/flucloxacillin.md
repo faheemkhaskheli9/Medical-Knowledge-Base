@@ -1,8 +1,9 @@
 ---
 title: Flucloxacillin
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Flucloxacillin 500 mg capsules SmPC, December 2024 (emc; accessed December 2026)
   - UK flucloxacillin capsules and oral solution SmPCs (emc)
   - EMA PRAC assessment and EU flucloxacillin SmPC update — high anion gap metabolic acidosis with paracetamol
 region: UK/EU (not marketed in the US — dicloxacillin is the nearest US equivalent; local antimicrobial guidance applies)
@@ -17,8 +18,10 @@ region: UK/EU (not marketed in the US — dicloxacillin is the nearest US equiva
 |--------------------|------|
 | Oral, adult | 250 mg four times daily; in serious infections the dose may be doubled (500 mg four times daily) |
 | IV/IM, children, and severe infections (e.g. osteomyelitis, endocarditis) | Use the SmPC and local guidance — higher, weight-based or specialist regimens |
+| Osteomyelitis, endocarditis (SmPC) | Up to 8 g daily in divided doses every 6–8 hours — specialist care |
+| Children (SmPC) | Under 2 years: 62.5 mg four times daily; 2–10 years: 125 mg four times daily. BNFc doses may be higher |
 | Hepatic impairment | No dose reduction needed, but caution (higher risk of hepatic reactions) |
-| Severe renal impairment | Consider dose reduction or longer interval (check SmPC) |
+| CrCl under 10 mL/min | Consider a lower dose or longer interval; maximum 1 g every 8–12 hours. No extra dose after dialysis |
 
 - Take oral doses on an empty stomach — 1 hour before food or 2 hours after.
 - Duration by indication, per local guidance (e.g. NICE cellulitis guidance).
@@ -31,13 +34,14 @@ region: UK/EU (not marketed in the US — dicloxacillin is the nearest US equiva
 - **Hepatitis and cholestatic jaundice:** not dose- or route-related; onset may be **delayed up to 2 months after treatment**; rarely fatal. Higher risk in people over 50 years, with hepatic dysfunction or serious underlying disease, and with prolonged courses (more than 14 days).
 - **High anion gap metabolic acidosis (pyroglutamic/5-oxoproline acidosis) with paracetamol:** EU SmPC warning — caution with concomitant [paracetamol](paracetamol.md), especially in severe renal impairment, sepsis or malnutrition and at maximum paracetamol doses. Monitor acid-base status (urinary 5-oxoproline); acidosis may persist if flucloxacillin continues after paracetamol stops.
 - **Severe cutaneous reactions** and anaphylaxis; ***C. difficile*-associated diarrhoea.**
-- Hypokalaemia reported with high IV doses; sodium load in IV preparations.
+- **Hypokalaemia,** possibly life-threatening, especially at high doses: monitor potassium; sodium load in IV preparations.
 
 ## Major interactions
 | Drug | Effect / action |
 |------|-----------------|
 | [Paracetamol](paracetamol.md) | High anion gap metabolic acidosis in at-risk patients — monitor |
 | Methotrexate ([weekly methotrexate](methotrexate.md)) | Reduced methotrexate excretion — toxicity |
+| Oral typhoid vaccine | May be inactivated |
 | Probenecid | Higher flucloxacillin levels |
 | Voriconazole | Flucloxacillin may lower voriconazole levels — monitor |
 | [Warfarin](warfarin.md) | INR changes reported with penicillins — monitor |

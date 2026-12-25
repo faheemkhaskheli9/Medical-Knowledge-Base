@@ -1,8 +1,9 @@
 ---
 title: Lithium
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA lithium carbonate extended-release (November 2026) labeling (openFDA; accessed December 2026)
   - FDA lithium carbonate labeling (DailyMed); Priadel SmPC (emc, UK; accessed December 2026)
   - NICE CG185 Bipolar disorder
   - BNF Lithium; NPSA lithium safety alert
@@ -20,6 +21,12 @@ region: global
 - **Targets differ:** US label 0.8–1.2 mEq/L in acute mania, 0.8–1.0 mEq/L for maintenance; UK Priadel once daily 0.7–1.0 mmol/L at 12 h. (1 mEq/L = 1 mmol/L.) Never above 1.5 mmol/L.
 - Check 1 week after starting/dose change, weekly until stable, then every 3 months in the first year, then every 6 months (more often in older adults, interacting drugs, or renal impairment).
 - Brands are not interchangeable — prescribe by brand.
+
+## Dosing (US label, extended-release tablets, adults)
+- Acute mania: usually 1800 mg/day (900 mg twice daily or 600 mg three times daily).
+- Long-term: usually 900–1200 mg/day in 2–3 doses.
+- This label gives 1–1.5 mEq/L in acute mania and 0.6–1.2 mEq/L long term; other US labels are lower (above). Always adjust to the level, not the dose alone. Start low in older adults.
+- Swallow extended-release tablets whole.
 
 ## Contraindications
 - **UK SmPC (Priadel):** severe renal impairment, cardiac disease or heart failure, untreated hypothyroidism, breastfeeding, low sodium or dehydration, Addison's disease, **Brugada syndrome** or family history of it.

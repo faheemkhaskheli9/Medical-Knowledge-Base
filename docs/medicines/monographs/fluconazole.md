@@ -1,8 +1,9 @@
 ---
 title: Fluconazole
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Diflucan (April 2026) labeling (openFDA; accessed December 2026)
   - FDA fluconazole (Diflucan) labeling
   - FDA Drug Safety Communication 2011 (high-dose use in pregnancy and birth defects)
   - BNF fluconazole monograph
@@ -23,7 +24,7 @@ region: global
 | Esophageal candidiasis | 200 mg on day 1, then 100 mg once daily (up to 400 mg/day) for at least 3 weeks and 2 weeks after symptoms resolve (FDA) |
 | Renal impairment (CrCl ≤ 50 mL/min, multiple doses) | Normal loading dose, then 50% of the usual daily dose (FDA). Hemodialysis: full dose after each session. No adjustment for a single 150 mg dose |
 
-Serious systemic infections (candidemia, cryptococcal meningitis) need specialist dosing per IDSA guidance. Children: weight-based doses — use BNFc or the label.
+Cryptococcal meningitis (US label): 400 mg on day 1, then 200–400 mg once daily for 10–12 weeks after the cerebrospinal fluid is culture-negative. Specialist care; current guidelines start with other drugs. Candidemia: specialist dosing per IDSA guidance. Children: weight-based doses — use BNFc or the label.
 
 ## Contraindications
 - Co-administration with QT-prolonging drugs metabolised by CYP3A4: **pimozide, quinidine, erythromycin**, cisapride (FDA).
@@ -32,6 +33,7 @@ Serious systemic infections (candidemia, cryptococcal meningitis) need specialis
 ## Warnings
 - **Hepatotoxicity** (rarely fatal) — monitor LFTs with prolonged use; stop if liver injury develops.
 - **QT prolongation and torsades de pointes** — caution with other QT-prolonging drugs, hypokalemia, structural heart disease.
+- Adrenal insufficiency (reversible cases reported).
 - Anaphylaxis and severe skin reactions (SJS/TEN, DRESS).
 
 ## Interactions
@@ -44,6 +46,7 @@ Serious systemic infections (candidemia, cryptococcal meningitis) need specialis
 | Ciclosporin, tacrolimus, sirolimus | Raised levels — monitor drug levels |
 | Clopidogrel | Reduced activation (CYP2C19 inhibition) ([clopidogrel](clopidogrel.md)) |
 | Other QT-prolonging drugs (citalopram, methadone, macrolides, antipsychotics) | Torsades risk |
+| Voriconazole | Raised voriconazole levels — avoid together |
 | Rifampicin | Reduced fluconazole levels |
 
 ## Adverse effects

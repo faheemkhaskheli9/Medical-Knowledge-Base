@@ -1,8 +1,9 @@
 ---
 title: Famotidine (H2-receptor antagonists)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA famotidine tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA famotidine tablets labeling (dosing, renal impairment Table 2, CNS adverse reactions)
   - FDA famotidine OTC Drug Facts labeling
   - FDA 2020 request to withdraw all ranitidine products (NDMA)
@@ -37,6 +38,8 @@ Erosive esophagitis on 40 mg twice daily: max 40 mg once daily (CrCl 30–60) or
 
 UK doses differ in places — check the BNF. Children: weight-based — use the label or BNFc.
 
+- US 20 mg and 40 mg tablets are for people weighing 40 kg or more; smaller children need another formulation.
+
 ## Contraindications
 Hypersensitivity to famotidine or other H2-receptor antagonists.
 
@@ -48,7 +51,8 @@ Hypersensitivity to famotidine or other H2-receptor antagonists.
 ## Interactions
 | Drug | Effect |
 |------|--------|
-| Drugs that need gastric acid for absorption (e.g. ketoconazole, itraconazole, atazanavir, dasatinib, cefditoren) | Reduced absorption — avoid or separate per label |
+| Drugs that need gastric acid for absorption (e.g. ketoconazole, itraconazole, atazanavir, erlotinib, nilotinib, rilpivirine, ledipasvir/sofosbuvir) | Reduced absorption — follow that medicine's label |
+| Dasatinib, delavirdine, cefditoren, fosamprenavir | Not recommended together (FDA) |
 | Tizanidine | Famotidine weakly inhibits CYP1A2 — hypotension, bradycardia; avoid (FDA) |
 
 Unlike cimetidine, famotidine has few CYP-mediated interactions.

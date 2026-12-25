@@ -3,6 +3,7 @@ title: Ethambutol
 last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA ethambutol tablets (October 2026) labeling (openFDA; accessed December 2026)
   - Ethambutol 100 mg SmPC (emc, UK; accessed December 2026)
   - FDA ethambutol labeling (Marlex, DailyMed; accessed December 2026)
 region: global (US and UK labelling differ where stated)

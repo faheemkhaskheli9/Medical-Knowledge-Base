@@ -1,8 +1,9 @@
 ---
 title: Sildenafil (PDE5 inhibitors)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Viagra (November 2023) labeling (openFDA; accessed December 2026)
   - FDA sildenafil citrate (Viagra) tablets labeling
   - FDA sildenafil (Revatio) labeling (pulmonary arterial hypertension)
   - EMA Viagra SmPC

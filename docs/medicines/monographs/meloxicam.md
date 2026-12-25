@@ -1,8 +1,9 @@
 ---
 title: Meloxicam
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA meloxicam tablets (November 2026) labeling (openFDA; accessed December 2026)
   - FDA Mobic (meloxicam tablets) labeling (accessdata.fda.gov, 2021 and 2024 revisions), including boxed warning
   - FDA meloxicam oral suspension labeling (accessdata.fda.gov, 2024)
   - FDA generic meloxicam tablets and capsules labeling (DailyMed)
@@ -21,7 +22,7 @@ region: global (US dosing shown)
 | Haemodialysis | Maximum 7.5 mg per day |
 | Severe renal impairment (not on dialysis) | Not recommended (not studied) |
 | Mild to moderate hepatic impairment | No dose adjustment; severe hepatic impairment (Child-Pugh C) not adequately studied |
-| Juvenile rheumatoid arthritis | Label versions differ (weight-based 0.125 mg/kg up to 7.5 mg in older/generic labels; 2024 Mobic tablet label: 7.5 mg once daily only for children 60 kg or more) — see label |
+| Juvenile rheumatoid arthritis | 7.5 mg once daily if 60 kg or more; do not use tablets below 60 kg |
 | All patients | Lowest effective dose for the shortest duration consistent with treatment goals |
 
 - Meloxicam formulations (tablets, capsules, suspension, injection) are not all interchangeable mg-for-mg — check the product label.
@@ -34,6 +35,7 @@ region: global (US dosing shown)
 ## Warnings / boxed warnings
 - **Boxed warning — cardiovascular:** increased risk of serious thrombotic events (myocardial infarction, stroke), which can be fatal; may occur early in treatment and may increase with duration of use.
 - **Boxed warning — gastrointestinal:** bleeding, ulceration and perforation, which can be fatal.
+- Also: raised liver enzymes, hypertension, heart failure and oedema, hyperkalaemia, serious skin reactions including DRESS.
 - See [renal and hepatic dosing](../../special-populations/renal-hepatic.md) and [older adults](../../special-populations/older-adults.md).
 
 ## Major interactions
@@ -48,7 +50,7 @@ region: global (US dosing shown)
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: see label.
+- Common (5% or more): diarrhoea, dyspepsia, upper respiratory infection, influenza-like symptoms.
 - Serious: GI bleeding, ulceration and perforation; myocardial infarction and stroke; renal impairment; hypersensitivity and serious skin reactions.
 
 ## Pregnancy / lactation
@@ -58,7 +60,7 @@ Avoid from about 30 weeks of gestation (premature closure of the fetal ductus ar
 Blood pressure, renal function, signs of GI bleeding; lithium levels, methotrexate or ciclosporin toxicity when combined.
 
 ## Overdose / antidote
-No specific antidote; supportive care — see label and [antidotes](../../toxicology/antidotes.md).
+No specific antidote; supportive care. Colestyramine 4 g three times daily speeds removal and may help. See [antidotes](../../toxicology/antidotes.md).
 
 ## Patient counselling points
 Do not take more than 15 mg a day, and do not combine with other NSAIDs (including over-the-counter ibuprofen, naproxen or pain-dose aspirin). Seek urgent care for black or bloody stools, vomiting blood, chest pain, weakness on one side or slurred speech. Tell your prescriber if you are pregnant, have kidney or heart disease, or take blood thinners, lithium or methotrexate.

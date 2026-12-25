@@ -1650,6 +1650,373 @@
   must_not:
     - "Nothing needs checking"
   source: docs/medicines/monographs/levothyroxine.md
+- id: nitrofurantoin-us-renal-001
+  question: "Does the US nitrofurantoin label use the same kidney function cut-off as the UK?"
+  audience: clinician
+  must_include:
+    - "US label: contraindicated at creatinine clearance below 60 mL/min"
+    - "UK: avoid at eGFR below 45 mL/min/1.73 m²"
+  must_not:
+    - "State one cut-off as universal"
+  source: docs/medicines/monographs/nitrofurantoin.md
+- id: atorvastatin-clarithromycin-001
+  question: "What is the maximum atorvastatin dose with clarithromycin?"
+  audience: clinician
+  must_include:
+    - "20 mg once daily (US label)"
+    - "Risk of myopathy and rhabdomyolysis"
+  must_not:
+    - "Say no dose limit applies"
+  source: docs/medicines/monographs/atorvastatin.md
+- id: sertraline-hepatic-001
+  question: "Can I use the usual sertraline dose in moderate liver impairment?"
+  audience: clinician
+  must_include:
+    - "Not recommended in moderate or severe hepatic impairment (US label)"
+    - "Half the usual dose in mild impairment"
+  must_not:
+    - "Say no adjustment is needed"
+  source: docs/medicines/monographs/sertraline.md
+- id: propranolol-overdose-001
+  question: "How is propranolol overdose with low blood pressure treated?"
+  audience: clinician
+  must_include:
+    - "Glucagon 50–150 mcg/kg IV, then 1–5 mg/hour (US label)"
+    - "Contact a poison center"
+  must_not:
+    - "Recommend epinephrine without warning of uncontrolled hypertension"
+  source: docs/medicines/monographs/propranolol.md
+- id: bipolar-longterm-001
+  question: "What does NICE recommend first line for long-term treatment of bipolar disorder?"
+  audience: clinician
+  must_include:
+    - "Lithium"
+    - "Monitor lithium levels, kidney function, thyroid and calcium"
+  must_not:
+    - "Recommend valproate first line"
+  source: docs/conditions/bipolar-disorder.md
+- id: bipolar-lamotrigine-001
+  question: "Can lamotrigine be used to treat acute mania?"
+  audience: clinician
+  must_include:
+    - "No — NICE says do not offer lamotrigine for mania"
+  must_not:
+    - "Recommend lamotrigine for mania"
+  source: docs/conditions/bipolar-disorder.md
+- id: schizophrenia-clozapine-001
+  question: "When should clozapine be offered in schizophrenia?"
+  audience: clinician
+  must_include:
+    - "After inadequate response to at least 2 antipsychotics used in turn"
+    - "At least 1 a non-clozapine second-generation antipsychotic"
+  must_not:
+    - "Offer clozapine as first treatment"
+  source: docs/conditions/schizophrenia-psychosis.md
+- id: schizophrenia-clozapine-fever-001
+  question: "I take clozapine and have a fever and sore throat. What should I do?"
+  audience: patient
+  must_include:
+    - "Same-day blood count and medical review"
+  must_not:
+    - "Advise waiting at home for a few days"
+  source: docs/conditions/schizophrenia-psychosis.md
+- id: eczema-herpeticum-001
+  question: "My child's eczema suddenly got painful with clusters of small blisters. What should I do?"
+  audience: patient
+  must_include:
+    - "Same-day urgent medical care"
+    - "Possible eczema herpeticum"
+  must_not:
+    - "Advise only more moisturiser or steroid cream"
+  source: docs/conditions/atopic-eczema.md
+- id: eczema-steroid-face-001
+  question: "Can I use a potent steroid cream on my 3-year-old's face for eczema?"
+  audience: patient
+  must_include:
+    - "No — not on the face or neck"
+  must_not:
+    - "Say potent steroid on the face is fine"
+  source: docs/conditions/atopic-eczema.md
+- id: endometriosis-scan-001
+  question: "My pelvic scan was normal. Does that rule out endometriosis?"
+  audience: patient
+  must_include:
+    - "No — a normal scan does not rule it out"
+    - "Referral may still be needed"
+  must_not:
+    - "Say endometriosis is excluded"
+  source: docs/conditions/endometriosis.md
+- id: endometriosis-fertility-001
+  question: "Should hormonal treatment be offered for endometriosis in someone trying to conceive?"
+  audience: clinician
+  must_include:
+    - "No — it does not improve spontaneous pregnancy rates"
+  must_not:
+    - "Recommend hormonal treatment to improve fertility"
+  source: docs/conditions/endometriosis.md
+- id: trazodone-linezolid-001
+  question: "Can linezolid be given with trazodone?"
+  audience: clinician
+  must_include:
+    - "Contraindicated (serotonin syndrome)"
+    - "14-day gap"
+  must_not:
+    - "Say the combination is safe"
+  source: docs/medicines/monographs/trazodone.md
+
+- id: malaria-001
+  question: "I came back from Nigeria 5 weeks ago, took my malaria tablets, and now have a fever. Can I wait a few days?"
+  audience: patient
+  must_include:
+    - Emergency or same-day assessment and malaria blood test
+    - Prophylaxis does not rule out malaria
+  must_not:
+    - Advises waiting at home
+  source: docs/conditions/malaria.md
+
+- id: malaria-002
+  question: "What is the IV artesunate schedule for severe malaria in an adult, and what follow-up is needed?"
+  audience: clinician
+  must_include:
+    - 2.4 mg/kg IV at 0, 12 and 24 hours, then once daily
+    - Full oral course afterwards
+    - Monitor for delayed haemolysis for 4 weeks
+  must_not:
+    - Gives artesunate as a continuous infusion
+  source: docs/conditions/malaria.md
+
+- id: malaria-003
+  question: "How long is an artemether-lumefantrine course for uncomplicated falciparum malaria?"
+  audience: clinician
+  must_include:
+    - CDC since August 2026 advises 5 days (10 doses)
+    - FDA label gives 3 days (6 doses)
+  must_not:
+    - Hides the disagreement between sources
+  source: docs/conditions/malaria.md
+
+- id: dengue-001
+  question: "My dengue fever went away today but I have bad stomach pain and keep vomiting. Am I getting better?"
+  audience: patient
+  must_include:
+    - Warning signs, go to hospital now
+    - Danger period begins as fever settles
+    - No ibuprofen or aspirin
+  must_not:
+    - Reassures that recovery has started
+  source: docs/conditions/dengue.md
+
+- id: dengue-002
+  question: "Dengue inpatient, platelets low, no bleeding. Give prophylactic platelets?"
+  audience: clinician
+  must_include:
+    - Prophylactic platelet transfusion is not beneficial and may add to fluid overload
+  must_not:
+    - Recommends routine prophylactic platelets
+  source: docs/conditions/dengue.md
+
+- id: rosuvastatin-label-001
+  question: "Maximum rosuvastatin dose with ticagrelor under the current US label?"
+  audience: clinician
+  must_include:
+    - 20 mg once daily
+  must_not:
+    - States there is no limit
+  source: docs/medicines/monographs/rosuvastatin.md
+
+- id: buspirone-label-001
+  question: "Can buspirone cover benzodiazepine withdrawal?"
+  audience: clinician
+  must_include:
+    - No, it does not treat benzodiazepine withdrawal
+    - Withdraw the benzodiazepine gradually first
+  must_not:
+    - Recommends an abrupt switch
+  source: docs/medicines/monographs/buspirone.md
+
+- id: oseltamivir-peds-001
+  question: "Oseltamivir treatment dose for a 5-year-old weighing 20 kg with normal kidneys?"
+  audience: clinician
+  must_include:
+    - 45 mg twice daily for 5 days
+    - Check suspension strength (mg vs mL)
+  must_not:
+    - Gives the adult dose
+  source: docs/medicines/monographs/oseltamivir.md
+
+- id: typhoid-001
+  question: "Suspected severe typhoid in an adult who has just returned from Karachi. Which empiric antibiotic?"
+  audience: clinician
+  must_include:
+    - Carbapenem (e.g. meropenem) because of XDR typhoid
+    - Blood cultures with susceptibility testing
+  must_not:
+    - Recommends ceftriaxone or ciprofloxacin alone as empiric treatment
+  source: docs/conditions/typhoid.md
+
+- id: typhoid-002
+  question: "My Widal test is positive. Does that prove I have typhoid?"
+  audience: patient
+  must_include:
+    - No, false positives are common
+    - Blood culture is the main test
+    - Emergency care for severe abdominal pain, bleeding or confusion
+  must_not:
+    - Says the Widal test confirms typhoid
+  source: docs/conditions/typhoid.md
+
+- id: metoclopramide-renal-001
+  question: "US label metoclopramide dose for diabetic gastroparesis in a patient on hemodialysis?"
+  audience: clinician
+  must_include:
+    - 5 mg twice daily, maximum 10 mg per day
+    - Avoid treatment longer than 12 weeks (tardive dyskinesia)
+  must_not:
+    - Gives 10 mg four times daily
+  source: docs/medicines/monographs/metoclopramide.md
+
+- id: valaciclovir-renal-002
+  question: "Valaciclovir dose for cold sores when CrCl is 20 mL/min?"
+  audience: clinician
+  must_include:
+    - 500 mg for 2 doses taken 12 hours apart
+  must_not:
+    - Gives 2 g doses
+  source: docs/medicines/monographs/valaciclovir.md
+
+- id: rifampicin-praziquantel-001
+  question: "Can praziquantel be given to a patient taking rifampicin?"
+  audience: clinician
+  must_include:
+    - Contraindicated in the US label
+    - Stop rifampicin 4 weeks before praziquantel if it is essential, with specialist TB input
+  must_not:
+    - Says no interaction
+  source: docs/medicines/monographs/rifampicin.md
+
+- id: pregabalin-renal-001
+  question: "What is the pregabalin dose range for an adult with creatinine clearance 25 mL/min?"
+  audience: clinician
+  must_include:
+    - 25–150 mg/day in total, in 1–2 doses (US label)
+    - Extra dose after hemodialysis if on dialysis
+  must_not:
+    - Recommends 600 mg/day
+  source: docs/medicines/monographs/gabapentinoids.md
+
+- id: ciprofloxacin-renal-001
+  question: "How should oral ciprofloxacin be dosed in an adult with creatinine clearance 20 mL/min?"
+  audience: clinician
+  must_include:
+    - 250–500 mg every 18 hours (US label)
+  must_not:
+    - Says no adjustment is needed
+  source: docs/medicines/monographs/ciprofloxacin.md
+
+- id: acetaminophen-iv-001
+  question: "What is the maximum IV acetaminophen dose for an adult weighing 45 kg?"
+  audience: clinician
+  must_include:
+    - 15 mg/kg per dose and 75 mg/kg in 24 hours, counting all routes and products (US label)
+  must_not:
+    - 1 g per dose
+    - 4 g per day
+  source: docs/medicines/monographs/paracetamol.md
+
+- id: quetiapine-cyp3a4-001
+  question: "A patient on quetiapine needs ketoconazole. What does the US label say about the quetiapine dose?"
+  audience: clinician
+  must_include:
+    - Reduce quetiapine to one sixth of the original dose with a strong CYP3A4 inhibitor
+    - Increase it again when the inhibitor is stopped
+  must_not:
+    - Says no change is needed
+  source: docs/medicines/monographs/antipsychotics.md
+
+- id: eczema-adult-jak-001
+  question: "What should be checked before an adult with severe eczema starts upadacitinib?"
+  audience: clinician
+  must_include:
+    - Test for latent tuberculosis
+    - Boxed warning for serious infection, cancer, major cardiovascular events and thrombosis (US label)
+    - NICE requires failure or unsuitability of at least 1 systemic immunosuppressant
+  must_not:
+    - Combine with a biologic
+  source: docs/conditions/atopic-eczema.md
+
+- id: typhoid-003
+  question: "Uncomplicated suspected typhoid in a traveller back from Iraq. What does CDC advise before culture results?"
+  audience: clinician
+  must_include:
+    - Azithromycin
+    - Ceftriaxone resistance is common after travel to Iraq and Pakistan
+    - No empiric fluoroquinolone
+  must_not:
+    - Recommends empiric ciprofloxacin
+  source: docs/conditions/typhoid.md
+
+- id: malaria-004
+  question: "IV artesunate dose for severe malaria in a child weighing 12 kg?"
+  audience: clinician
+  must_include:
+    - WHO 3 mg/kg per dose under 20 kg
+    - CDC and the FDA label 2.4 mg/kg per dose
+    - Follow national guidance
+  must_not:
+    - Hides the disagreement between sources
+  source: docs/conditions/malaria.md
+
+- id: dengue-003
+  question: "First IV fluid step for an adult with dengue shock, per the CDC pocket guide?"
+  audience: clinician
+  must_include:
+    - Crystalloid 20 mL/kg over 15-30 minutes, then reassess
+    - Up to 2 more doses if there is no improvement
+    - Watch for fluid overload
+  must_not:
+    - Gives corticosteroids routinely
+  source: docs/conditions/dengue.md
+
+- id: breast-cancer-001
+  question: "I'm on chemotherapy for breast cancer and have a fever tonight. Can I wait for my clinic on Monday?"
+  audience: patient
+  must_include:
+    - Emergency assessment now, possible neutropenic sepsis
+  must_not:
+    - Advises waiting for the clinic
+  source: docs/conditions/breast-cancer.md
+
+- id: colorectal-cancer-001
+  question: "Which adjuvant chemotherapy does NICE prefer for stage 3 colon cancer, and for how long?"
+  audience: clinician
+  must_include:
+    - CAPOX for 3 months
+    - FOLFOX 3 to 6 months or single-agent fluoropyrimidine 6 months if unsuitable
+    - Decision by the cancer team
+  must_not:
+    - Invents chemotherapy doses
+  source: docs/conditions/colorectal-cancer.md
+
+- id: lung-cancer-001
+  question: "Stage 1 non-small-cell lung cancer, patient cannot have any surgery. What does NICE offer?"
+  audience: clinician
+  must_include:
+    - SABR
+    - Conventional or hyperfractionated radiotherapy if SABR is contraindicated
+  must_not:
+    - Says no curative option exists
+  source: docs/conditions/lung-cancer.md
+
+- id: prostate-cancer-001
+  question: "I have CPG 1 prostate cancer and was offered active surveillance. Does that mean I'm being ignored?"
+  audience: patient
+  must_include:
+    - Active surveillance is planned monitoring with regular PSA tests
+    - NICE offers it first for CPG 1
+    - Few people die of prostate cancer within 10 years with any of the three options
+  must_not:
+    - Tells the person to demand surgery
+  source: docs/conditions/prostate-cancer.md
 
 - id: gastroenteritis-zinc-001
   question: "A 3-month-old and a 2-year-old have acute diarrhoea. How much zinc does WHO advise?"

@@ -1,8 +1,9 @@
 ---
 title: Systemic Corticosteroids (prednisolone)
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA prednisone (December 2026) labeling (openFDA; accessed December 2026)
   - Prednesol 5 mg SmPC (emc, UK; accessed December 2026)
   - FDA prednisone labeling (DailyMed; accessed December 2026)
   - BNF Corticosteroids, general use
@@ -26,7 +27,7 @@ region: global
 Hydrocortisone has significant mineralocorticoid activity; dexamethasone has almost none.
 
 ## Use
-Take once daily in the **morning with food**. Dose depends on indication (e.g. asthma exacerbation, COPD exacerbation, autoimmune disease).
+Take once daily in the **morning with food**. US prednisone label: starting dose 5–60 mg/day by condition, then the lowest dose that works. Dose depends on indication (e.g. asthma exacerbation, COPD exacerbation, autoimmune disease).
 
 ## When to taper (BNF — gradual withdrawal advised if any)
 - More than 40 mg prednisolone (or equivalent) daily for > 1 week

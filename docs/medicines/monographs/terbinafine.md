@@ -3,6 +3,7 @@ title: Terbinafine (oral)
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA terbinafine tablets (November 2026) labeling (openFDA; accessed December 2026)
   - FDA Lamisil (terbinafine hydrochloride) tablets labeling (accessdata.fda.gov, 2012, 2017 and 2019 revisions)
   - FDA generic terbinafine tablets labeling (DailyMed)
 region: global (US dosing shown; topical terbinafine is not covered)
@@ -18,11 +19,11 @@ region: global (US dosing shown; topical terbinafine is not covered)
 | Fingernail onychomycosis | 250 mg PO once daily for 6 weeks |
 | Toenail onychomycosis | 250 mg PO once daily for 12 weeks |
 | Before starting | Evaluate for chronic or active liver disease; check liver function tests |
-| Renal impairment (creatinine clearance 50 mL/min or less), hepatic cirrhosis | Terbinafine clearance reduced by about 50% — see label |
+| Renal impairment (creatinine clearance 50 mL/min or less), hepatic cirrhosis | Not adequately studied in renal impairment; clearance reduced by about 50%. Contraindicated in chronic or active liver disease |
 | Paediatric, other indications, older adults | See label |
 
 ## Contraindications
-- Other contraindications (e.g. hypersensitivity): see label.
+- Previous allergic reaction to oral terbinafine (anaphylaxis risk).
 - **Chronic or active liver disease:** current generic labels list this as a contraindication; some Lamisil label versions say "not recommended" — see label.
 
 ## Warnings / boxed warnings
@@ -30,18 +31,19 @@ region: global (US dosing shown; topical terbinafine is not covered)
 - **Taste and smell disturbance:** loss of taste or smell may be severe, prolonged or permanent — stop if it occurs.
 - **Depressive symptoms:** reported; be alert for them and ask patients to report them.
 - **Lupus erythematosus:** precipitation or exacerbation of cutaneous and systemic lupus reported.
-- Serious skin and hypersensitivity reactions: see label.
+- **Serious skin and hypersensitivity reactions**: stop if a rash progresses.
+- **Blood:** severe neutropenia; thrombotic microangiopathy (TTP/HUS), some fatal. Consider blood counts after 6 weeks in immunodeficiency.
 
 ## Major interactions
 | Drug | Effect / action |
 |------|-----------------|
-| CYP2D6 substrates (e.g. desipramine) | Terbinafine inhibits CYP2D6 and increases desipramine levels — see label for other CYP2D6 substrates |
+| CYP2D6 substrates (e.g. desipramine) | Terbinafine inhibits CYP2D6 and increases desipramine levels . Also tricyclics, SSRIs, beta-blockers, flecainide, propafenone: monitor, lower dose may be needed |
 | Cimetidine, [fluconazole](fluconazole.md), ciclosporin, rifampicin, caffeine | Interactions reported — see label |
 
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: see label.
+- Common: headache, diarrhea, rash, upset stomach, abnormal liver tests, itching, nausea, abdominal pain, taste change.
 - Serious: liver failure, taste/smell loss, depressive symptoms, lupus, serious skin reactions.
 
 ## Pregnancy / lactation

@@ -69,7 +69,9 @@ nav:
       - Alcohol use disorder: conditions/alcohol-use-disorder.md
       - Anxiety & panic disorder: conditions/anxiety-disorders.md
       - Asthma: conditions/asthma.md
+      - Atopic eczema: conditions/atopic-eczema.md
       - Atrial fibrillation: conditions/atrial-fibrillation.md
+      - Bipolar disorder: conditions/bipolar-disorder.md
       - Bronchiolitis & croup: conditions/bronchiolitis-croup.md
       - Cellulitis: conditions/cellulitis.md
       - Chronic kidney disease: conditions/chronic-kidney-disease.md
@@ -77,8 +79,10 @@ nav:
       - COPD: conditions/copd.md
       - COVID-19: conditions/covid-19.md
       - Dementia: conditions/dementia.md
+      - Dengue: conditions/dengue.md
       - Depression: conditions/depression.md
       - Dyslipidemia: conditions/dyslipidemia.md
+      - Endometriosis: conditions/endometriosis.md
       - Epilepsy & seizures: conditions/epilepsy.md
       - Gastroenteritis: conditions/acute-gastroenteritis.md
       - Gout: conditions/gout.md
@@ -90,6 +94,7 @@ nav:
       - Hyperthyroidism: conditions/hyperthyroidism.md
       - Hypothyroidism: conditions/hypothyroidism.md
       - Inflammatory bowel disease (Crohn's & UC): conditions/inflammatory-bowel-disease.md
+      - Malaria: conditions/malaria.md
       - Influenza: conditions/influenza.md
       - Iron deficiency anaemia: conditions/iron-deficiency-anaemia.md
       - Kidney stones: conditions/kidney-stones.md
@@ -108,14 +113,20 @@ nav:
       - Psoriasis: conditions/psoriasis.md
       - Reflux, dyspepsia & H. pylori: conditions/gord-dyspepsia.md
       - Rheumatoid arthritis: conditions/rheumatoid-arthritis.md
+      - Schizophrenia & psychosis: conditions/schizophrenia-psychosis.md
       - Sepsis: conditions/sepsis.md
       - Sickle cell disease: conditions/sickle-cell-disease.md
       - Stable angina: conditions/stable-angina.md
       - Stroke & TIA: conditions/stroke-tia.md
       - Suspected cancer referral: conditions/suspected-cancer.md
+      - Breast cancer: conditions/breast-cancer.md
+      - Colorectal cancer: conditions/colorectal-cancer.md
+      - Lung cancer: conditions/lung-cancer.md
+      - Prostate cancer: conditions/prostate-cancer.md
       - Tuberculosis: conditions/tuberculosis.md
       - Type 1 diabetes: conditions/type-1-diabetes.md
       - Type 2 diabetes: conditions/type-2-diabetes.md
+      - Typhoid & paratyphoid fever: conditions/typhoid.md
       - Urinary tract infection: conditions/urinary-tract-infection.md
       - Venous thromboembolism (DVT & PE): conditions/venous-thromboembolism.md
   - Infections & vaccines:
