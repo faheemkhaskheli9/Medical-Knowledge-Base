@@ -1,6 +1,6 @@
 ---
 title: Agent Access
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-25
 reviewed_by: not applicable
 sources:
   - Project documentation
@@ -61,6 +61,10 @@ python tools/kb.py list --folder conditions
 ## JSON index
 
 `docs/kb-index.json` lists every page: `path`, `title`, `topics`, `region`, `last_reviewed`, `reviewed_by`, `sources`, `sections` and a raw `url`.
+
+## Reviewed claims only
+
+`python tools/claims.py export --jurisdiction UK` prints claims that a named clinician has reviewed and that are still current, as JSON Lines with their warnings and limits. **It prints nothing today: all claims are pending review.** An empty export means "no reviewed content", so refer the person to a clinician or a current label. Format: [`claims/README.md`](https://github.com/faheemkhaskheli9/medical-knowledge-base/blob/main/claims/README.md).
 
 ## Rules for agents
 
