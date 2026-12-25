@@ -3,7 +3,7 @@
  "repository": "https://github.com/faheemkhaskheli9/medical-knowledge-base",
  "rules": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/AGENTS.md",
  "disclaimer": "Reference only, not medical advice. Pages marked 'pending clinical review' have not been checked by a licensed clinician.",
- "page_count": 190,
+ "page_count": 213,
  "pages": [
   {
    "path": "docs/allergy/cross-reactivity.md",
@@ -77,6 +77,31 @@
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/formulas.md",
    "sections": [
     "Unit conversions"
+   ]
+  },
+  {
+   "path": "docs/clinical-reference/healthcare-ai-regulation.md",
+   "title": "Healthcare AI Regulation (EU and US)",
+   "topics": [
+    "Healthcare AI regulation, FDA clinical decision support, EU AI Act dates, PCCP"
+   ],
+   "folder": "clinical-reference",
+   "region": "EU and US",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "not applicable",
+   "sources": [
+    "Regulation (EU) 2026/1744 (AI Omnibus), Official Journal 24 July 2026",
+    "European Commission, \"AI Omnibus enters into force\" and AI Act questions and answers",
+    "FDA Clinical Decision Support Software, final guidance, 29 January 2026",
+    "FDA Predetermined Change Control Plan for AI-Enabled Device Software Functions, final guidance, 18 August 2025",
+    "FDA AI-Enabled Device Software Functions Lifecycle Management, draft guidance, January 2025"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/healthcare-ai-regulation.md",
+   "sections": [
+    "EU: AI Act timing",
+    "US: is it a medical device?",
+    "US: AI-enabled devices",
+    "Before clinical use"
    ]
   },
   {
@@ -200,6 +225,131 @@
    ]
   },
   {
+   "path": "docs/conditions/acute-gastroenteritis.md",
+   "title": "Acute Gastroenteritis",
+   "topics": [
+    "Diarrhoea, vomiting, food poisoning, dehydration, ORS, traveller's diarrhoea"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE and WHO pathways shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG84 Diarrhoea and vomiting caused by gastroenteritis in under 5s",
+    "WHO diarrhoeal disease treatment plans A, B and C; WHO zinc recommendation"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-gastroenteritis.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/acute-kidney-injury.md",
+   "title": "Acute Kidney Injury (AKI)",
+   "topics": [
+    "Acute kidney injury (AKI), KDIGO stage, sudden rise in creatinine, low urine output"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG148 Acute kidney injury — recommendations (nice.org.uk/guidance/ng148/chapter/Recommendations)",
+    "KDIGO 2012 Clinical Practice Guideline for Acute Kidney Injury",
+    "KDIGO 2026 AKI/AKD guideline — public review draft only, not final"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-kidney-injury.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NICE NG148, KDIGO 2012 criteria)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/acute-pancreatitis.md",
+   "title": "Acute Pancreatitis",
+   "topics": [
+    "Acute pancreatitis, raised lipase, gallstone or alcohol pancreatitis"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE and US ACG shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG104 Pancreatitis",
+    "American College of Gastroenterology 2024 Guideline, Management of Acute Pancreatitis (doi 10.14309/ajg.0000000000002645)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-pancreatitis.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/adrenal-insufficiency.md",
+   "title": "Adrenal Insufficiency (including Addison Disease)",
+   "topics": [
+    "Adrenal insufficiency, Addison disease, adrenal crisis, steroid sick-day rules"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG243 Adrenal insufficiency, identification and management (28 August 2024) (nice.org.uk/guidance/ng243/chapter/recommendations)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/adrenal-insufficiency.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis (NICE NG243)",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/alcohol-use-disorder.md",
+   "title": "Alcohol Use Disorder",
+   "topics": [
+    "Alcohol dependence, alcohol withdrawal, delirium tremens, Wernicke, relapse prevention"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); UK units (1 unit = 8 g alcohol)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG115 Alcohol-use disorders, diagnosis, assessment and management of harmful drinking and dependence",
+    "NICE CG100 Alcohol-use disorders, diagnosis and management of physical complications"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/alcohol-use-disorder.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/anxiety-disorders.md",
    "title": "Generalised Anxiety Disorder and Panic Disorder",
    "topics": [
@@ -279,6 +429,56 @@
    ]
   },
   {
+   "path": "docs/conditions/bronchiolitis-croup.md",
+   "title": "Bronchiolitis and Croup",
+   "topics": [
+    "Bronchiolitis, RSV, croup, barking cough, stridor in children"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE for bronchiolitis; Australian RCH for croup)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG9 Bronchiolitis in children",
+    "Royal Children’s Hospital Melbourne, Croup clinical practice guideline",
+    "StatPearls, Croup (NBK519531)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/bronchiolitis-croup.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/cellulitis.md",
+   "title": "Cellulitis and Erysipelas",
+   "topics": [
+    "Cellulitis, erysipelas, skin infection"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE); choose antibiotics from local guidance elsewhere",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG141 Cellulitis and erysipelas, antimicrobial prescribing"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/cellulitis.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/chronic-kidney-disease.md",
    "title": "Chronic Kidney Disease (CKD)",
    "topics": [
@@ -293,6 +493,34 @@
     "KDIGO 2024 CKD Guideline"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/chronic-kidney-disease.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/cirrhosis.md",
+   "title": "Cirrhosis",
+   "topics": [
+    "Cirrhosis, ascites, variceal bleeding, hepatic encephalopathy, liver failure"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; European and US differences noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG50 Cirrhosis in over 16s (updated September 2023)",
+    "Baveno VII consensus — published reviews (PMC10843851, PMC11299547, PMC11970884)",
+    "EASL 2018 Guideline on decompensated cirrhosis",
+    "AGA clinical practice update on albumin and vasoactive drugs in cirrhosis (PubMed 37978969)",
+    "AASLD guidance on portal hypertensive bleeding (2017)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/cirrhosis.md",
    "sections": [
     "Definition",
     "Diagnosis",
@@ -351,6 +579,32 @@
     "Definition",
     "Diagnosis (NG115)",
     "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/covid-19.md",
+   "title": "COVID-19",
+   "topics": [
+    "COVID-19, coronavirus, SARS-CoV-2 antivirals"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US CDC differences noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG191 COVID-19 rapid guideline, managing COVID-19 (updates of May 2025 and February 2026)",
+    "NICE TA878 nirmatrelvir plus ritonavir, sotrovimab and tocilizumab for treating COVID-19",
+    "CDC COVID-19 outpatient treatment page for clinicians"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/covid-19.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
     "Management",
     "Monitoring and follow-up",
     "Special populations",
@@ -641,6 +895,32 @@
    ]
   },
   {
+   "path": "docs/conditions/hyperthyroidism.md",
+   "title": "Hyperthyroidism",
+   "topics": [
+    "Hyperthyroidism, overactive thyroid, Graves disease, thyroid storm"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US boxed warning noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG145 Thyroid disease",
+    "MHRA Drug Safety Update, carbimazole (February 2019; August 2025)",
+    "FDA label, propylthiouracil (boxed warning)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hyperthyroidism.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management (NICE NG145)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/hypothyroidism.md",
    "title": "Hypothyroidism (adults)",
    "topics": [
@@ -692,6 +972,186 @@
    ]
   },
   {
+   "path": "docs/conditions/influenza.md",
+   "title": "Influenza",
+   "topics": [
+    "Influenza, seasonal flu, antivirals, oseltamivir timing"
+   ],
+   "folder": "conditions",
+   "region": "global (US CDC and WHO 2024 advice differ; both shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "CDC Influenza antiviral medications, summary for clinicians (cdc.gov/flu/hcp/antivirals/summary-clinicians.html)",
+    "WHO 2024 Clinical practice guidelines for influenza (NBK607909)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/influenza.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/iron-deficiency-anaemia.md",
+   "title": "Iron Deficiency Anaemia",
+   "topics": [
+    "Iron deficiency anaemia, low haemoglobin, low ferritin"
+   ],
+   "folder": "conditions",
+   "region": "global (UK BSG pathway shown; US AGA and WHO differences noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "BSG 2021 Guidelines for the management of iron deficiency anaemia in adults (PMC8515119)",
+    "AGA guidance on iron deficiency anaemia (PMC10824166)",
+    "WHO 2024 Guideline on haemoglobin cutoffs to define anaemia (NBK602183)",
+    "FDA Drug Safety Communication on ferric carboxymaltose (Injectafer), 1 September 2026"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/iron-deficiency-anaemia.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/kidney-stones.md",
+   "title": "Kidney Stones (Renal and Ureteric Colic)",
+   "topics": [
+    "Kidney stones, renal colic, ureteric stone, flank pain"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG118 Renal and ureteric stones, assessment and management; NICE QS195"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/kidney-stones.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis (NICE NG118)",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/low-back-pain.md",
+   "title": "Low Back Pain and Sciatica",
+   "topics": [
+    "Low back pain, sciatica, cauda equina"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE, GIRFT)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG59 Low back pain and sciatica in over 16s",
+    "GIRFT National Suspected Cauda Equina Syndrome Pathway (February 2023)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/low-back-pain.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management (NICE NG59)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/measles.md",
+   "title": "Measles",
+   "topics": [
+    "Measles, vitamin A, post-exposure MMR"
+   ],
+   "folder": "conditions",
+   "region": "global (WHO; US CDC post-exposure advice shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "WHO fact sheet, Measles",
+    "CDC Measles, clinical overview and post-exposure prophylaxis pages",
+    "CDC Caring for patients with measles, fact sheet for healthcare providers (May 2025)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/measles.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/meningitis.md",
+   "title": "Bacterial Meningitis and Meningococcal Disease",
+   "topics": [
+    "Meningitis, meningococcal disease, non-blanching rash"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE and WHO pathways shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG240 Meningitis (bacterial) and meningococcal disease (2024)",
+    "WHO guidelines on meningitis diagnosis, treatment and care, April 2025 (NBK614846, NBK614844)",
+    "WHO practical manual accompanying the 2025 meningitis guidelines"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/meningitis.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/menopause.md",
+   "title": "Menopause",
+   "topics": [
+    "Menopause, perimenopause, hot flushes, hormone replacement therapy (HRT)"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US labelling noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG23 Menopause, identification and management (updated 7 November 2024)",
+    "FDA menopausal hormone therapy labelling changes (November 2025; 12 February 2026)",
+    "MHRA Drug Safety Update on progestogens and meningioma (December 2026)",
+    "FDA label, fezolinetant (boxed warning)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/menopause.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NICE NG23)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
    "path": "docs/conditions/migraine.md",
    "title": "Migraine and Other Headaches",
    "topics": [
@@ -708,6 +1168,61 @@
    "sections": [
     "Definition",
     "Diagnosis (CG150)",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/obesity.md",
+   "title": "Overweight and Obesity",
+   "topics": [
+    "Obesity, overweight, weight management, BMI, weight-loss medicines"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; WHO and US differences noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG246 Overweight and obesity management",
+    "NICE TA1026 tirzepatide, TA875 semaglutide, TA1152 semaglutide (cardiovascular)",
+    "NICE summary of guidance for GLP-1 receptor agonists and tirzepatide in adults (26 November 2026)",
+    "NICE QS127 quality statements 4 and 5 (bariatric surgery assessment)",
+    "WHO fact sheet Obesity and overweight (8 December 2025)",
+    "TGA updated contraception advice for Mounjaro (tirzepatide)",
+    "WHO guideline on GLP-1 medicines for obesity in adults (1 December 2025)",
+    "FDA Novel Drug Approvals 2026 (orforglipron); FDA GLP-1 RA eye-safety labelling change (9 November 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/obesity.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/osteoarthritis.md",
+   "title": "Osteoarthritis",
+   "topics": [
+    "Osteoarthritis, knee or hip pain, wear and tear"
+   ],
+   "folder": "conditions",
+   "region": "UK (NICE)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG226 Osteoarthritis in over 16s"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoarthritis.md",
+   "sections": [
+    "Definition",
+    "Diagnosis (NICE NG226)",
     "Red flags / when to refer",
     "Management",
     "Monitoring and follow-up",
@@ -761,6 +1276,60 @@
     "Diagnosis",
     "Red flags / when to refer",
     "Management (NG71)",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/polycystic-ovary-syndrome.md",
+   "title": "Polycystic Ovary Syndrome (PCOS / PMOS)",
+   "topics": [
+    "Polycystic ovary syndrome (PCOS), PMOS, irregular periods, excess hair"
+   ],
+   "folder": "conditions",
+   "region": "global (2023 International guideline)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "2023 International Evidence-based Guideline for the Assessment and Management of PCOS (JCEM 108:2447; PubMed 37580314; Monash University)",
+    "Endocrine Society, PCOS renamed polyendocrine metabolic ovarian syndrome (May 2026)"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/polycystic-ovary-syndrome.md",
+   "sections": [
+    "Definition",
+    "Diagnosis",
+    "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/pre-eclampsia.md",
+   "title": "Pre-eclampsia",
+   "topics": [
+    "Pre-eclampsia, eclampsia, high blood pressure in pregnancy"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE pathway shown; US ACOG differences noted)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE NG133 Hypertension in pregnancy",
+    "ACOG practice advisory on low-dose aspirin for pre-eclampsia prevention (2021)",
+    "ACOG diagnostic criteria for pre-eclampsia — published reviews (PMC7720658, PMC10617800)",
+    "CDC High Blood Pressure During Pregnancy (cdc.gov/bloodpressure/pregnancy.htm)",
+    "ACOG patient FAQ, Preeclampsia and high blood pressure during pregnancy"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/pre-eclampsia.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
+    "Prevention",
+    "Management",
     "Monitoring and follow-up",
     "Special populations",
     "Patient information"
@@ -838,6 +1407,32 @@
     "Definition",
     "Diagnosis",
     "Red flags / when to refer",
+    "Management",
+    "Monitoring and follow-up",
+    "Special populations",
+    "Patient information"
+   ]
+  },
+  {
+   "path": "docs/conditions/sickle-cell-disease.md",
+   "title": "Sickle Cell Disease",
+   "topics": [
+    "Sickle cell disease, vaso-occlusive crisis, hydroxyurea, splenic sequestration"
+   ],
+   "folder": "conditions",
+   "region": "global (UK NICE acute care and US NHLBI long-term care shown)",
+   "last_reviewed": "2026-12-25",
+   "reviewed_by": "pending clinical review",
+   "sources": [
+    "NICE CG143 Sickle cell disease, managing acute painful episodes in hospital; NICE QS58",
+    "NHLBI 2014 Evidence-Based Management of Sickle Cell Disease, Expert Panel Report",
+    "FDA and EMA notices on withdrawal of voxelotor (Oxbryta), September 2024 onwards"
+   ],
+   "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sickle-cell-disease.md",
+   "sections": [
+    "Definition",
+    "Red flags / when to refer",
+    "Diagnosis",
     "Management",
     "Monitoring and follow-up",
     "Special populations",
@@ -1088,7 +1683,7 @@
    ],
    "folder": ".",
    "region": "global",
-   "last_reviewed": "2026-12-24",
+   "last_reviewed": "2026-12-25",
    "reviewed_by": "not applicable",
    "sources": [
     "Listed per entry"
@@ -1122,7 +1717,7 @@
    ],
    "folder": "guidelines",
    "region": "global",
-   "last_reviewed": "2026-12-24",
+   "last_reviewed": "2026-12-25",
    "reviewed_by": "pending clinical review",
    "sources": [
     "AHA/ASA stroke guidance (BE-FAST)",
@@ -1181,7 +1776,7 @@
    ],
    "folder": "integrations",
    "region": "global",
-   "last_reviewed": "2026-12-24",
+   "last_reviewed": "2026-12-25",
    "reviewed_by": "not applicable",
    "sources": [
     "Project documentation"
@@ -1191,6 +1786,7 @@
     "MCP server",
     "Command line",
     "JSON index",
+    "Reviewed claims only",
     "Rules for agents"
    ]
   },
@@ -4062,6 +4658,7 @@
     "FDA Wegovy (semaglutide injection and tablets) labeling, DailyMed version 19, June 2026",
     "FDA Rybelsus and Ozempic tablets labeling, DailyMed version 14, August 2026",
     "EMA PRAC conclusion on NAION as a very rare side effect of semaglutide medicines (June 2025)",
+    "FDA GLP-1 receptor agonist eye-safety labelling change (9 November 2026)",
     "WHO medical product alert on semaglutide and NAION (27 June 2025)"
    ],
    "url": "https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/medicines/monographs/semaglutide.md",
