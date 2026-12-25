@@ -24,8 +24,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements-docs.txt
+      - name: Run eval validator regression tests
+        run: python -m unittest discover -s evals -p 'test_*.py'
       - name: Validate evals
         run: python evals/check_evals.py
+      - name: Validate scoring rubric
+        run: python evals/score_evals.py check evals/rubrics/pilot.json
+      - name: Validate claim records
+        run: python tools/claims.py check
+      - name: Run knowledge base tool tests
+        run: python -m unittest discover -s tools -p 'test_*.py'
+      - name: Check index, nav and front matter
+        run: python tools/kb.py check
       - run: mkdocs build --strict
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

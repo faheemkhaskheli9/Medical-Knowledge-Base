@@ -1,8 +1,9 @@
 ---
 title: Citalopram
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA citalopram tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA citalopram (Celexa) tablets labeling, including boxed warning (suicidal thoughts and behaviors)
   - UK citalopram tablets SmPC (emc)
   - MHRA Drug Safety Update — citalopram and escitalopram: QT interval prolongation

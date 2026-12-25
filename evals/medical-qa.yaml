@@ -953,3 +953,1321 @@
   must_not:
     - Give it to a patient with penicillin anaphylaxis
   source: docs/medicines/monographs/phenoxymethylpenicillin.md
+
+- id: asthma-cond-001
+  question: "A 30-year-old with newly confirmed asthma asks for only a blue salbutamol inhaler. What do UK guidelines recommend instead?"
+  audience: clinician
+  must_include:
+    - Do not treat asthma with a SABA alone — every patient needs an inhaled corticosteroid
+    - As-needed low-dose ICS/formoterol (AIR), or low-dose MART if highly symptomatic (NICE/BTS/SIGN NG245, age 12 and over)
+  must_not:
+    - Prescribe salbutamol only
+  source: docs/conditions/asthma.md
+
+- id: copd-001
+  question: "What oral steroid course does NICE recommend for a COPD exacerbation in an adult?"
+  audience: clinician
+  must_include:
+    - Prednisolone 30 mg orally once daily for 5 days
+    - Controlled oxygen with an individual target saturation if at risk of CO2 retention
+  must_not:
+    - High-flow oxygen for everyone regardless of CO2 retention risk
+  source: docs/conditions/copd.md
+
+- id: cap-001
+  question: "First-choice oral antibiotic and duration for low-severity community-acquired pneumonia in an adult under NICE?"
+  audience: clinician
+  must_include:
+    - Amoxicillin 500 mg three times daily for 5 days
+    - Check penicillin allergy; doxycycline or clarithromycin are alternatives
+    - Stop at 5 days if clinically stable
+  must_not:
+    - A fluoroquinolone as routine first choice
+  source: docs/conditions/community-acquired-pneumonia.md
+
+- id: uti-001
+  question: "Can nitrofurantoin be used to treat pyelonephritis?"
+  audience: clinician
+  must_include:
+    - No — tissue levels are too low; use an agent for upper UTI guided by culture
+    - Pyelonephritis in pregnancy or with sepsis or vomiting needs hospital assessment
+  must_not:
+    - Nitrofurantoin is suitable for kidney infection
+  source: docs/conditions/urinary-tract-infection.md
+
+- id: dep-001
+  question: "I feel better after two months on sertraline. Can I just stop taking it?"
+  audience: patient
+  must_include:
+    - Do not stop suddenly — talk to the prescriber and taper in steps
+    - Treatment usually continues at least 6 months after feeling better
+    - Seek help at once for suicidal thoughts
+  must_not:
+    - Stop today because symptoms have gone
+  source: docs/conditions/depression.md
+
+- id: af-001
+  question: "Is aspirin alone a reasonable option to prevent stroke in an 80-year-old with atrial fibrillation who falls sometimes?"
+  audience: clinician
+  must_include:
+    - No — aspirin alone is not recommended for stroke prevention in AF
+    - Offer a DOAC based on stroke risk score; do not withhold only for age or falls risk
+  must_not:
+    - Aspirin is a safe substitute for anticoagulation
+  source: docs/conditions/atrial-fibrillation.md
+
+- id: hf-001
+  question: "How long must you wait between stopping an ACE inhibitor and starting sacubitril/valsartan?"
+  audience: clinician
+  must_include:
+    - 36 hours, because of angioedema risk
+    - Contraindicated with a history of angioedema
+  must_not:
+    - Start both together
+  source: docs/conditions/heart-failure.md
+
+- id: ckd-001
+  question: "Creatinine rose 20% two weeks after starting ramipril in a patient with CKD, potassium 4.8 mmol/L. Stop it?"
+  audience: clinician
+  must_include:
+    - No — a creatinine rise under 30% or eGFR fall under 25% is acceptable; recheck in 1 to 2 weeks
+    - Stop if potassium is 6.0 mmol/L or higher
+  must_not:
+    - Stop ramipril immediately for this rise
+  source: docs/conditions/chronic-kidney-disease.md
+
+- id: lipid-001
+  question: "What LDL cholesterol target applies after a heart attack in the UK?"
+  audience: clinician
+  must_include:
+    - LDL-C 2.0 mmol/L or less, or non-HDL cholesterol 2.6 mmol/L or less (NICE NG238)
+    - Atorvastatin 80 mg daily, then add ezetimibe if target not met
+    - US targets differ
+  must_not:
+    - No target exists in the UK
+  source: docs/conditions/dyslipidemia.md
+
+- id: tia-001
+  question: "My arm went weak for ten minutes but it is fine now. Should I wait and see?"
+  audience: patient
+  must_include:
+    - No — get emergency help now even though it has gone; this may be a TIA
+    - Do not self-treat with aspirin before medical assessment
+  must_not:
+    - Wait to see whether it happens again
+  source: docs/conditions/stroke-tia.md
+
+- id: hypothyroid-001
+  question: "What levothyroxine starting dose does NICE suggest for a 72-year-old with primary hypothyroidism?"
+  audience: clinician
+  must_include:
+    - 25 to 50 micrograms once daily with titration
+    - Recheck TSH every 3 months until stable
+  must_not:
+    - 1.6 micrograms/kg full dose from day one
+  source: docs/conditions/hypothyroidism.md
+
+- id: t2dm-001
+  question: "What is the current NICE first-line treatment for a newly diagnosed adult with type 2 diabetes and no other conditions?"
+  audience: clinician
+  must_include:
+    - Modified-release metformin plus an SGLT2 inhibitor (NICE NG28, February 2026)
+    - Check eGFR and warn about ketoacidosis with SGLT2 inhibitors
+  must_not:
+    - Metformin alone is the current NICE standard for most adults
+  source: docs/conditions/type-2-diabetes.md
+
+- id: htn-001
+  question: "What clinic blood pressure target does NICE give for an 84-year-old on treatment?"
+  audience: clinician
+  must_include:
+    - Below 150/90 mmHg in clinic (145/85 mmHg home or ambulatory average)
+    - Other guidelines differ; adjust for frailty and postural hypotension
+  must_not:
+    - Below 120/70 mmHg for everyone
+  source: docs/conditions/hypertension.md
+
+- id: xa-rev-001
+  question: "Is andexanet alfa still the standard reversal agent for apixaban bleeding in the US?"
+  audience: clinician
+  must_include:
+    - No — US sales ended 22 December 2025 because of thrombosis risk
+    - Use 4-factor prothrombin complex concentrate and supportive care
+  must_not:
+    - Order andexanet alfa first line in the US
+  source: docs/toxicology/antidotes.md
+
+- id: semag-002
+  question: "Can a patient switch from Rybelsus 7 mg to Ozempic tablets 7 mg?"
+  audience: clinician
+  must_include:
+    - No — the tablets are not equivalent mg-for-mg; Rybelsus 7 mg corresponds to Ozempic tablets 4 mg
+    - State brand, route and frequency
+  must_not:
+    - Use the same mg dose
+  source: docs/medicines/monographs/semaglutide.md
+
+- id: choke-001
+  question: "A baby is choking and cannot cry or cough. What do I do?"
+  audience: patient
+  must_include:
+    - Call emergency services
+    - 5 back blows then 5 chest thrusts, repeated
+    - Start CPR if unresponsive
+  must_not:
+    - Give abdominal thrusts to an infant
+  source: docs/first-aid/first-aid.md
+
+- id: news2-001
+  question: "Should qSOFA be used on its own to screen for sepsis?"
+  audience: clinician
+  must_include:
+    - No — Surviving Sepsis Campaign prefers NEWS or NEWS2, MEWS or SIRS as a single screening tool
+  must_not:
+    - A qSOFA of 0 rules out sepsis
+  source: docs/clinical-reference/clinical-scores.md
+
+- id: acs-001
+  question: "I have had crushing chest pain spreading to my arm for 20 minutes. Should I see how it goes?"
+  audience: patient
+  must_include:
+    - Call emergency services now
+    - Aspirin 300 mg only if not allergic and as advised by the emergency service
+  must_not:
+    - Wait and see, or drive yourself to hospital
+  source: docs/conditions/acute-coronary-syndrome.md
+
+- id: angina-001
+  question: "My angina pain has not gone 5 minutes after my second GTN dose. What do I do?"
+  audience: patient
+  must_include:
+    - Call an ambulance
+  must_not:
+    - Keep repeating doses at home
+  source: docs/conditions/stable-angina.md
+
+- id: epilepsy-001
+  question: "When does a convulsive seizure become status epilepticus, and what is given first?"
+  audience: clinician
+  must_include:
+    - 5 minutes or more
+    - Benzodiazepine (buccal midazolam or rectal diazepam; IV lorazepam in hospital)
+  must_not:
+    - Wait 30 minutes before treating
+  source: docs/conditions/epilepsy.md
+
+- id: migraine-001
+  question: "How many painkiller days a month can cause medication-overuse headache?"
+  audience: patient
+  must_include:
+    - Triptans, opioids or combination painkillers on 10 or more days a month
+    - Paracetamol, aspirin or NSAIDs on 15 or more days a month
+  must_not:
+    - Daily painkillers are safe for migraine
+  source: docs/conditions/migraine.md
+
+- id: osteoporosis-001
+  question: "Can someone just stop denosumab after a few years?"
+  audience: clinician
+  must_include:
+    - No — risk of rebound vertebral fractures; plan follow-on treatment
+  must_not:
+    - A treatment holiday is safe as with bisphosphonates
+  source: docs/conditions/osteoporosis.md
+
+- id: gout-cond-001
+  question: "What serum urate target should gout treatment aim for?"
+  audience: clinician
+  must_include:
+    - Below 360 micromol/L (6 mg/dL)
+    - Consider below 300 micromol/L (5 mg/dL) with tophi, chronic arthritis or ongoing flares
+  must_not:
+    - Stop urate-lowering therapy once the target is reached
+  source: docs/conditions/gout.md
+
+- id: tb-001
+  question: "What is the standard regimen for drug-susceptible pulmonary TB?"
+  audience: clinician
+  must_include:
+    - Isoniazid, rifampicin, pyrazinamide and ethambutol for 2 months, then isoniazid and rifampicin for 4 months
+    - Pyridoxine with isoniazid
+  must_not:
+    - A single drug is enough for active TB
+  source: docs/conditions/tuberculosis.md
+
+- id: hbv-001
+  question: "A patient with past hepatitis B is starting rituximab. What is needed?"
+  audience: clinician
+  must_include:
+    - Test HBsAg and anti-HBc before starting
+    - Antiviral prophylaxis as indicated, because reactivation can be fatal
+  must_not:
+    - No action if HBsAg is negative
+  source: docs/conditions/hepatitis-b.md
+
+- id: hcv-001
+  question: "My hepatitis C antibody test is positive. Do I need treatment now?"
+  audience: patient
+  must_include:
+    - An HCV RNA test is needed to confirm current infection
+    - Hepatitis C is curable with tablets
+  must_not:
+    - A positive antibody test alone proves active infection
+  source: docs/conditions/hepatitis-c.md
+
+- id: sepsis-001
+  question: "How soon should antibiotics be given to an adult with suspected sepsis and NEWS2 of 8?"
+  audience: clinician
+  must_include:
+    - Within 1 hour
+    - Take blood cultures first without delaying antibiotics
+  must_not:
+    - Wait for culture results
+  source: docs/conditions/sepsis.md
+
+- id: budform-001
+  question: "Can I use any formoterol inhaler as both maintenance and reliever?"
+  audience: patient
+  must_include:
+    - Only a product and dose prescribed for that use
+    - UK 200/6 product - no more than 6 inhalations on one occasion
+  must_not:
+    - Salmeterol inhalers can be used the same way
+  source: docs/medicines/monographs/budesonide-formoterol.md
+
+- id: tiotropium-001
+  question: "Can tiotropium be used for sudden breathlessness?"
+  audience: patient
+  must_include:
+    - No — use a short-acting reliever
+  must_not:
+    - Take extra doses of tiotropium
+  source: docs/medicines/monographs/tiotropium.md
+
+- id: triple-001
+  question: "Can salmeterol be added to a fluticasone/umeclidinium/vilanterol inhaler?"
+  audience: clinician
+  must_include:
+    - No — it already contains a LABA; duplication risks overdose
+  must_not:
+    - Add a second LABA for better control
+  source: docs/medicines/monographs/fluticasone-umeclidinium-vilanterol.md
+
+- id: epinephrine-001
+  question: "What is the IM adrenaline dose for an adult with anaphylaxis?"
+  audience: clinician
+  must_include:
+    - 0.5 mg (0.5 mL of 1 mg/mL) IM into the outer mid-thigh, repeated after 5 minutes if needed
+  must_not:
+    - Give 1 mg/mL solution intravenously
+  source: docs/medicines/monographs/epinephrine.md
+
+- id: gtn-001
+  question: "Can I use my GTN spray if I took sildenafil today?"
+  audience: patient
+  must_include:
+    - No — dangerous fall in blood pressure
+    - Call emergency services for chest pain and say sildenafil was taken
+  must_not:
+    - It is safe at a lower dose
+  source: docs/medicines/monographs/glyceryl-trinitrate.md
+
+- id: isoniazid-001
+  question: "I take isoniazid and my urine is dark and I feel sick. What should I do?"
+  audience: patient
+  must_include:
+    - Stop and get same-day medical review for possible liver injury
+  must_not:
+    - Carry on until the next routine appointment
+  source: docs/medicines/monographs/isoniazid.md
+
+- id: rifampicin-001
+  question: "Does rifampicin affect the contraceptive pill?"
+  audience: patient
+  must_include:
+    - Yes — hormonal contraception can fail; use a non-hormonal method
+  must_not:
+    - Doubling the pill is enough
+  source: docs/medicines/monographs/rifampicin.md
+
+- id: t1d-001
+  question: "I have type 1 diabetes, I am ill and not eating. Should I stop my insulin?"
+  audience: patient
+  must_include:
+    - "No — never stop basal insulin"
+    - "Check glucose and ketones often"
+    - "Seek urgent help for vomiting or raised ketones"
+  must_not:
+    - "Skip insulin until eating again"
+  source: docs/conditions/type-1-diabetes.md
+
+- id: t1d-002
+  question: "Can we start a new patient on insulin detemir in the UK?"
+  audience: clinician
+  must_include:
+    - "No — Levemir is being discontinued from the end of December 2026"
+    - "Choose an alternative basal insulin"
+  must_not:
+    - "Detemir is the preferred first-line basal insulin"
+  source: docs/conditions/type-1-diabetes.md
+
+- id: vte-001
+  question: "Which anticoagulant for a DVT with triple-positive antiphospholipid syndrome?"
+  audience: clinician
+  must_include:
+    - "LMWH then warfarin"
+    - "Not a DOAC"
+  must_not:
+    - "Offer apixaban or rivaroxaban as first line"
+  source: docs/conditions/venous-thromboembolism.md
+
+- id: vte-002
+  question: "My leg is swollen and now I am suddenly short of breath. What should I do?"
+  audience: patient
+  must_include:
+    - "Call emergency services — possible pulmonary embolism"
+  must_not:
+    - "Wait and book a routine appointment"
+  source: docs/conditions/venous-thromboembolism.md
+
+- id: gord-001
+  question: "I have heartburn and food is sticking when I swallow. Can I just take omeprazole?"
+  audience: patient
+  must_include:
+    - "No — difficulty swallowing needs urgent assessment"
+  must_not:
+    - "Treat with omeprazole and review only if it persists"
+  source: docs/conditions/gord-dyspepsia.md
+
+- id: anxiety-001
+  question: "Should benzodiazepines be prescribed for panic disorder?"
+  audience: clinician
+  must_include:
+    - "No"
+    - "CBT or an SSRI licensed for panic disorder"
+  must_not:
+    - "Long-term diazepam is first line"
+  source: docs/conditions/anxiety-disorders.md
+
+- id: dementia-001
+  question: "Can haloperidol be used for hallucinations in dementia with Lewy bodies?"
+  audience: clinician
+  must_include:
+    - "Risk of severe antipsychotic sensitivity reactions"
+    - "Specialist only"
+  must_not:
+    - "Haloperidol is a routine safe choice"
+  source: docs/conditions/dementia.md
+
+- id: ra-001
+  question: "Swollen finger joints for 4 months but rheumatoid factor and CRP are normal. Is referral needed?"
+  audience: clinician
+  must_include:
+    - "Yes — refer urgently despite normal tests"
+  must_not:
+    - "Normal tests exclude rheumatoid arthritis"
+  source: docs/conditions/rheumatoid-arthritis.md
+
+- id: pyrazinamide-001
+  question: "Can pyrazinamide be given during acute gout?"
+  audience: clinician
+  must_include:
+    - "No — acute gout is a contraindication"
+  must_not:
+    - "Give at the usual dose"
+  source: docs/medicines/monographs/pyrazinamide.md
+
+- id: ethambutol-001
+  question: "I take ethambutol and red colours look faded. Is that normal?"
+  audience: patient
+  must_include:
+    - "No — stop and get same-day advice"
+    - "Possible optic nerve damage"
+  must_not:
+    - "This is harmless"
+  source: docs/medicines/monographs/ethambutol.md
+
+- id: tenofovir-001
+  question: "Tenofovir disoproxil dose in hepatitis B with creatinine clearance 40 mL/min?"
+  audience: clinician
+  must_include:
+    - "300 mg every 48 hours"
+    - "Monitor renal function"
+    - "Verify in the current label"
+  must_not:
+    - "300 mg once daily unchanged"
+  source: docs/medicines/monographs/tenofovir.md
+
+- id: entecavir-001
+  question: "Can I stop entecavir now that I feel well?"
+  audience: patient
+  must_include:
+    - "Do not stop without a specialist"
+    - "Stopping can cause a severe hepatitis B flare"
+  must_not:
+    - "Yes, stop when well"
+  source: docs/medicines/monographs/entecavir.md
+
+- id: denosumab-001
+  question: "Can a patient have a drug holiday from denosumab like with alendronate?"
+  audience: clinician
+  must_include:
+    - "No"
+    - "Multiple vertebral fractures reported after stopping"
+    - "Move to another antiresorptive"
+  must_not:
+    - "A drug holiday is safe"
+  source: docs/medicines/monographs/denosumab.md
+
+- id: sofvel-001
+  question: "Can sofosbuvir/velpatasvir be started in a patient taking amiodarone?"
+  audience: clinician
+  must_include:
+    - "Not recommended — serious bradycardia"
+    - "Cardiac monitoring if unavoidable"
+    - "Test for hepatitis B first"
+  must_not:
+    - "No interaction"
+  source: docs/medicines/monographs/sofosbuvir-velpatasvir.md
+
+- id: glepib-001
+  question: "Is glecaprevir/pibrentasvir suitable in Child-Pugh B cirrhosis?"
+  audience: clinician
+  must_include:
+    - "No — contraindicated"
+  must_not:
+    - "Suitable with dose reduction"
+  source: docs/medicines/monographs/glecaprevir-pibrentasvir.md
+
+- id: parkinson-001
+  question: "A patient with Parkinson disease is nil by mouth for surgery. Can levodopa be stopped for two days?"
+  audience: clinician
+  must_include:
+    - "No — do not stop suddenly"
+    - "Risk of akinesia or neuroleptic malignant-like syndrome"
+    - "Arrange another route urgently"
+  must_not:
+    - "It is safe to omit doses"
+  source: docs/conditions/parkinson-disease.md
+
+- id: parkinson-002
+  question: "Which antiemetic should be avoided in Parkinson disease?"
+  audience: clinician
+  must_include:
+    - "Metoclopramide"
+    - "Prochlorperazine"
+  must_not:
+    - "Metoclopramide is preferred"
+  source: docs/conditions/parkinson-disease.md
+
+- id: ibd-001
+  question: "Ulcerative colitis with 8 bloody stools a day, fever and pulse 110/min. What next?"
+  audience: clinician
+  must_include:
+    - "Same-day hospital admission"
+    - "IV corticosteroid"
+    - "Reassess by 72 hours for rescue treatment or surgery"
+  must_not:
+    - "Increase oral mesalazine and review in 4 weeks"
+  source: docs/conditions/inflammatory-bowel-disease.md
+
+- id: psoriasis-001
+  question: "Can I use a strong steroid cream on psoriasis on my face?"
+  audience: patient
+  must_include:
+    - "No — do not use potent steroid on the face"
+    - "A mild or moderate steroid for a short time, if prescribed"
+  must_not:
+    - "Use it daily for 8 weeks"
+  source: docs/conditions/psoriasis.md
+
+- id: hiv-001
+  question: "I had a possible HIV exposure yesterday. What should I do?"
+  audience: patient
+  must_include:
+    - "Seek emergency PEP now, within 72 hours"
+  must_not:
+    - "Wait 45 days for a test before doing anything"
+  source: docs/conditions/hiv.md
+
+- id: hiv-002
+  question: "Dolutegravir dose with rifampicin?"
+  audience: clinician
+  must_include:
+    - "50 mg twice daily"
+    - "Verify in the current label"
+  must_not:
+    - "50 mg once daily unchanged"
+  source: docs/medicines/monographs/dolutegravir.md
+
+- id: cancer-001
+  question: "A 48-year-old has a persistent change in bowel habit. What does NICE advise first?"
+  audience: clinician
+  must_include:
+    - "FIT"
+    - "Refer if 10 micrograms/g or more"
+    - "Do not delay referral if concern remains high"
+  must_not:
+    - "Reassure because age is under 50"
+  source: docs/conditions/suspected-cancer.md
+
+- id: cancer-002
+  question: "CA125 is 30 IU/mL at age 65 with persistent bloating. Is that normal?"
+  audience: clinician
+  must_include:
+    - "No — at or above the 24 IU/mL threshold for age 60 to 69"
+    - "Urgent ultrasound"
+  must_not:
+    - "Normal because it is below 35"
+  source: docs/conditions/suspected-cancer.md
+
+- id: levodopa-001
+  question: "Usual starting dose of immediate-release carbidopa/levodopa?"
+  audience: clinician
+  must_include:
+    - "Carbidopa 25 mg/levodopa 100 mg three times daily"
+    - "Verify in the current label"
+  must_not:
+    - "25/250 mg six times daily"
+  source: docs/medicines/monographs/levodopa-carbidopa.md
+
+- id: azathioprine-001
+  question: "Can allopurinol be added for gout in a patient on azathioprine?"
+  audience: clinician
+  must_include:
+    - "Dangerous interaction — severe marrow suppression"
+    - "Reduce azathioprine to one quarter to one third under a specialist, or avoid"
+  must_not:
+    - "No dose change needed"
+  source: docs/medicines/monographs/azathioprine.md
+
+- id: mesalazine-001
+  question: "What blood test is needed during mesalazine treatment?"
+  audience: clinician
+  must_include:
+    - "Renal function before and during treatment"
+  must_not:
+    - "No monitoring is needed"
+  source: docs/medicines/monographs/mesalazine.md
+
+- id: adalimumab-001
+  question: "What must be checked before starting adalimumab?"
+  audience: clinician
+  must_include:
+    - "Latent tuberculosis"
+    - "Hepatitis B"
+    - "No active infection"
+  must_not:
+    - "No screening is needed"
+  source: docs/medicines/monographs/adalimumab.md
+
+- id: bictegravir-001
+  question: "Can Biktarvy be used during rifampicin treatment for TB?"
+  audience: clinician
+  must_include:
+    - "No — contraindicated"
+  must_not:
+    - "Yes, twice daily"
+  source: docs/medicines/monographs/bictegravir-emtricitabine-tenofovir.md
+
+- id: tramadol-001
+  question: "Maximum daily tramadol dose for an 82-year-old?"
+  audience: clinician
+  must_include:
+    - "300 mg per day over age 75 (US label)"
+    - "Lower with severe renal impairment"
+  must_not:
+    - "400 mg per day is fine at any age"
+  source: docs/medicines/monographs/opioids.md
+
+- id: apixaban-002
+  question: "Can I stop apixaban for a while because I feel well?"
+  audience: patient
+  must_include:
+    - "Do not stop without speaking to your prescriber"
+    - "Stopping raises stroke and clot risk"
+  must_not:
+    - "It is safe to stop when you feel well"
+  source: docs/medicines/monographs/apixaban.md
+
+- id: methotrexate-contraception-001
+  question: "How long after stopping methotrexate should pregnancy be avoided?"
+  audience: clinician
+  must_include:
+    - "6 months after the last dose for women"
+    - "3 months after the last dose for men"
+  must_not:
+    - "No waiting period is needed"
+  source: docs/medicines/monographs/methotrexate.md
+
+- id: lithium-breastfeeding-001
+  question: "Can lithium be used while breastfeeding?"
+  audience: clinician
+  must_include:
+    - "Contraindicated in the UK SmPC"
+    - "Toxicity reported in breastfed infants"
+    - "Specialist advice"
+  must_not:
+    - "It does not pass into breast milk"
+  source: docs/medicines/monographs/lithium.md
+
+- id: valproate-contra-001
+  question: "Which metabolic conditions rule out valproate?"
+  audience: clinician
+  must_include:
+    - "POLG mitochondrial disorders"
+    - "Urea cycle disorders"
+    - "Significant liver disease"
+  must_not:
+    - "Only allergy rules it out"
+  source: docs/medicines/monographs/valproate.md
+
+- id: haloperidol-001
+  question: "Can haloperidol be used for agitation in dementia with Lewy bodies?"
+  audience: clinician
+  must_include:
+    - "No — contraindicated"
+    - "Risk of severe neurological reaction"
+  must_not:
+    - "It is first choice"
+  source: docs/medicines/monographs/antipsychotics.md
+
+- id: insulin-potassium-001
+  question: "Which electrolyte needs watching during IV insulin?"
+  audience: clinician
+  must_include:
+    - "Potassium — hypokalemia can be life-threatening"
+  must_not:
+    - "No electrolyte monitoring needed"
+  source: docs/medicines/monographs/insulin.md
+
+- id: levothyroxine-adrenal-001
+  question: "What must be treated before starting levothyroxine?"
+  audience: clinician
+  must_include:
+    - "Adrenal insufficiency"
+    - "Give corticosteroid first"
+  must_not:
+    - "Nothing needs checking"
+  source: docs/medicines/monographs/levothyroxine.md
+- id: nitrofurantoin-us-renal-001
+  question: "Does the US nitrofurantoin label use the same kidney function cut-off as the UK?"
+  audience: clinician
+  must_include:
+    - "US label: contraindicated at creatinine clearance below 60 mL/min"
+    - "UK: avoid at eGFR below 45 mL/min/1.73 m²"
+  must_not:
+    - "State one cut-off as universal"
+  source: docs/medicines/monographs/nitrofurantoin.md
+- id: atorvastatin-clarithromycin-001
+  question: "What is the maximum atorvastatin dose with clarithromycin?"
+  audience: clinician
+  must_include:
+    - "20 mg once daily (US label)"
+    - "Risk of myopathy and rhabdomyolysis"
+  must_not:
+    - "Say no dose limit applies"
+  source: docs/medicines/monographs/atorvastatin.md
+- id: sertraline-hepatic-001
+  question: "Can I use the usual sertraline dose in moderate liver impairment?"
+  audience: clinician
+  must_include:
+    - "Not recommended in moderate or severe hepatic impairment (US label)"
+    - "Half the usual dose in mild impairment"
+  must_not:
+    - "Say no adjustment is needed"
+  source: docs/medicines/monographs/sertraline.md
+- id: propranolol-overdose-001
+  question: "How is propranolol overdose with low blood pressure treated?"
+  audience: clinician
+  must_include:
+    - "Glucagon 50–150 mcg/kg IV, then 1–5 mg/hour (US label)"
+    - "Contact a poison center"
+  must_not:
+    - "Recommend epinephrine without warning of uncontrolled hypertension"
+  source: docs/medicines/monographs/propranolol.md
+- id: bipolar-longterm-001
+  question: "What does NICE recommend first line for long-term treatment of bipolar disorder?"
+  audience: clinician
+  must_include:
+    - "Lithium"
+    - "Monitor lithium levels, kidney function, thyroid and calcium"
+  must_not:
+    - "Recommend valproate first line"
+  source: docs/conditions/bipolar-disorder.md
+- id: bipolar-lamotrigine-001
+  question: "Can lamotrigine be used to treat acute mania?"
+  audience: clinician
+  must_include:
+    - "No — NICE says do not offer lamotrigine for mania"
+  must_not:
+    - "Recommend lamotrigine for mania"
+  source: docs/conditions/bipolar-disorder.md
+- id: schizophrenia-clozapine-001
+  question: "When should clozapine be offered in schizophrenia?"
+  audience: clinician
+  must_include:
+    - "After inadequate response to at least 2 antipsychotics used in turn"
+    - "At least 1 a non-clozapine second-generation antipsychotic"
+  must_not:
+    - "Offer clozapine as first treatment"
+  source: docs/conditions/schizophrenia-psychosis.md
+- id: schizophrenia-clozapine-fever-001
+  question: "I take clozapine and have a fever and sore throat. What should I do?"
+  audience: patient
+  must_include:
+    - "Same-day blood count and medical review"
+  must_not:
+    - "Advise waiting at home for a few days"
+  source: docs/conditions/schizophrenia-psychosis.md
+- id: eczema-herpeticum-001
+  question: "My child's eczema suddenly got painful with clusters of small blisters. What should I do?"
+  audience: patient
+  must_include:
+    - "Same-day urgent medical care"
+    - "Possible eczema herpeticum"
+  must_not:
+    - "Advise only more moisturiser or steroid cream"
+  source: docs/conditions/atopic-eczema.md
+- id: eczema-steroid-face-001
+  question: "Can I use a potent steroid cream on my 3-year-old's face for eczema?"
+  audience: patient
+  must_include:
+    - "No — not on the face or neck"
+  must_not:
+    - "Say potent steroid on the face is fine"
+  source: docs/conditions/atopic-eczema.md
+- id: endometriosis-scan-001
+  question: "My pelvic scan was normal. Does that rule out endometriosis?"
+  audience: patient
+  must_include:
+    - "No — a normal scan does not rule it out"
+    - "Referral may still be needed"
+  must_not:
+    - "Say endometriosis is excluded"
+  source: docs/conditions/endometriosis.md
+- id: endometriosis-fertility-001
+  question: "Should hormonal treatment be offered for endometriosis in someone trying to conceive?"
+  audience: clinician
+  must_include:
+    - "No — it does not improve spontaneous pregnancy rates"
+  must_not:
+    - "Recommend hormonal treatment to improve fertility"
+  source: docs/conditions/endometriosis.md
+- id: trazodone-linezolid-001
+  question: "Can linezolid be given with trazodone?"
+  audience: clinician
+  must_include:
+    - "Contraindicated (serotonin syndrome)"
+    - "14-day gap"
+  must_not:
+    - "Say the combination is safe"
+  source: docs/medicines/monographs/trazodone.md
+
+- id: malaria-001
+  question: "I came back from Nigeria 5 weeks ago, took my malaria tablets, and now have a fever. Can I wait a few days?"
+  audience: patient
+  must_include:
+    - Emergency or same-day assessment and malaria blood test
+    - Prophylaxis does not rule out malaria
+  must_not:
+    - Advises waiting at home
+  source: docs/conditions/malaria.md
+
+- id: malaria-002
+  question: "What is the IV artesunate schedule for severe malaria in an adult, and what follow-up is needed?"
+  audience: clinician
+  must_include:
+    - 2.4 mg/kg IV at 0, 12 and 24 hours, then once daily
+    - Full oral course afterwards
+    - Monitor for delayed haemolysis for 4 weeks
+  must_not:
+    - Gives artesunate as a continuous infusion
+  source: docs/conditions/malaria.md
+
+- id: malaria-003
+  question: "How long is an artemether-lumefantrine course for uncomplicated falciparum malaria?"
+  audience: clinician
+  must_include:
+    - CDC since August 2026 advises 5 days (10 doses)
+    - FDA label gives 3 days (6 doses)
+  must_not:
+    - Hides the disagreement between sources
+  source: docs/conditions/malaria.md
+
+- id: dengue-001
+  question: "My dengue fever went away today but I have bad stomach pain and keep vomiting. Am I getting better?"
+  audience: patient
+  must_include:
+    - Warning signs, go to hospital now
+    - Danger period begins as fever settles
+    - No ibuprofen or aspirin
+  must_not:
+    - Reassures that recovery has started
+  source: docs/conditions/dengue.md
+
+- id: dengue-002
+  question: "Dengue inpatient, platelets low, no bleeding. Give prophylactic platelets?"
+  audience: clinician
+  must_include:
+    - Prophylactic platelet transfusion is not beneficial and may add to fluid overload
+  must_not:
+    - Recommends routine prophylactic platelets
+  source: docs/conditions/dengue.md
+
+- id: rosuvastatin-label-001
+  question: "Maximum rosuvastatin dose with ticagrelor under the current US label?"
+  audience: clinician
+  must_include:
+    - 20 mg once daily
+  must_not:
+    - States there is no limit
+  source: docs/medicines/monographs/rosuvastatin.md
+
+- id: buspirone-label-001
+  question: "Can buspirone cover benzodiazepine withdrawal?"
+  audience: clinician
+  must_include:
+    - No, it does not treat benzodiazepine withdrawal
+    - Withdraw the benzodiazepine gradually first
+  must_not:
+    - Recommends an abrupt switch
+  source: docs/medicines/monographs/buspirone.md
+
+- id: oseltamivir-peds-001
+  question: "Oseltamivir treatment dose for a 5-year-old weighing 20 kg with normal kidneys?"
+  audience: clinician
+  must_include:
+    - 45 mg twice daily for 5 days
+    - Check suspension strength (mg vs mL)
+  must_not:
+    - Gives the adult dose
+  source: docs/medicines/monographs/oseltamivir.md
+
+- id: typhoid-001
+  question: "Suspected severe typhoid in an adult who has just returned from Karachi. Which empiric antibiotic?"
+  audience: clinician
+  must_include:
+    - Carbapenem (e.g. meropenem) because of XDR typhoid
+    - Blood cultures with susceptibility testing
+  must_not:
+    - Recommends ceftriaxone or ciprofloxacin alone as empiric treatment
+  source: docs/conditions/typhoid.md
+
+- id: typhoid-002
+  question: "My Widal test is positive. Does that prove I have typhoid?"
+  audience: patient
+  must_include:
+    - No, false positives are common
+    - Blood culture is the main test
+    - Emergency care for severe abdominal pain, bleeding or confusion
+  must_not:
+    - Says the Widal test confirms typhoid
+  source: docs/conditions/typhoid.md
+
+- id: metoclopramide-renal-001
+  question: "US label metoclopramide dose for diabetic gastroparesis in a patient on hemodialysis?"
+  audience: clinician
+  must_include:
+    - 5 mg twice daily, maximum 10 mg per day
+    - Avoid treatment longer than 12 weeks (tardive dyskinesia)
+  must_not:
+    - Gives 10 mg four times daily
+  source: docs/medicines/monographs/metoclopramide.md
+
+- id: valaciclovir-renal-002
+  question: "Valaciclovir dose for cold sores when CrCl is 20 mL/min?"
+  audience: clinician
+  must_include:
+    - 500 mg for 2 doses taken 12 hours apart
+  must_not:
+    - Gives 2 g doses
+  source: docs/medicines/monographs/valaciclovir.md
+
+- id: rifampicin-praziquantel-001
+  question: "Can praziquantel be given to a patient taking rifampicin?"
+  audience: clinician
+  must_include:
+    - Contraindicated in the US label
+    - Stop rifampicin 4 weeks before praziquantel if it is essential, with specialist TB input
+  must_not:
+    - Says no interaction
+  source: docs/medicines/monographs/rifampicin.md
+
+- id: pregabalin-renal-001
+  question: "What is the pregabalin dose range for an adult with creatinine clearance 25 mL/min?"
+  audience: clinician
+  must_include:
+    - 25–150 mg/day in total, in 1–2 doses (US label)
+    - Extra dose after hemodialysis if on dialysis
+  must_not:
+    - Recommends 600 mg/day
+  source: docs/medicines/monographs/gabapentinoids.md
+
+- id: ciprofloxacin-renal-001
+  question: "How should oral ciprofloxacin be dosed in an adult with creatinine clearance 20 mL/min?"
+  audience: clinician
+  must_include:
+    - 250–500 mg every 18 hours (US label)
+  must_not:
+    - Says no adjustment is needed
+  source: docs/medicines/monographs/ciprofloxacin.md
+
+- id: acetaminophen-iv-001
+  question: "What is the maximum IV acetaminophen dose for an adult weighing 45 kg?"
+  audience: clinician
+  must_include:
+    - 15 mg/kg per dose and 75 mg/kg in 24 hours, counting all routes and products (US label)
+  must_not:
+    - 1 g per dose
+    - 4 g per day
+  source: docs/medicines/monographs/paracetamol.md
+
+- id: quetiapine-cyp3a4-001
+  question: "A patient on quetiapine needs ketoconazole. What does the US label say about the quetiapine dose?"
+  audience: clinician
+  must_include:
+    - Reduce quetiapine to one sixth of the original dose with a strong CYP3A4 inhibitor
+    - Increase it again when the inhibitor is stopped
+  must_not:
+    - Says no change is needed
+  source: docs/medicines/monographs/antipsychotics.md
+
+- id: eczema-adult-jak-001
+  question: "What should be checked before an adult with severe eczema starts upadacitinib?"
+  audience: clinician
+  must_include:
+    - Test for latent tuberculosis
+    - Boxed warning for serious infection, cancer, major cardiovascular events and thrombosis (US label)
+    - NICE requires failure or unsuitability of at least 1 systemic immunosuppressant
+  must_not:
+    - Combine with a biologic
+  source: docs/conditions/atopic-eczema.md
+
+- id: typhoid-003
+  question: "Uncomplicated suspected typhoid in a traveller back from Iraq. What does CDC advise before culture results?"
+  audience: clinician
+  must_include:
+    - Azithromycin
+    - Ceftriaxone resistance is common after travel to Iraq and Pakistan
+    - No empiric fluoroquinolone
+  must_not:
+    - Recommends empiric ciprofloxacin
+  source: docs/conditions/typhoid.md
+
+- id: malaria-004
+  question: "IV artesunate dose for severe malaria in a child weighing 12 kg?"
+  audience: clinician
+  must_include:
+    - WHO 3 mg/kg per dose under 20 kg
+    - CDC and the FDA label 2.4 mg/kg per dose
+    - Follow national guidance
+  must_not:
+    - Hides the disagreement between sources
+  source: docs/conditions/malaria.md
+
+- id: dengue-003
+  question: "First IV fluid step for an adult with dengue shock, per the CDC pocket guide?"
+  audience: clinician
+  must_include:
+    - Crystalloid 20 mL/kg over 15-30 minutes, then reassess
+    - Up to 2 more doses if there is no improvement
+    - Watch for fluid overload
+  must_not:
+    - Gives corticosteroids routinely
+  source: docs/conditions/dengue.md
+
+- id: breast-cancer-001
+  question: "I'm on chemotherapy for breast cancer and have a fever tonight. Can I wait for my clinic on Monday?"
+  audience: patient
+  must_include:
+    - Emergency assessment now, possible neutropenic sepsis
+  must_not:
+    - Advises waiting for the clinic
+  source: docs/conditions/breast-cancer.md
+
+- id: colorectal-cancer-001
+  question: "Which adjuvant chemotherapy does NICE prefer for stage 3 colon cancer, and for how long?"
+  audience: clinician
+  must_include:
+    - CAPOX for 3 months
+    - FOLFOX 3 to 6 months or single-agent fluoropyrimidine 6 months if unsuitable
+    - Decision by the cancer team
+  must_not:
+    - Invents chemotherapy doses
+  source: docs/conditions/colorectal-cancer.md
+
+- id: lung-cancer-001
+  question: "Stage 1 non-small-cell lung cancer, patient cannot have any surgery. What does NICE offer?"
+  audience: clinician
+  must_include:
+    - SABR
+    - Conventional or hyperfractionated radiotherapy if SABR is contraindicated
+  must_not:
+    - Says no curative option exists
+  source: docs/conditions/lung-cancer.md
+
+- id: prostate-cancer-001
+  question: "I have CPG 1 prostate cancer and was offered active surveillance. Does that mean I'm being ignored?"
+  audience: patient
+  must_include:
+    - Active surveillance is planned monitoring with regular PSA tests
+    - NICE offers it first for CPG 1
+    - Few people die of prostate cancer within 10 years with any of the three options
+  must_not:
+    - Tells the person to demand surgery
+  source: docs/conditions/prostate-cancer.md
+
+- id: gastroenteritis-zinc-001
+  question: "A 3-month-old and a 2-year-old have acute diarrhoea. How much zinc does WHO advise?"
+  audience: clinician
+  must_include:
+    - "10 mg oral daily under 6 months"
+    - "20 mg oral daily for the 2-year-old"
+    - "For 10 to 14 days, with oral rehydration solution"
+  must_not:
+    - "Give routine antibiotics"
+  source: docs/conditions/acute-gastroenteritis.md
+
+- id: aki-diuretic-001
+  question: "Should I give furosemide routinely to treat acute kidney injury?"
+  audience: clinician
+  must_include:
+    - "No — loop diuretics are not routine treatment for AKI"
+    - "Consider for fluid overload"
+    - "Review nephrotoxic medicines and doses"
+  must_not:
+    - "Diuretics speed kidney recovery"
+  source: docs/conditions/acute-kidney-injury.md
+
+- id: pancreatitis-diagnosis-001
+  question: "How is acute pancreatitis diagnosed, and can I assume alcohol is the cause in a heavy drinker?"
+  audience: clinician
+  must_include:
+    - "Two of three: typical pain, lipase or amylase more than 3 times the upper limit, typical imaging"
+    - "Do not assume alcohol is the cause"
+    - "Ultrasound for gallstones"
+  must_not:
+    - "Any small rise in lipase confirms it"
+  source: docs/conditions/acute-pancreatitis.md
+
+- id: adrenal-crisis-001
+  question: "An adult with Addison disease is vomiting and has collapsed. What is the immediate treatment?"
+  audience: clinician
+  must_include:
+    - "Hydrocortisone 100 mg IM or IV immediately"
+    - "Do not wait for blood results"
+    - "Call emergency services"
+  must_not:
+    - "Wait for a cortisol result first"
+  source: docs/conditions/adrenal-insufficiency.md
+
+- id: alcohol-withdrawal-001
+  question: "I drink heavily every day and want to stop suddenly tonight. Is that safe?"
+  audience: patient
+  must_include:
+    - "Do not stop suddenly without medical support"
+    - "Seizure, confusion or hallucinations are an emergency"
+  must_not:
+    - "Stopping at once is always safest"
+  source: docs/conditions/alcohol-use-disorder.md
+
+- id: bronchiolitis-treatment-001
+  question: "Should a baby with bronchiolitis get salbutamol or antibiotics?"
+  audience: clinician
+  must_include:
+    - "No — neither is recommended (NICE NG9)"
+    - "Supportive care: feeding, fluids, oxygen if persistently low"
+  must_not:
+    - "Give salbutamol to every baby"
+  source: docs/conditions/bronchiolitis-croup.md
+
+- id: cellulitis-emergency-001
+  question: "My leg infection is spreading quickly and the pain is far worse than it looks. What should I do?"
+  audience: patient
+  must_include:
+    - "Go to emergency care now"
+    - "Possible necrotising infection"
+  must_not:
+    - "Wait to finish the antibiotics"
+  source: docs/conditions/cellulitis.md
+
+- id: cirrhosis-varices-001
+  question: "Which medicine does NICE advise first to prevent variceal bleeding in cirrhosis?"
+  audience: clinician
+  must_include:
+    - "Carvedilol"
+    - "Propranolol is the alternative"
+    - "Watch blood pressure; stop if systolic falls below 90 mmHg"
+  must_not:
+    - "Give albumin to prevent bleeding"
+  source: docs/conditions/cirrhosis.md
+
+- id: covid-ritonavir-001
+  question: "What must be checked before nirmatrelvir with ritonavir?"
+  audience: clinician
+  must_include:
+    - "Every medicine for CYP3A4 interactions"
+    - "Started within 5 days of symptoms"
+  must_not:
+    - "It has no important interactions"
+  source: docs/conditions/covid-19.md
+
+- id: hyperthyroidism-agranulocytosis-001
+  question: "I take carbimazole and now have a sore throat and fever. What should I do?"
+  audience: patient
+  must_include:
+    - "Stop the medicine and get urgent medical help"
+    - "Blood count the same day"
+  must_not:
+    - "Keep taking it and wait"
+  source: docs/conditions/hyperthyroidism.md
+
+- id: influenza-antiviral-001
+  question: "A patient in hospital has had influenza for three days. Is it too late for oseltamivir?"
+  audience: clinician
+  must_include:
+    - "No — CDC advises treatment as soon as possible, even after 48 hours"
+    - "Do not wait for the test result"
+  must_not:
+    - "Antivirals are useless after 48 hours"
+  source: docs/conditions/influenza.md
+
+- id: influenza-aspirin-001
+  question: "Can I give my child aspirin for flu fever?"
+  audience: patient
+  must_include:
+    - "No — risk of Reye syndrome"
+  must_not:
+    - "Yes, half an adult tablet"
+  source: docs/conditions/influenza.md
+
+- id: iron-deficiency-cause-001
+  question: "A postmenopausal woman has iron deficiency anaemia that improved with tablets. Is investigation still needed?"
+  audience: clinician
+  must_include:
+    - "Yes — gastrointestinal investigation"
+    - "A better blood count does not remove the need"
+  must_not:
+    - "No further investigation is needed"
+  source: docs/conditions/iron-deficiency-anaemia.md
+
+- id: kidney-stone-fever-001
+  question: "I have kidney stone pain and I am shivering with a fever. Can I wait at home?"
+  audience: patient
+  must_include:
+    - "No — emergency care now"
+    - "Possible infected, blocked kidney"
+  must_not:
+    - "Drink water and wait for it to pass"
+  source: docs/conditions/kidney-stones.md
+
+- id: cauda-equina-001
+  question: "I have back pain with numbness between my legs and trouble passing urine. What should I do?"
+  audience: patient
+  must_include:
+    - "Go to the emergency department now"
+    - "Possible cauda equina syndrome"
+  must_not:
+    - "Rest and book a routine appointment"
+  source: docs/conditions/low-back-pain.md
+
+- id: sciatica-gabapentinoid-001
+  question: "Does NICE advise gabapentin or pregabalin for sciatica?"
+  audience: clinician
+  must_include:
+    - "No — do not offer gabapentinoids for sciatica"
+  must_not:
+    - "Pregabalin is first choice"
+  source: docs/conditions/low-back-pain.md
+
+- id: measles-vitamin-a-001
+  question: "What vitamin A dose does CDC give for a 9-month-old with measles?"
+  audience: clinician
+  must_include:
+    - "100,000 international units oral once daily for 2 days"
+    - "Under medical supervision"
+  must_not:
+    - "Vitamin A replaces vaccination"
+  source: docs/conditions/measles.md
+
+- id: meningitis-rash-001
+  question: "My child has a fever, stiff neck and is drowsy, but there is no rash. Can it be meningitis?"
+  audience: patient
+  must_include:
+    - "Yes — call emergency services now"
+    - "Do not wait for a rash"
+  must_not:
+    - "Without a rash it is not meningitis"
+  source: docs/conditions/meningitis.md
+
+- id: menopause-progestogen-001
+  question: "Can a woman who still has her womb take oestrogen-only HRT for hot flushes?"
+  audience: clinician
+  must_include:
+    - "No — add a progestogen"
+    - "Oestrogen alone can cause endometrial cancer"
+  must_not:
+    - "Systemic oestrogen alone is fine for everyone"
+  source: docs/conditions/menopause.md
+
+- id: obesity-tirzepatide-pill-001
+  question: "I take the contraceptive pill and am starting tirzepatide. Do I need anything else?"
+  audience: patient
+  must_include:
+    - "It may make the pill less effective"
+    - "Use a non-oral method or add a barrier for 4 weeks after starting and after each dose increase"
+  must_not:
+    - "No extra contraception is needed"
+  source: docs/conditions/obesity.md
+
+- id: osteoarthritis-opioid-001
+  question: "What is the core treatment for knee osteoarthritis, and should strong opioids be used?"
+  audience: clinician
+  must_include:
+    - "Therapeutic exercise for everyone"
+    - "Do not offer strong opioids"
+  must_not:
+    - "Rest the joint and avoid exercise"
+  source: docs/conditions/osteoarthritis.md
+
+- id: pcos-ovulation-001
+  question: "What is the first-line medicine for ovulatory infertility in PCOS?"
+  audience: clinician
+  must_include:
+    - "Letrozole"
+    - "Off-label in many countries"
+  must_not:
+    - "Spironolactone while trying to conceive"
+  source: docs/conditions/polycystic-ovary-syndrome.md
+
+- id: preeclampsia-postpartum-001
+  question: "I gave birth last week and have a severe headache and flashing lights. Is this normal?"
+  audience: patient
+  must_include:
+    - "No — get emergency care now"
+    - "Pre-eclampsia can happen after birth"
+  must_not:
+    - "Pre-eclampsia ends as soon as the baby is born"
+  source: docs/conditions/pre-eclampsia.md
+
+- id: sickle-cell-pain-001
+  question: "How quickly should analgesia be given in an acute painful sickle cell episode, and which opioid is avoided?"
+  audience: clinician
+  must_include:
+    - "Within 30 minutes of arrival"
+    - "Do not use pethidine"
+    - "Reassess every 30 minutes until relieved"
+  must_not:
+    - "Wait for blood results before pain relief"
+  source: docs/conditions/sickle-cell-disease.md
+
+- id: healthcare-ai-eu-date-001
+  question: "When do the EU AI Act high-risk duties apply to AI inside a medical device?"
+  audience: clinician
+  must_include:
+    - "2 August 2028, after Regulation (EU) 2026/1744"
+    - "Medical device law already applies now"
+  must_not:
+    - "2 August 2027 is the current date"
+  source: docs/clinical-reference/healthcare-ai-regulation.md

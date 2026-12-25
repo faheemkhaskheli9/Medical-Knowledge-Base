@@ -1,6 +1,7 @@
 ---
 title: Drug Names by Region
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - WHO International Nonproprietary Names (INN)
   - BNF; DailyMed; DRAP drug registration database

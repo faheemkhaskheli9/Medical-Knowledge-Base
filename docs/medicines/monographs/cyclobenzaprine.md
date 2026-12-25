@@ -1,8 +1,9 @@
 ---
 title: Cyclobenzaprine
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA cyclobenzaprine tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Flexeril (cyclobenzaprine hydrochloride tablets) labeling (accessdata.fda.gov; brand discontinued in the US)
   - FDA generic cyclobenzaprine hydrochloride tablets labeling (DailyMed)
   - FDA Amrix (cyclobenzaprine extended-release capsules) labeling (accessdata.fda.gov)
@@ -19,10 +20,10 @@ region: US/Canada (not licensed in the UK)
 |------------|------|
 | Adult (acute painful musculoskeletal conditions, adjunct to rest and physical therapy) | **5 mg PO three times daily**; may increase to 10 mg three times daily based on response |
 | Duration | **Short term only — use for longer than 2 to 3 weeks is not recommended** |
-| Older adults | Start 5 mg and titrate slowly (higher plasma levels; see label) |
+| Older adults | Start 5 mg and titrate slowly ; consider less frequent doses (exposure about 1.7-fold higher at 65 and over) |
 | Mild hepatic impairment | Start 5 mg and titrate slowly |
 | Moderate or severe hepatic impairment | **Not recommended** |
-| Paediatric (under 15 years), renal impairment | See label |
+| Under 15 years | Safety and effectiveness not established |
 
 - Extended-release capsules (e.g. Amrix) are dosed once daily and are not interchangeable mg-for-mg with tablets — see that label.
 - Listed as potentially inappropriate in older adults (anticholinergic, sedation) — see [older adults](../../special-populations/older-adults.md).
@@ -51,11 +52,11 @@ region: US/Canada (not licensed in the UK)
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: drowsiness, dry mouth, dizziness, fatigue — see label.
+- Common at 5 mg: drowsiness (29%), dry mouth (21%), fatigue (6%), headache (5%).
 - Serious: serotonin syndrome, arrhythmias, seizures, anticholinergic toxicity — see label.
 
 ## Pregnancy / lactation
-See label and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
+No adequate human pregnancy data. Not known if it passes into breast milk, though related tricyclics do — use with caution. See [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
 Sedation and falls risk (especially older adults); stop after 2–3 weeks; cardiac history before prescribing; serotonergic co-medication.

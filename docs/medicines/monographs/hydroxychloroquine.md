@@ -1,8 +1,9 @@
 ---
 title: Hydroxychloroquine
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Plaquenil (April 2026) labeling (openFDA; accessed December 2026)
   - FDA hydroxychloroquine sulfate (Plaquenil) labeling
   - BNF hydroxychloroquine sulfate monograph
   - American Academy of Ophthalmology 2016 recommendations on screening for chloroquine and hydroxychloroquine retinopathy
@@ -18,10 +19,14 @@ region: global
 ## Dosing (adult, oral)
 | Indication | Dose |
 |------------|------|
-| Rheumatoid arthritis | 200–400 mg daily, as a single dose or 2 divided doses (FDA) |
+| Rheumatoid arthritis | US label: start 400–600 mg daily, then 200–400 mg daily, in 1 or 2 doses. Above 5 mg/kg/day, eye damage is more likely |
 | Systemic / discoid lupus erythematosus | 200–400 mg daily (FDA) |
 | **Long-term maximum (retinal safety)** | **≤ 5 mg/kg actual body weight per day** (AAO 2016, RCOphth 2020) |
 | Malaria prophylaxis (chloroquine-sensitive areas only) | 400 mg once weekly, starting 2 weeks before travel and continuing 4 weeks after leaving (FDA) |
+| Uncomplicated malaria, adult (chloroquine-sensitive only, FDA) | 800 mg, then 400 mg at 6, 24 and 48 hours (total 2000 mg) |
+| Malaria, child ≥ 31 kg (FDA) | Prevention: 6.5 mg/kg (max 400 mg) once weekly. Treatment: 13 mg/kg (max 800 mg), then 6.5 mg/kg (max 400 mg) at 6, 24 and 48 hours |
+
+Not for children under 31 kg: tablets must not be crushed or divided (FDA). *P. vivax* and *P. ovale* also need an 8-aminoquinoline for cure. See [malaria](../../conditions/malaria.md).
 
 Renal or hepatic impairment: use with caution; reduced eGFR raises the retinopathy risk. Take with food or milk.
 

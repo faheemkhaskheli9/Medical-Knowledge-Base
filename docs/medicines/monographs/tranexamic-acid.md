@@ -1,8 +1,9 @@
 ---
 title: Tranexamic acid
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA tranexamic acid tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA tranexamic acid tablets (Lysteda) labeling
   - FDA tranexamic acid injection (Cyklokapron) labeling, including boxed warning (intravenous use only)
   - FDA update to health care professionals — risk of inadvertent intrathecal (spinal) administration of tranexamic acid injection
@@ -51,6 +52,7 @@ UK IV renal reduction (Cyklokapron SmPC): serum creatinine 120–249 µmol/L: 10
 | Drug | Effect |
 |------|--------|
 | Combined hormonal contraceptives | Thrombosis — contraindicated with oral TXA (FDA) |
+| Tissue plasminogen activators (e.g. alteplase) | Each may reduce the effect of the other |
 | Factor IX complex, anti-inhibitor coagulant complex | Thrombosis risk |
 | All-trans retinoic acid (tretinoin, for APL) | Procoagulant effect may worsen |
 

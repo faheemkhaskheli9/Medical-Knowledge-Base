@@ -1,8 +1,9 @@
 ---
 title: Naproxen
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA naproxen and naproxen sodium tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Naprosyn, EC-Naprosyn and Anaprox DS labeling (accessdata.fda.gov, 2021 and 2024 revisions), including boxed warning
   - FDA Naprosyn suspension labeling
   - FDA naproxen and naproxen sodium generic labeling (DailyMed)
@@ -18,11 +19,13 @@ region: global (US prescription dosing shown; over-the-counter products have sep
 |------------|------|
 | Rheumatoid arthritis, osteoarthritis, ankylosing spondylitis | 250 mg or 500 mg twice daily (suspension: 250 mg, 375 mg or 500 mg twice daily). Patients who tolerate lower doses well may be increased to 1500 mg/day for up to 6 months |
 | Acute gout | 750 mg, then 250 mg every 8 hours until the attack subsides |
+| Pain, period pain, acute tendonitis or bursitis (naproxen **sodium**) | 550 mg, then 550 mg every 12 hours or 275 mg every 6–8 hours. Maximum 1375 mg on day 1, then 1100 mg/day |
+| Polyarticular juvenile idiopathic arthritis | About 10 mg/kg/day of naproxen in 2 doses; tablets are unsuitable below 50 kg |
 | Renal impairment | Not recommended in moderate to severe and severe renal impairment (creatinine clearance below 30 mL/min) |
 | All patients | Lowest effective dose for the shortest duration consistent with treatment goals |
 
 - Dosing sections differ by formulation (tablets, suspension, naproxen sodium, delayed-release) — check the label for the product used.
-- Paediatric, hepatic impairment, older adults: see label.
+- Naproxen sodium 550 mg contains naproxen 500 mg. Do not combine naproxen products.
 
 ## Contraindications
 - Known hypersensitivity to naproxen.
@@ -42,13 +45,15 @@ region: global (US prescription dosing shown; over-the-counter products have sep
 | Warfarin, other anticoagulants and antiplatelets, aspirin, SSRIs/SNRIs | Increased bleeding risk — monitor. Analgesic-dose aspirin with naproxen is generally not recommended; aspirin does not consistently mitigate NSAID cardiovascular risk and adds GI risk |
 | ACE inhibitors, ARBs | Reduced antihypertensive effect — monitor blood pressure |
 | Loop and thiazide diuretics | Reduced natriuretic effect — monitor renal function and diuretic effect |
+| Colestyramine | Delays naproxen absorption — not recommended together |
+| Probenecid | Raises naproxen levels — monitor |
 | [Lithium](lithium.md) | Raised plasma lithium, reduced renal lithium clearance — monitor for lithium toxicity |
 | [Methotrexate](methotrexate.md) | Increased methotrexate toxicity (neutropenia, thrombocytopenia, renal dysfunction) — monitor |
 
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: see label.
+- Common: dyspepsia, abdominal pain, nausea, headache, rash, bruising, oedema.
 - Serious: GI bleeding, ulceration and perforation; myocardial infarction and stroke; renal impairment; hypersensitivity reactions; serious skin reactions.
 
 ## Pregnancy / lactation

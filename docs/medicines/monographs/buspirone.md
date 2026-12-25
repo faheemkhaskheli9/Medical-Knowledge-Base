@@ -1,8 +1,9 @@
 ---
 title: Buspirone
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA buspirone (December 2026) labeling (openFDA; accessed December 2026)
   - FDA BuSpar (buspirone hydrochloride) labeling (accessdata.fda.gov, 2001, 2007 and 2010 revisions)
   - FDA generic buspirone hydrochloride tablets labeling (DailyMed)
 region: global (US dosing shown)
@@ -16,17 +17,18 @@ region: global (US dosing shown)
 | Population | Dose |
 |------------|------|
 | Adult | Start 7.5 mg PO twice daily (15 mg/day); increase by 5 mg/day every 2–3 days as needed |
-| Maximum | **60 mg per day** |
+| Maximum | **60 mg per day** (20–30 mg/day in divided doses was common in trials) |
 | With erythromycin, itraconazole or nefazodone | Low buspirone dose, e.g. 2.5 mg (labels differ: once daily or twice daily); adjust by clinical assessment |
-| Paediatric, renal/hepatic impairment, older adults | See label |
+| Severe renal or hepatic impairment | **Not recommended** (higher levels, longer half-life) |
+| Food | Raises absorption — take always with food or always without |
 
 ## Contraindications
-- Other contraindications (e.g. hypersensitivity): see label.
+- Hypersensitivity to buspirone.
 - **MAOIs:** do not use buspirone with an MAOI intended to treat depression, or within 14 days of stopping either drug (serotonin syndrome and/or raised blood pressure). Starting buspirone in a patient treated with linezolid or IV methylene blue is also contraindicated.
 
 ## Warnings / boxed warnings
-- Serotonin syndrome with other serotonergic drugs — see label.
-- Other warnings: see label.
+- Serotonin syndrome with other serotonergic drugs (SSRIs, SNRIs, triptans).
+- **Does not treat benzodiazepine withdrawal:** withdraw benzodiazepines or other sedatives gradually before starting.
 
 ## Major interactions
 | Drug | Effect / action |
@@ -42,11 +44,11 @@ region: global (US dosing shown)
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: see label.
+- Common: dizziness, nausea, headache, nervousness, light-headedness, excitement.
 - Serious: serotonin syndrome (with serotonergic drugs) — see label.
 
 ## Pregnancy / lactation
-See label and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
+No adequate human pregnancy data. Avoid while breastfeeding if clinically possible (US label). See [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
 Response and adverse effects after dose changes; interacting medicines (especially new antibiotics, antifungals or antidepressants).

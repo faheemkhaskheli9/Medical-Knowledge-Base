@@ -1,8 +1,9 @@
 ---
 title: Ezetimibe
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Zetia (November 2026) labeling (openFDA; accessed December 2026)
   - FDA Zetia (ezetimibe tablets) labeling (accessdata.fda.gov, 2012 and 2023 revisions)
   - FDA generic ezetimibe tablets labeling (DailyMed)
   - UK ezetimibe 10 mg tablets SmPC (emc)
@@ -21,7 +22,8 @@ region: global (US dosing shown)
 | Renal impairment | No dose adjustment |
 | Mild hepatic impairment | No dose adjustment |
 | Moderate or severe hepatic impairment | **Not recommended** |
-| Paediatric, older adults | See label |
+| Paediatric | With a statin for heterozygous familial hypercholesterolaemia: 10 years and older, 10 mg once daily |
+| Missed dose | Take as soon as possible; do not double the next dose |
 
 - Fixed-dose combinations with statins (e.g. ezetimibe/simvastatin) carry the statin's own dose limits and interactions — check that product's label.
 
@@ -29,7 +31,6 @@ region: global (US dosing shown)
 - Hypersensitivity to ezetimibe.
 - **With a statin:** active liver disease or unexplained persistent raised transaminases; pregnancy and breastfeeding wording follows the statin's label.
 - With fenofibrate: wherever fenofibrate (or a statin/other LDL-lowering therapy being combined) is contraindicated.
-- Others: see label.
 
 ## Warnings / boxed warnings
 - No boxed warning.
@@ -49,11 +50,11 @@ region: global (US dosing shown)
 See [major interactions](../../interactions/major-interactions.md).
 
 ## Adverse effects
-- Common: see label (e.g. upper respiratory infection, diarrhoea, arthralgia were reported in trials).
+- Common (2% or more): upper respiratory infection, diarrhoea, arthralgia, sinusitis, pain in extremity, fatigue, influenza; myalgia and back pain with a statin.
 - Serious: hypersensitivity (including angioedema), myopathy/rhabdomyolysis, hepatitis, pancreatitis, cholelithiasis — see label.
 
 ## Pregnancy / lactation
-Limited human data — see label (and the statin label when combined) and [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
+Not enough human data to judge risk. With a statin, follow the statin label. See [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
 Lipids per guideline; liver tests when used with a statin (as the statin label directs); muscle symptoms; ciclosporin levels if co-prescribed; INR if on warfarin.

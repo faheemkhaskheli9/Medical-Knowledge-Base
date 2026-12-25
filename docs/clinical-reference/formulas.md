@@ -1,6 +1,7 @@
 ---
 title: Clinical Formulas
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - Cockcroft DW, Gault MH. Nephron 1976
   - Inker LA et al. NEJM 2021 (CKD-EPI 2021 race-free equation)

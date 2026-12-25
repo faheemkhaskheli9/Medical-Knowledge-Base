@@ -1,8 +1,11 @@
 ---
 title: Ciprofloxacin (fluoroquinolones)
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA ciprofloxacin tablets (December 2026) labeling (openFDA; accessed December 2026)
+  - Ciprofloxacin 250 mg SmPC (emc, UK; accessed December 2026)
+  - FDA Cipro labeling (DailyMed; accessed December 2026)
   - FDA fluoroquinolone labeling and Drug Safety Communications (2016, 2018)
   - MHRA fluoroquinolone restrictions (2019, 2024)
 region: global
@@ -16,12 +19,26 @@ region: global
 | Indication | Dose |
 |------------|------|
 | Complicated UTI / pyelonephritis | 500 mg every 12 h |
-| Other infections | 250–750 mg every 12 h depending on site and severity |
+| Skin, lower respiratory | 500–750 mg every 12 h for 7–14 days |
+| Bone and joint | 500–750 mg every 12 h for 4–8 weeks |
+| Infectious diarrhea | 500 mg every 12 h for 5–7 days |
+| Chronic bacterial prostatitis | 500 mg every 12 h for 28 days |
+| Uncomplicated cystitis (only if no alternative) | 250 mg every 12 h for 3 days |
+| Child 1–17 years, complicated UTI or pyelonephritis (not first choice) | 10–20 mg/kg (max 750 mg) every 12 h for 10–21 days |
 
-Reduce dose in renal impairment (CrCl < 50) — check label.
+Durations are from the US label; follow local resistance data and guidelines.
+
+| CrCl (mL/min), adults | Dose (US label) |
+|-----------------------|-----------------|
+| 30–50 | 250–500 mg every 12 h |
+| 5–29 | 250–500 mg every 18 h |
+| Hemodialysis or peritoneal dialysis | 250–500 mg every 24 h, after dialysis |
 
 ## Reserve for when alternatives are unsuitable
 FDA and MHRA restrict use for uncomplicated cystitis, acute sinusitis, and acute bronchitis because of serious, sometimes permanent, adverse effects.
+
+## Contraindications
+Hypersensitivity to any quinolone; **tizanidine**. Avoid if a previous fluoroquinolone caused a serious adverse reaction.
 
 ## Serious adverse effects (boxed warning)
 - **Tendinitis/tendon rupture** — higher risk age > 60, corticosteroids, kidney/heart/lung transplant

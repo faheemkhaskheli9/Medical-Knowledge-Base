@@ -1,3 +1,12 @@
+---
+title: Free Public Medical APIs
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
+sources:
+  - Provider documentation for each API listed
+region: global
+---
+
 # Free Public Medical APIs
 
 | API | Base URL | Example |
@@ -16,3 +25,4 @@ Notes:
 - The RxNav **drug–drug interaction API was discontinued in January 2024**; use a licensed interaction source (DrugBank, Lexicomp, Micromedex) or label sections.
 - NCBI E-utilities: include an API key for > 3 requests/second.
 - openFDA data (FAERS) shows reported events, **not** proven causation.
+- openFDA can return an old or repackager label first. Check `effective_time`, or use DailyMed (`/spls.json`) and open the manufacturer label with the newest `published_date`.

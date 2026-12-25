@@ -1,6 +1,7 @@
 ---
 title: Unsafe Abbreviations
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - The Joint Commission "Do Not Use" List
   - ISMP List of Error-Prone Abbreviations

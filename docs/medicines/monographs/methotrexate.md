@@ -1,8 +1,10 @@
 ---
 title: Methotrexate (low-dose, non-oncology)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA methotrexate tablets (December 2026) labeling (openFDA; accessed December 2026)
+  - Methotrexate tablets US labeling (DailyMed) and Methotrexate Orion SmPC (emc, UK; accessed December 2026)
   - FDA methotrexate tablet labeling (boxed warning)
   - BNF methotrexate monograph; MHRA/NPSA advice on once-weekly dosing
   - BSR/BHPR 2017 guideline for the prescription and monitoring of non-biologic DMARDs
@@ -18,8 +20,9 @@ region: global
 ## Dosing (adult, oral, **once weekly on the same day**)
 | Indication | Dose |
 |------------|------|
-| Rheumatoid arthritis | Start 7.5 mg once weekly; adjust by specialist according to response; max 25 mg once weekly (BNF) |
-| Psoriasis | 10–25 mg once weekly (FDA label); titrated by specialist |
+| Rheumatoid arthritis | Start 7.5 mg once weekly; adjust by specialist according to response; max 25 mg once weekly (BNF). US label: serious toxicity rises above 20 mg once weekly |
+| Polyarticular juvenile idiopathic arthritis (US label) | Start 10 mg/m² once weekly; serious toxicity rises above 30 mg/m² once weekly |
+| Psoriasis | 10–25 mg once weekly, **maximum 30 mg/week** (US label); UK SmPC: usual 7.5–15 mg, **maximum 25 mg/week**. Bone-marrow toxicity rises above 20 mg/week |
 | Folic acid co-prescription | Reduces mucosal, GI and liver adverse effects — BNF: folic acid 5 mg once weekly on a **different** day from methotrexate; regimens vary by country |
 
 UK safety advice: use a single tablet strength (usually 2.5 mg) to avoid confusion with 10 mg tablets; record the day of the week on the prescription.
@@ -31,7 +34,7 @@ UK safety advice: use a single tablet strength (usually 2.5 mg) to avoid confusi
 
 ## Warnings (FDA boxed warning, summarized)
 - Serious, sometimes fatal toxicity: **myelosuppression**, **hepatotoxicity** (fibrosis, cirrhosis), **pneumonitis**, GI toxicity (mucositis, diarrhea), serious infections, severe skin reactions.
-- Embryo-fetal toxicity — use effective contraception; plan conception with the specialist (label/BNF give washout periods).
+- Embryo-fetal toxicity — exclude pregnancy before starting. **Effective contraception during treatment and for 6 months after the last dose (women) or 3 months (men)** (US and UK labels).
 - Third-space fluid (ascites, pleural effusion) and dehydration delay elimination and increase toxicity.
 
 ## Interactions
@@ -41,6 +44,7 @@ UK safety advice: use a single tablet strength (usually 2.5 mg) to avoid confusi
 | NSAIDs, aspirin, penicillins, probenecid | Reduced renal excretion — raised methotrexate levels (most important at high doses; monitor at low doses) |
 | Proton pump inhibitors | Delayed methotrexate clearance (mainly high-dose regimens) |
 | Other hepatotoxic drugs (e.g. leflunomide), alcohol | Additive liver toxicity |
+| Nitrous oxide anesthesia | Increases methotrexate toxicity — tell the anesthetist |
 | Live vaccines | Avoid during treatment (immunosuppression) |
 
 See [major interactions](../../interactions/major-interactions.md).

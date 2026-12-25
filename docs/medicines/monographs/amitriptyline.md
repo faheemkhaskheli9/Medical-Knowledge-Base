@@ -1,8 +1,9 @@
 ---
 title: Amitriptyline (tricyclic antidepressants)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA amitriptyline tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA amitriptyline hydrochloride tablets labeling (boxed warning, contraindications)
   - BNF amitriptyline hydrochloride monograph
   - NICE CG173 Neuropathic pain in adults: pharmacological management (updated 2020)
@@ -49,6 +50,7 @@ region: global (low-dose use for pain is common in UK practice)
 | [Sertraline](sertraline.md), tramadol, triptans ([sumatriptan](sumatriptan.md)) | Serotonin syndrome risk |
 | QT-prolonging drugs (e.g. [ondansetron](ondansetron.md), macrolides, antipsychotics) | Additive QT risk |
 | Alcohol, opioids, [benzodiazepines](diazepam.md), [gabapentinoids](gabapentinoids.md) | Additive sedation, respiratory depression |
+| [Topiramate](topiramate.md) | Some patients have a large rise in amitriptyline levels — adjust by response |
 | Other anticholinergics | Additive anticholinergic burden |
 
 ## Pharmacogenomics

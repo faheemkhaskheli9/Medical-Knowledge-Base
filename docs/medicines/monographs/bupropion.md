@@ -1,8 +1,9 @@
 ---
 title: Bupropion
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Wellbutrin XL (February 2026) labeling (openFDA; accessed December 2026)
   - FDA bupropion hydrochloride extended-release tablets (XL) labeling, including boxed warning (suicidal thoughts and behaviors)
   - FDA Zyban (bupropion hydrochloride sustained-release) labeling
   - UK Zyban SmPC (emc)
@@ -17,6 +18,7 @@ region: global (US dosing shown; in the UK bupropion is licensed only for smokin
 | Indication / product | Dose |
 |----------------------|------|
 | Depression — extended-release (XL) | 150 mg once daily in the morning; after 4 days may increase to the usual target of 300 mg once daily; maximum 450 mg daily |
+| Seasonal affective disorder — XL | Start in autumn: 150 mg once daily; after 1 week may increase to 300 mg once daily; continue through winter |
 | Smoking cessation — sustained-release (Zyban) | 150 mg once daily for 3 days, then 150 mg twice daily (at least 8 hours apart); maximum 300 mg daily. Start while still smoking and set a quit date within the first 2 weeks; treat for 7–12 weeks |
 | Moderate to severe hepatic impairment (Child-Pugh 7–15) | Maximum 150 mg every other day (XL) |
 | Mild hepatic impairment or renal impairment (GFR below 90 mL/min) | Consider reducing the dose and/or frequency |
@@ -44,6 +46,7 @@ region: global (US dosing shown; in the UK bupropion is licensed only for smokin
 | CYP2D6 substrates (e.g. many antidepressants, antipsychotics, beta-blockers such as metoprolol, flecainide), tamoxifen (needs CYP2D6 activation), codeine/tramadol ([opioids](opioids.md)) | Bupropion inhibits CYP2D6 — substrate levels rise; prodrugs may work less well |
 | CYP2B6 inducers (e.g. carbamazepine, rifampicin, ritonavir) | Lower bupropion levels |
 | Drugs that lower seizure threshold (antipsychotics, antidepressants, theophylline, systemic corticosteroids, tramadol) | Additive seizure risk |
+| Urine drug screens | False-positive amphetamine results |
 | Dopaminergic drugs (levodopa, amantadine) | More CNS adverse effects |
 
 See [major interactions](../../interactions/major-interactions.md).

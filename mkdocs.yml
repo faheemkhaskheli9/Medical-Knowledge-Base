@@ -62,8 +62,73 @@ nav:
       - Emergency red flags: guidelines/red-flags.md
       - Answering protocol: guidelines/answering-protocol.md
   - Conditions:
+      - Acute coronary syndrome: conditions/acute-coronary-syndrome.md
+      - Acute kidney injury: conditions/acute-kidney-injury.md
+      - Acute pancreatitis: conditions/acute-pancreatitis.md
+      - Adrenal insufficiency: conditions/adrenal-insufficiency.md
+      - Alcohol use disorder: conditions/alcohol-use-disorder.md
+      - Anxiety & panic disorder: conditions/anxiety-disorders.md
+      - Asthma: conditions/asthma.md
+      - Atopic eczema: conditions/atopic-eczema.md
+      - Atrial fibrillation: conditions/atrial-fibrillation.md
+      - Bipolar disorder: conditions/bipolar-disorder.md
+      - Bronchiolitis & croup: conditions/bronchiolitis-croup.md
+      - Cellulitis: conditions/cellulitis.md
+      - Chronic kidney disease: conditions/chronic-kidney-disease.md
+      - Cirrhosis: conditions/cirrhosis.md
+      - COPD: conditions/copd.md
+      - COVID-19: conditions/covid-19.md
+      - Dementia: conditions/dementia.md
+      - Dengue: conditions/dengue.md
+      - Depression: conditions/depression.md
+      - Dyslipidemia: conditions/dyslipidemia.md
+      - Endometriosis: conditions/endometriosis.md
+      - Epilepsy & seizures: conditions/epilepsy.md
+      - Gastroenteritis: conditions/acute-gastroenteritis.md
+      - Gout: conditions/gout.md
+      - Heart failure: conditions/heart-failure.md
+      - Hepatitis B: conditions/hepatitis-b.md
+      - Hepatitis C: conditions/hepatitis-c.md
+      - HIV: conditions/hiv.md
       - Hypertension: conditions/hypertension.md
+      - Hyperthyroidism: conditions/hyperthyroidism.md
+      - Hypothyroidism: conditions/hypothyroidism.md
+      - Inflammatory bowel disease (Crohn's & UC): conditions/inflammatory-bowel-disease.md
+      - Malaria: conditions/malaria.md
+      - Influenza: conditions/influenza.md
+      - Iron deficiency anaemia: conditions/iron-deficiency-anaemia.md
+      - Kidney stones: conditions/kidney-stones.md
+      - Low back pain & sciatica: conditions/low-back-pain.md
+      - Measles: conditions/measles.md
+      - Meningitis: conditions/meningitis.md
+      - Menopause: conditions/menopause.md
+      - Migraine & headache: conditions/migraine.md
+      - Obesity: conditions/obesity.md
+      - Osteoarthritis: conditions/osteoarthritis.md
+      - Osteoporosis: conditions/osteoporosis.md
+      - Parkinson's disease: conditions/parkinson-disease.md
+      - Pneumonia (community-acquired): conditions/community-acquired-pneumonia.md
+      - Polycystic ovary syndrome (PMOS): conditions/polycystic-ovary-syndrome.md
+      - Pre-eclampsia: conditions/pre-eclampsia.md
+      - Psoriasis: conditions/psoriasis.md
+      - Reflux, dyspepsia & H. pylori: conditions/gord-dyspepsia.md
+      - Rheumatoid arthritis: conditions/rheumatoid-arthritis.md
+      - Schizophrenia & psychosis: conditions/schizophrenia-psychosis.md
+      - Sepsis: conditions/sepsis.md
+      - Sickle cell disease: conditions/sickle-cell-disease.md
+      - Stable angina: conditions/stable-angina.md
+      - Stroke & TIA: conditions/stroke-tia.md
+      - Suspected cancer referral: conditions/suspected-cancer.md
+      - Breast cancer: conditions/breast-cancer.md
+      - Colorectal cancer: conditions/colorectal-cancer.md
+      - Lung cancer: conditions/lung-cancer.md
+      - Prostate cancer: conditions/prostate-cancer.md
+      - Tuberculosis: conditions/tuberculosis.md
+      - Type 1 diabetes: conditions/type-1-diabetes.md
       - Type 2 diabetes: conditions/type-2-diabetes.md
+      - Typhoid & paratyphoid fever: conditions/typhoid.md
+      - Urinary tract infection: conditions/urinary-tract-infection.md
+      - Venous thromboembolism (DVT & PE): conditions/venous-thromboembolism.md
   - Infections & vaccines:
       - Antimicrobial stewardship: infections/antimicrobial-stewardship.md
       - Vaccination: vaccination/vaccination.md
@@ -74,6 +139,7 @@ nav:
       - Herb & food interactions: medicines/herb-drug-interactions.md
       - Monographs:
           - ACE inhibitors: medicines/monographs/ace-inhibitors.md
+          - Adalimumab: medicines/monographs/adalimumab.md
           - Alendronate (bisphosphonates): medicines/monographs/alendronate.md
           - Allopurinol: medicines/monographs/allopurinol.md
           - Amiodarone: medicines/monographs/amiodarone.md
@@ -84,9 +150,12 @@ nav:
           - Apixaban: medicines/monographs/apixaban.md
           - Aspirin (low-dose): medicines/monographs/aspirin.md
           - Atorvastatin: medicines/monographs/atorvastatin.md
+          - Azathioprine: medicines/monographs/azathioprine.md
           - Azithromycin: medicines/monographs/azithromycin.md
           - Baclofen: medicines/monographs/baclofen.md
+          - Bictegravir/emtricitabine/tenofovir: medicines/monographs/bictegravir-emtricitabine-tenofovir.md
           - Bisoprolol (beta-blockers): medicines/monographs/bisoprolol.md
+          - Budesonide/formoterol (ICS/LABA): medicines/monographs/budesonide-formoterol.md
           - Bupropion: medicines/monographs/bupropion.md
           - Buspirone: medicines/monographs/buspirone.md
           - Carbamazepine: medicines/monographs/carbamazepine.md
@@ -103,12 +172,17 @@ nav:
           - Corticosteroids (prednisolone): medicines/monographs/corticosteroids.md
           - Cyclobenzaprine: medicines/monographs/cyclobenzaprine.md
           - Dabigatran: medicines/monographs/dabigatran.md
+          - Denosumab: medicines/monographs/denosumab.md
           - Diazepam (benzodiazepines): medicines/monographs/diazepam.md
           - Digoxin: medicines/monographs/digoxin.md
           - Diltiazem (rate-limiting CCBs): medicines/monographs/diltiazem.md
+          - Dolutegravir: medicines/monographs/dolutegravir.md
           - Donepezil (cholinesterase inhibitors): medicines/monographs/donepezil.md
           - Doxycycline: medicines/monographs/doxycycline.md
           - Enoxaparin (LMWH): medicines/monographs/enoxaparin.md
+          - Entecavir: medicines/monographs/entecavir.md
+          - Epinephrine (adrenaline): medicines/monographs/epinephrine.md
+          - Ethambutol: medicines/monographs/ethambutol.md
           - Ezetimibe: medicines/monographs/ezetimibe.md
           - Famotidine (H2 antagonists): medicines/monographs/famotidine.md
           - Ferrous sulfate (oral iron): medicines/monographs/ferrous-sulfate.md
@@ -116,21 +190,27 @@ nav:
           - Flucloxacillin: medicines/monographs/flucloxacillin.md
           - Fluconazole: medicines/monographs/fluconazole.md
           - Fluoxetine: medicines/monographs/fluoxetine.md
+          - Fluticasone/umeclidinium/vilanterol (triple inhaler): medicines/monographs/fluticasone-umeclidinium-vilanterol.md
           - Furosemide (loop diuretics): medicines/monographs/furosemide.md
           - Gabapentin & pregabalin: medicines/monographs/gabapentinoids.md
+          - Glecaprevir/pibrentasvir: medicines/monographs/glecaprevir-pibrentasvir.md
           - Gliclazide (sulfonylureas): medicines/monographs/gliclazide.md
+          - Glyceryl trinitrate (nitroglycerin): medicines/monographs/glyceryl-trinitrate.md
           - Hydralazine: medicines/monographs/hydralazine.md
           - Hydroxychloroquine: medicines/monographs/hydroxychloroquine.md
           - Hydroxyzine: medicines/monographs/hydroxyzine.md
           - Ibuprofen: medicines/monographs/ibuprofen.md
           - Insulin types: medicines/monographs/insulin.md
+          - Isoniazid: medicines/monographs/isoniazid.md
           - Isosorbide mononitrate (oral nitrates): medicines/monographs/isosorbide-mononitrate.md
           - Lamotrigine: medicines/monographs/lamotrigine.md
           - Levetiracetam: medicines/monographs/levetiracetam.md
+          - Levodopa/carbidopa: medicines/monographs/levodopa-carbidopa.md
           - Levothyroxine: medicines/monographs/levothyroxine.md
           - Lithium: medicines/monographs/lithium.md
           - Losartan (ARBs): medicines/monographs/losartan.md
           - Meloxicam: medicines/monographs/meloxicam.md
+          - Mesalazine (mesalamine): medicines/monographs/mesalazine.md
           - Metformin: medicines/monographs/metformin.md
           - Methotrexate (weekly): medicines/monographs/methotrexate.md
           - Methylphenidate: medicines/monographs/methylphenidate.md
@@ -152,6 +232,8 @@ nav:
           - Phenytoin: medicines/monographs/phenytoin.md
           - Pioglitazone: medicines/monographs/pioglitazone.md
           - Propranolol: medicines/monographs/propranolol.md
+          - Pyrazinamide: medicines/monographs/pyrazinamide.md
+          - Rifampicin (rifampin): medicines/monographs/rifampicin.md
           - Rivaroxaban: medicines/monographs/rivaroxaban.md
           - Rosuvastatin: medicines/monographs/rosuvastatin.md
           - Salbutamol (albuterol): medicines/monographs/salbutamol.md
@@ -161,12 +243,15 @@ nav:
           - Sildenafil (PDE5 inhibitors): medicines/monographs/sildenafil.md
           - Simvastatin: medicines/monographs/simvastatin.md
           - Sitagliptin (DPP-4 inhibitors): medicines/monographs/sitagliptin.md
+          - Sofosbuvir/velpatasvir: medicines/monographs/sofosbuvir-velpatasvir.md
           - Spironolactone (MRAs): medicines/monographs/spironolactone.md
           - Sumatriptan (triptans): medicines/monographs/sumatriptan.md
           - Tamsulosin (alpha-blockers): medicines/monographs/tamsulosin.md
+          - Tenofovir: medicines/monographs/tenofovir.md
           - Terbinafine (oral): medicines/monographs/terbinafine.md
           - Thiazide diuretics: medicines/monographs/thiazides.md
           - Ticagrelor: medicines/monographs/ticagrelor.md
+          - Tiotropium (LAMA): medicines/monographs/tiotropium.md
           - Tizanidine: medicines/monographs/tizanidine.md
           - Topiramate: medicines/monographs/topiramate.md
           - Tranexamic acid: medicines/monographs/tranexamic-acid.md
@@ -194,11 +279,14 @@ nav:
       - Lab reference ranges: clinical-reference/lab-reference-ranges.md
       - Formulas & conversions: clinical-reference/formulas.md
       - Clinical scores: clinical-reference/clinical-scores.md
+      - Healthcare AI regulation: clinical-reference/healthcare-ai-regulation.md
       - Medical coding: clinical-reference/medical-coding.md
+      - Unsafe abbreviations: clinical-reference/unsafe-abbreviations.md
+      - Non-sugar sweeteners: clinical-reference/non-sugar-sweeteners-evidence-2026.md
   - Regional:
       - Pakistan: regional/pakistan.md
-      - Unsafe abbreviations: clinical-reference/unsafe-abbreviations.md
   - Integrations:
+      - Agent access: integrations/agent-access.md
       - MCP servers: integrations/mcp-servers.md
       - Public APIs: integrations/public-apis.md
       - Plugins & skills: integrations/plugins-and-skills.md

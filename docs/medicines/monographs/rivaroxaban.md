@@ -1,8 +1,9 @@
 ---
 title: Rivaroxaban
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Xarelto (December 2026) labeling (openFDA; accessed December 2026)
   - FDA rivaroxaban (Xarelto) tablets and oral suspension labeling, including boxed warnings (premature discontinuation; spinal/epidural hematoma)
   - EMA Xarelto SmPC (10 mg, 15 mg and 20 mg film-coated tablets)
   - EHRA Practical Guide on the use of NOACs/DOACs in patients with atrial fibrillation
@@ -25,7 +26,7 @@ region: global (US and EU renal cut-offs and some durations differ)
 | CAD or PAD (vascular protection) | 2.5 mg twice daily plus [aspirin](aspirin.md) 75–100 mg once daily, with or without food; no renal adjustment. After lower-limb revascularization, start once hemostasis is established |
 
 - **Food:** the 15 mg and 20 mg doses must be taken with food (absorption is reduced on an empty stomach); 10 mg can be taken with or without food.
-- **Renal:** DVT/PE treatment — avoid if CrCl < 15 mL/min (FDA). The EU SmPC uses CrCl 15–49 mL/min (AF: 15 mg once daily) and does not recommend use below 15 mL/min. Use the Cockcroft-Gault CrCl, not eGFR, for DOAC dosing ([formulas](../../clinical-reference/formulas.md)).
+- **Renal:** DVT/PE treatment, prevention of recurrence and prophylaxis — avoid if CrCl < 15 mL/min (FDA). The EU SmPC uses CrCl 15–49 mL/min (AF: 15 mg once daily) and does not recommend use below 15 mL/min. Use the Cockcroft-Gault CrCl, not eGFR, for DOAC dosing ([formulas](../../clinical-reference/formulas.md)).
 - Hepatic impairment: avoid in moderate or severe impairment (Child-Pugh B or C) and in liver disease with coagulopathy (FDA); EU SmPC contraindicates hepatic disease with coagulopathy and clinically relevant bleeding risk, including cirrhosis Child-Pugh B and C.
 - Children (VTE treatment, birth to < 18 years): weight-based per label, started after at least 5 days of parenteral anticoagulation — specialist use.
 
@@ -61,7 +62,7 @@ Contraindicated in pregnancy and breastfeeding in the EU SmPC; the FDA label adv
 Renal function (at baseline and at least yearly, more often in older adults or CKD), hemoglobin, liver function, adherence, bleeding. Routine coagulation monitoring is not needed; standard INR does not reflect rivaroxaban effect.
 
 ## Overdose / antidote
-Major bleeding: stop the drug, supportive care; reversal with **andexanet alfa** or 4-factor prothrombin complex concentrate, depending on local availability ([antidotes](../../toxicology/antidotes.md)). Not removed by dialysis (highly protein bound).
+Major bleeding: stop the drug, supportive care; reversal with 4-factor prothrombin complex concentrate. **Andexanet alfa** is no longer sold in the US (since 22 December 2025, thrombosis risk); elsewhere follow local product information ([antidotes](../../toxicology/antidotes.md)). Not removed by dialysis (highly protein bound).
 
 ## Patient counselling points
 Take 15 mg and 20 mg tablets with a meal. Do not stop without talking to your prescriber — stopping suddenly raises stroke and clot risk. If a once-daily dose is missed, take it the same day; do not double the next day. Tell every doctor, dentist and pharmacist you take an anticoagulant, and avoid over-the-counter NSAIDs. Seek urgent help for black or bloody stools, vomiting blood, severe headache, or bleeding that will not stop.

@@ -13,7 +13,7 @@ Repository: https://github.com/faheemkhaskheli9/Medical-Knowledge-Base
 
 ## Shared knowledge bases
 
-For interdisciplinary work, consult the [central ChatGPT knowledge-base router](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/main/CHATGPT-KB-ROUTER.md). It links the owner's [AI](https://github.com/faheemkhaskheli9/AI-Knowledge-Base), [software engineering](https://github.com/faheemkhaskheli9/Software-Engineering-KnowledgeBase), and [cybersecurity](https://github.com/faheemkhaskheli9/Cyber-Security-Knowledge-Base) reference repositories, plus an optional private Personal KB. Healthcare AI design may require all four public KBs, but this medical KB and **current official clinical evidence** govern clinical safety. Only consult private records when explicitly relevant and authorized. The shared router contains general-purpose ChatGPT Project instructions; the instructions below remain the medical-specific option.
+For interdisciplinary work, consult the [central ChatGPT knowledge-base router](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/main/CHATGPT-KB-ROUTER.md). It links the owner's [AI](https://github.com/faheemkhaskheli9/AI-Knowledge-Base), [software engineering](https://github.com/faheemkhaskheli9/Software-Engineering-KnowledgeBase), [cybersecurity](https://github.com/faheemkhaskheli9/Cyber-Security-Knowledge-Base) and [game design](https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase) (for health games and gamification) reference repositories, plus an optional private Personal KB. Healthcare AI design may require the AI, software engineering, cybersecurity and medical KBs together, but this medical KB and **current official clinical evidence** govern clinical safety. Only consult private records when explicitly relevant and authorized. The shared router contains general-purpose ChatGPT Project instructions; the instructions below remain the medical-specific option.
 
 ## Recommended setup
 
@@ -49,6 +49,7 @@ Do not upload patient-identifiable data to this public repository.
 
 - [AGENTS.md](AGENTS.md) — medical-answering rules.
 - [KB-INDEX.md](KB-INDEX.md) — topic-to-file directory.
+- [docs/llms.txt](docs/llms.txt) and [docs/kb-index.json](docs/kb-index.json) — machine-readable page lists.
 - [docs/sources.md](docs/sources.md) — evidence hierarchy.
 - [docs/integrations/](docs/integrations/) — optional live-source integrations and APIs.
 

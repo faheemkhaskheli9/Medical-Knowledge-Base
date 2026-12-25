@@ -1,8 +1,9 @@
 ---
 title: Hydralazine
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA hydralazine tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA generic hydralazine hydrochloride tablets labeling (DailyMed)
   - FDA BiDil (isosorbide dinitrate/hydralazine hydrochloride) labeling (accessdata.fda.gov)
   - UK hydralazine tablets SmPC (emc)
@@ -17,7 +18,7 @@ region: global (US dosing shown; UK contraindications and dose limits differ —
 | Population | Dose |
 |------------|------|
 | Adult (oral) | Start **10 mg PO four times daily for the first 2 to 4 days**, then 25 mg four times daily for the rest of the first week; from the second week, 50 mg four times daily if needed. Use the lowest effective dose |
-| Higher doses | Lupus-like syndrome risk rises with dose and duration — see label for higher-dose limits |
+| Higher doses | Lupus-like syndrome risk rises with dose and duration — up to 300 mg/day only in a few resistant patients; consider a lower dose combined with a thiazide or beta-blocker |
 | Heart failure (with isosorbide dinitrate) | Fixed-dose combination (BiDil) has its own titration — see that label |
 | IV/IM (e.g. severe hypertension, including in pregnancy) | Specialist use per local protocol — see label |
 | Paediatric, renal/hepatic impairment, older adults | See label |

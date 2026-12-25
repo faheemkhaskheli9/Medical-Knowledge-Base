@@ -1,8 +1,9 @@
 ---
 title: Nifedipine
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA nifedipine extended-release (December 2026) labeling (openFDA; accessed December 2026)
   - FDA Procardia XL (nifedipine extended-release tablets) labeling (accessdata.fda.gov, 2010–2021 revisions; DailyMed)
   - FDA Procardia (nifedipine capsules) labeling (accessdata.fda.gov, 2013) and generic nifedipine capsules labeling (DailyMed)
   - FDA generic nifedipine extended-release tablets labeling (DailyMed)
@@ -20,7 +21,9 @@ region: global (US dosing shown)
 | Extended-release tablets | **Swallow whole — do not bite or divide** |
 | Immediate-release capsules | **Not for acute reduction of blood pressure** (see warnings); dosing — see label |
 | With CYP3A inhibitors (e.g. fluconazole, itraconazole, clarithromycin, erythromycin) | Consider starting at the lowest available dose |
-| Paediatric, hepatic impairment, older adults, other brands (e.g. Adalat CC) | See label |
+| Hepatic impairment | Cirrhosis raises exposure and prolongs half-life — titrate cautiously |
+| Titration | Usually over 7–14 days, checking blood pressure at each step |
+| Other brands (e.g. Adalat CC), paediatric | Check that product's label |
 
 ## Contraindications
 - Known hypersensitivity to nifedipine.
@@ -37,12 +40,14 @@ region: global (US dosing shown)
 | Drug | Effect / action |
 |------|-----------------|
 | CYP3A inhibitors (fluconazole, itraconazole, [clarithromycin](clarithromycin.md), erythromycin) | Higher nifedipine exposure — start at the lowest dose, monitor blood pressure |
-| Strong CYP3A inducers (rifampicin) | Loss of efficacy — contraindicated in some labels |
+| CYP3A inducers (rifampicin, [phenytoin](phenytoin.md)) | Loss of efficacy; phenytoin lowers exposure by about 70%. Avoid or use another antihypertensive; rifampicin is contraindicated in some labels |
+| Grapefruit juice | Roughly doubles nifedipine exposure — avoid |
+| [Digoxin](digoxin.md) | Digoxin levels may rise — monitor |
 | Beta-blockers | Hypotension, heart failure, angina — monitor |
-| Other interactions (including grapefruit) | See label and [major interactions](../../interactions/major-interactions.md) |
+| Other interactions | See [major interactions](../../interactions/major-interactions.md) |
 
 ## Adverse effects
-- Common: see label (peripheral oedema is described in the label).
+- Common: peripheral oedema (dose related, about 30% at 180 mg/day), headache.
 - Serious: severe hypotension, worsening angina, GI obstruction (extended-release).
 
 ## Pregnancy / lactation
@@ -52,7 +57,7 @@ See label, local guidance and [pregnancy and lactation](../../special-population
 Blood pressure (especially during titration and with beta-blockers); heart rate; oedema; interacting medicines.
 
 ## Overdose / antidote
-See label and [antidotes](../../toxicology/antidotes.md).
+Marked hypotension needs active cardiovascular support: monitoring, leg elevation, fluids, calcium infusion and vasopressors. Dialysis is unlikely to help. See [antidotes](../../toxicology/antidotes.md).
 
 ## Patient counselling points
 Swallow extended-release tablets whole; do not chew, bite or split them. Do not switch between nifedipine products without advice from your prescriber or pharmacist. Tell your doctor if you have had bowel narrowing or surgery. Seek urgent care for chest pain, fainting, severe dizziness or abdominal pain with vomiting or no bowel movements.

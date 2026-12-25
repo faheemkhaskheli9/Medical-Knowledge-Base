@@ -35,6 +35,7 @@ region: global (US dosing shown; EU/UK SmPC indications and durations differ)
 - **Premature discontinuation** increases the risk of MI, stroke, stent thrombosis and death. If it must be interrupted (e.g. for surgery with major bleeding risk, where possible stop 5 days before), restart as soon as hemostasis allows.
 - **Dyspnea:** common and usually self-limiting; if intolerable, consider another antiplatelet.
 - **Bradyarrhythmias:** ventricular pauses reported; caution in patients at risk of bradycardia without a pacemaker.
+- **Central sleep apnea** has been reported (US label): ask about new pauses in breathing during sleep.
 
 ## Major interactions
 | Drug | Effect / action |
@@ -42,6 +43,8 @@ region: global (US dosing shown; EU/UK SmPC indications and durations differ)
 | Strong CYP3A inhibitors (e.g. ketoconazole, itraconazole, voriconazole, [clarithromycin](clarithromycin.md), ritonavir) | Large rise in ticagrelor exposure — bleeding, dyspnea — **avoid** |
 | Strong CYP3A inducers (e.g. rifampicin, [phenytoin](phenytoin.md), [carbamazepine](carbamazepine.md), phenobarbital) | Large fall in exposure, loss of efficacy — **avoid** |
 | Simvastatin or lovastatin above 40 mg/day | Higher statin levels, more statin adverse effects |
+| Opioids | Slow and reduce ticagrelor absorption — an IV antiplatelet may be needed in ACS |
+| [Rosuvastatin](rosuvastatin.md) | Rosuvastatin levels may rise — monitor for muscle symptoms |
 | Aspirin > 100 mg/day | Reduced ticagrelor effectiveness |
 | Anticoagulants ([warfarin](warfarin.md), DOACs), NSAIDs, SSRIs | Additive bleeding risk |
 | [Digoxin](digoxin.md) | Digoxin levels may rise — monitor |

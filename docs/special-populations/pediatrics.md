@@ -1,6 +1,7 @@
 ---
 title: Pediatrics
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - BNF for Children
   - WHO Model List of Essential Medicines for Children

@@ -1,6 +1,7 @@
 ---
 title: Renal and Hepatic Impairment
 last_reviewed: 2026-10-19
+reviewed_by: pending clinical review
 sources:
   - KDIGO 2024 CKD Guideline
   - FDA guidance on pharmacokinetics in renal/hepatic impairment

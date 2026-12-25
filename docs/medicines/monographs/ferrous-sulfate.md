@@ -1,8 +1,9 @@
 ---
 title: Ferrous sulfate (oral iron)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - Ferrous sulfate 200 mg tablets SmPCs, September 2021 and January 2026 (emc; accessed December 2026)
   - BNF ferrous sulfate monograph and iron salts table; UK SmPC ferrous sulfate and ferrous fumarate tablets
   - NICE Clinical Knowledge Summary — Anaemia, iron deficiency (management)
   - US ferrous sulfate tablet labeling — required warning on accidental iron overdose in children (21 CFR 101.17(e))
@@ -25,12 +26,14 @@ Treatment and prevention of iron deficiency and iron-deficiency anemia. **Always
 | Children | Weight-based — BNFc |
 | Pregnancy | Per national antenatal guidance |
 
+- UK SmPCs still print 200 mg 2–3 times daily for treatment. These 200 mg tablets are not recommended for children.
 - Once-daily or alternate-day dosing is now preferred to older 2–3 times daily regimens: better tolerated, with similar absorption per dose.
 - Check hemoglobin after about 2–4 weeks (expect a rise); continue for about **3 months after hemoglobin normalizes** to replenish stores (NICE CKS).
 - Best absorbed on an empty stomach; take with food if gastrointestinal effects occur. Vitamin C may aid absorption; tea, coffee, milk and calcium reduce it.
 
 ## Contraindications
 - Iron overload (hemochromatosis, hemosiderosis) and anemias not due to iron deficiency (e.g. thalassemia without deficiency) unless iron deficient.
+- Active peptic ulcer, hemolytic anemia (200 mg tablet SmPCs); some also list paroxysmal nocturnal hemoglobinuria, regional enteritis and ulcerative colitis.
 - Repeated blood transfusions (risk of iron overload).
 - Hypersensitivity.
 - Product-specific UK SmPC contraindications vary: for example, Ironorm drops add active peptic ulcer, Crohn's disease or ulcerative colitis, and hemolytic anemias; Ferrograd (modified-release) adds diverticular disease or intestinal obstruction, and use with parenteral iron. Check the product's SmPC.
@@ -40,6 +43,7 @@ Treatment and prevention of iron deficiency and iron-deficiency anemia. **Always
 - Can mask or delay diagnosis of a bleeding source if given without investigation.
 - Caution in inflammatory bowel disease, strictures or diverticular disease.
 - Do not give with IV iron.
+- Swallow whole: inhaled tablets can damage the airway. Take care in people with swallowing problems.
 
 ## Major interactions
 Iron reduces absorption of several drugs; antacids and calcium reduce iron absorption.

@@ -1,8 +1,10 @@
 ---
 title: Allopurinol
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA allopurinol tablets (December 2026) labeling (openFDA; accessed December 2026)
+  - FDA allopurinol labeling (DailyMed; accessed December 2026)
   - ACR 2020 Guideline for the Management of Gout
   - BSR 2017 / EULAR 2016 gout recommendations
   - FDA allopurinol labeling
@@ -21,11 +23,17 @@ region: global
 | Titrate | Increase by 100 mg every 2–5 weeks until serum urate < 6 mg/dL (360 µmol/L); < 5 mg/dL (300 µmol/L) for tophi |
 | Max | 800 mg/day (US label); 900 mg/day (UK) |
 
+US label: 100 mg daily with **weekly** 100 mg steps; start 50 mg daily in renal impairment with smaller steps. Give doses above 300 mg in divided doses. Take after food and drink enough to pass at least 2 liters of urine a day. Check blood count, liver and kidney function before starting.
+
 "Start low, go slow" lowers the risk of hypersensitivity and flares; doses above eGFR-based limits are acceptable when titrated slowly with monitoring (ACR 2020).
+
+## Contraindications
+Previous hypersensitivity to allopurinol. Never restart after a serious rash.
 
 ## Warnings
 - **Severe cutaneous reactions** (SJS/TEN, DRESS / allopurinol hypersensitivity syndrome), mostly in the first months. **Stop at the first sign of rash.**
 - **HLA-B\*58:01** carries a much higher risk. ACR 2020 recommends testing before starting in people of Southeast Asian (e.g. Han Chinese, Korean, Thai) or African American ancestry; carriers should not receive allopurinol. See [pharmacogenomics](../../pharmacogenomics/gene-drug-pairs.md).
+- Kidney injury, liver injury and bone-marrow suppression are also label warnings.
 - Starting can trigger flares: give prophylaxis (colchicine, NSAID or low-dose prednisolone) for 3–6 months.
 - Do not stop it during an acute flare if already taking it; you may start it during a flare with prophylaxis.
 

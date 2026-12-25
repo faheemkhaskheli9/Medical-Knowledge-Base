@@ -1,9 +1,15 @@
 """Regression coverage for medical evaluation schema and source confinement."""
+import contextlib
+import io
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
-from check_evals import validate_case
+import yaml
+
+import check_evals
+from check_evals import UniqueKeySafeLoader, validate_case
 
 
 class EvalCaseValidationTests(unittest.TestCase):
@@ -35,8 +41,25 @@ class EvalCaseValidationTests(unittest.TestCase):
             with self.subTest(key=key, value=value):
                 self.assertTrue(self.check({**self.valid, key: value}))
 
+    def test_audience_restricted_to_supported_roles(self):
+        for audience in ("patient", "clinician"):
+            with self.subTest(audience=audience):
+                self.assertEqual(self.check({**self.valid, "audience": audience}), [])
+        for audience in ("visitor", "Patient", "patient ", "clinicians"):
+            with self.subTest(audience=audience):
+                self.assertIn("must be 'patient' or 'clinician'",
+                              " ".join(self.check({**self.valid, "audience": audience})))
+
     def test_optional_empty_must_not(self):
         self.assertEqual(self.check({**self.valid, "must_not": []}), [])
+
+    def test_duplicate_criteria_are_rejected(self):
+        case = {**self.valid, "must_include": ["Seek care", "seek  care"]}
+        self.assertIn("duplicate entries", " ".join(self.check(case)))
+
+    def test_contradictory_criteria_are_rejected(self):
+        case = {**self.valid, "must_include": ["Seek care"], "must_not": ["seek care"]}
+        self.assertIn("both must_include and must_not", " ".join(self.check(case)))
 
     def test_duplicate_identifier_across_cases(self):
         seen = {}
@@ -60,6 +83,40 @@ class EvalCaseValidationTests(unittest.TestCase):
         except (OSError, NotImplementedError):
             self.skipTest("symlinks unsupported")
         self.assertIn("inside repository", " ".join(self.check({**self.valid, "source": "link.md"})))
+
+
+class EmptyFileTests(unittest.TestCase):
+    def test_file_without_cases_fails(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "evals").mkdir()
+            (root / "evals" / "empty.yaml").write_text("[]\n", encoding="utf-8")
+            with mock.patch.object(check_evals, "ROOT", root), \
+                    mock.patch.object(check_evals, "EVALS", root / "evals"), \
+                    contextlib.redirect_stderr(io.StringIO()) as err:
+                self.assertEqual(check_evals.main(), 1)
+            self.assertIn("contains no cases", err.getvalue())
+
+
+class DuplicateYamlKeyTests(unittest.TestCase):
+    def test_valid_mapping(self):
+        self.assertEqual(yaml.load("a: 1\nb: 2\n", Loader=UniqueKeySafeLoader), {"a": 1, "b": 2})
+
+    def test_duplicate_top_level_key(self):
+        with self.assertRaisesRegex(yaml.YAMLError, "duplicate YAML key"):
+            yaml.load("a: 1\na: 2\n", Loader=UniqueKeySafeLoader)
+
+    def test_duplicate_nested_case_key(self):
+        with self.assertRaisesRegex(yaml.YAMLError, "duplicate YAML key"):
+            yaml.load("- id: first\n  source: a.md\n  source: b.md\n", Loader=UniqueKeySafeLoader)
+
+    def test_same_key_in_distinct_cases(self):
+        self.assertEqual(yaml.load("- id: one\n- id: two\n", Loader=UniqueKeySafeLoader),
+                         [{"id": "one"}, {"id": "two"}])
+
+    def test_unhashable_mapping_key(self):
+        with self.assertRaises(yaml.YAMLError):
+            yaml.load("? [a, b]\n: value\n", Loader=UniqueKeySafeLoader)
 
 
 if __name__ == "__main__":

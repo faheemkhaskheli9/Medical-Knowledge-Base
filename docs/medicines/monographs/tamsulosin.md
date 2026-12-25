@@ -3,6 +3,7 @@ title: Tamsulosin (alpha-blockers)
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA tamsulosin capsules labeling (openFDA; accessed December 2026)
   - FDA tamsulosin (Flomax) labeling
   - BNF tamsulosin hydrochloride monograph; UK SmPC (tamsulosin modified-release capsules)
   - NICE CG97 Lower urinary tract symptoms in men: management (updated 2015)
@@ -31,6 +32,7 @@ Hypersensitivity. UK SmPC also lists a history of orthostatic hypotension and se
 - **Orthostatic hypotension, dizziness, syncope** — especially after the first dose or a dose increase; risk with driving or operating machinery.
 - **Intraoperative floppy iris syndrome** during cataract or glaucoma surgery — tell the eye surgeon before surgery, including about past use.
 - Priapism (rare) — emergency.
+- Serious sulfa allergy: use with caution (allergic reactions rarely reported).
 
 ## Interactions
 | Drug | Effect |

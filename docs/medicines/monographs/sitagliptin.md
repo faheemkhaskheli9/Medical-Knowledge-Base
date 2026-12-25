@@ -1,8 +1,9 @@
 ---
 title: Sitagliptin
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Januvia (November 2026) labeling (openFDA; accessed December 2026)
   - FDA sitagliptin (Januvia) tablets labeling
   - EMA Januvia SmPC
   - ADA Standards of Care in Diabetes (current year)

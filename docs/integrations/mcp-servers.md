@@ -1,6 +1,18 @@
+---
+title: Medical MCP Servers and Connectors
+last_reviewed: 2026-12-24
+reviewed_by: not applicable
+sources:
+  - Provider documentation for each connector listed
+region: global
+---
+
 # Medical MCP Servers & Connectors
 
 MCP (Model Context Protocol) servers give an assistant live access to authoritative data, so answers are not limited to training memory. Availability changes — confirm in your assistant's connector directory before relying on one.
+
+## This knowledge base
+`python tools/kb.py mcp` serves these pages to any MCP client — see [agent access](agent-access.md).
 
 ## Hosted connectors (Healthcare & Life Sciences)
 | Connector | Data | Use for |

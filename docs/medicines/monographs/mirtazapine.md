@@ -1,8 +1,9 @@
 ---
 title: Mirtazapine
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA mirtazapine tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA mirtazapine (Remeron, RemeronSolTab) labeling (boxed warning, QT prolongation, agranulocytosis)
   - BNF mirtazapine monograph
   - NICE NG222 Depression in adults: treatment and management (2022)

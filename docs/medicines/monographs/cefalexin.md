@@ -1,8 +1,9 @@
 ---
 title: Cefalexin (cephalexin)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA cephalexin capsules (December 2026) labeling (openFDA; accessed December 2026)
   - FDA cephalexin (Keflex) capsules labeling (dosing, renal impairment table)
   - BNF / BNFc cefalexin monograph
   - NICE NG109 Urinary tract infection (lower): antimicrobial prescribing (2018)
@@ -37,13 +38,14 @@ Hypersensitivity to cefalexin or other cephalosporins (FDA). The FDA label does 
 - *Clostridioides difficile*-associated diarrhea can occur during or weeks after treatment.
 - Severe cutaneous reactions (SJS/TEN, DRESS, AGEP) — stop at first sign.
 - Seizures reported with high doses in renal impairment — adjust dose.
+- Prolonged prothrombin time (cephalosporin class) — monitor people at risk, including those on anticoagulants.
 - Lab interference: positive direct Coombs test; false-positive urine glucose with copper-reduction tests.
 
 ## Interactions
 | Drug | Effect |
 |------|--------|
 | [Metformin](metformin.md) | Cefalexin reduces metformin renal clearance — monitor (FDA) |
-| Probenecid | Raises cefalexin levels |
+| Probenecid | Raises cefalexin levels — not recommended together (FDA) |
 
 ## Adverse effects
 - Common: diarrhea, nausea, dyspepsia, rash.

@@ -1,8 +1,9 @@
 ---
 title: Donepezil
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA Aricept (December 2021) labeling (openFDA; accessed December 2026)
   - FDA donepezil (Aricept, Aricept ODT) labeling
   - UK Aricept and donepezil SmPCs (emc)
   - NICE TA217 / NG97 Dementia
@@ -21,7 +22,7 @@ region: global (23 mg dose is US-only)
 | UK SmPC | 5 mg once daily in the evening for at least one month, then may increase to 10 mg once daily; **maximum 10 mg daily** |
 
 - Can be taken with or without food.
-- No routine renal or hepatic dose adjustment in the labels; check the label for hepatic impairment.
+- The US label gives no renal or hepatic dose adjustment.
 
 ## Contraindications
 - Hypersensitivity to donepezil or piperidine derivatives.
@@ -51,7 +52,7 @@ See [major interactions](../../interactions/major-interactions.md).
 - Serious: bradycardia, heart block, syncope (falls), GI bleeding, seizures, QT prolongation.
 
 ## Pregnancy / lactation
-Not relevant for most patients; no adequate human data — see label. See [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
+Not relevant for most patients; no adequate human data; in rats, late-pregnancy dosing increased stillbirths. See [pregnancy and lactation](../../special-populations/pregnancy-lactation.md).
 
 ## Monitoring
 Pulse (bradycardia), falls and syncope, weight and appetite, GI bleeding symptoms, cognitive and functional response at review; ECG if cardiac risk factors.

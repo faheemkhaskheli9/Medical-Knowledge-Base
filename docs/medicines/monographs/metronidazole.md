@@ -1,8 +1,9 @@
 ---
 title: Metronidazole
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-24
 reviewed_by: pending clinical review
 sources:
+  - FDA metronidazole tablets (December 2026) labeling (openFDA; accessed December 2026)
   - FDA metronidazole (Flagyl) labeling (boxed warning, contraindications)
   - BNF metronidazole monograph
   - CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (bacterial vaginosis, trichomoniasis)
@@ -46,7 +47,7 @@ region: global (US and UK doses differ)
 | **Warfarin** | Raised INR, bleeding — monitor INR closely, often needs dose reduction ([warfarin](warfarin.md), [major interactions](../../interactions/major-interactions.md)) |
 | Alcohol, disulfiram | Disulfiram-like reaction (flushing, vomiting, tachycardia); psychotic reactions with disulfiram |
 | **Lithium** | Raised lithium levels — monitor ([lithium](lithium.md)) |
-| Busulfan | Raised busulfan levels and toxicity |
+| Busulfan | Raised busulfan levels and toxicity — avoid unless benefit outweighs risk |
 | Phenytoin, phenobarbital (inducers) | Reduced metronidazole levels |
 
 ## Adverse effects
@@ -54,7 +55,7 @@ region: global (US and UK doses differ)
 - Serious: peripheral and central neurotoxicity, severe skin reactions, leucopenia with long courses.
 
 ## Pregnancy / lactation
-CDC 2021 states metronidazole can be used in all trimesters for bacterial vaginosis and trichomoniasis. Present in breast milk; after a 2 g single dose, CDC suggests withholding breastfeeding for 12–24 hours.
+The US label contraindicates it for trichomoniasis in the first trimester, but CDC 2021 states metronidazole can be used in all trimesters for bacterial vaginosis and trichomoniasis. Present in breast milk; after a 2 g single dose, CDC suggests withholding breastfeeding for 12–24 hours.
 
 ## Patient counselling
 Do not drink alcohol during the course and for at least 2–3 days after the last dose. Take with or after food to reduce nausea. A metallic taste and darker urine are common. Report numbness, tingling, unsteadiness, confusion or a rash. Complete the prescribed course.

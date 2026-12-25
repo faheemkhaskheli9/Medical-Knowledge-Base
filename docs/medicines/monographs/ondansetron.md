@@ -3,6 +3,7 @@ title: Ondansetron
 last_reviewed: 2026-10-24
 reviewed_by: pending clinical review
 sources:
+  - FDA ondansetron tablets labeling (openFDA; accessed December 2026)
   - FDA ondansetron (Zofran) labeling; FDA Drug Safety Communication 2012 (QT, 32 mg IV dose withdrawn)
   - BNF ondansetron monograph
   - MHRA Drug Safety Update 2019 (first-trimester use and orofacial clefts)
@@ -31,6 +32,8 @@ Concomitant **apomorphine** (profound hypotension and loss of consciousness); hy
 ## Warnings
 - **QT prolongation, torsades de pointes** — dose-dependent. Correct hypokalemia and hypomagnesemia first; ECG monitoring with heart failure, bradyarrhythmia or other QT-prolonging drugs.
 - **Serotonin syndrome** with SSRIs, SNRIs, tramadol, MAOIs, lithium and other serotonergic drugs.
+- **Myocardial ischemia** has been reported: seek urgent help for chest pain.
+- Orally disintegrating tablets contain phenylalanine (phenylketonuria).
 - Masks progressive ileus or gastric distension — assess after abdominal surgery.
 - Not a substitute for diagnosing the cause of vomiting — check [red flags](../../guidelines/red-flags.md) (e.g. bowel obstruction, raised intracranial pressure, DKA).
 
@@ -40,7 +43,8 @@ Concomitant **apomorphine** (profound hypotension and loss of consciousness); hy
 | Apomorphine | Severe hypotension — contraindicated |
 | Other QT-prolonging drugs (macrolides, fluoroquinolones, antipsychotics, methadone, citalopram) | Torsades risk ([major interactions](../../interactions/major-interactions.md)) |
 | Serotonergic drugs | Serotonin syndrome |
-| Strong CYP3A4 inducers (rifampicin, carbamazepine, phenytoin) | Reduced ondansetron effect |
+| Strong CYP3A4 inducers (rifampicin, carbamazepine, phenytoin) | Lower ondansetron levels; the US label advises no dose change |
+| Tramadol | May reduce pain control, as well as serotonin syndrome risk |
 
 ## Adverse effects
 - Common: headache, constipation, fatigue, flushing or warm sensation.
