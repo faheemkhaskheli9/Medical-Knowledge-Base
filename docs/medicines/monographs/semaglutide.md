@@ -8,6 +8,7 @@ sources:
   - FDA Wegovy (semaglutide injection and tablets) labeling, DailyMed version 19, June 2026
   - FDA Rybelsus and Ozempic tablets labeling, DailyMed version 14, August 2026
   - EMA PRAC conclusion on NAION as a very rare side effect of semaglutide medicines (June 2025)
+  - FDA GLP-1 receptor agonist eye-safety labelling change (9 November 2026)
   - WHO medical product alert on semaglutide and NAION (27 June 2025)
 region: global (US dosing shown; EU product information adds NAION)
 ---
@@ -47,7 +48,7 @@ region: global (US dosing shown; EU product information adds NAION)
 - Gallbladder disease (cholelithiasis, cholecystitis); hypersensitivity reactions; increased heart rate.
 - **Pulmonary aspiration** during general anaesthesia or deep sedation (delayed gastric emptying) — tell the anaesthetist.
 - **Label change:** the suicidal behaviour and ideation warning was **removed** from the US Wegovy label in February 2026. Older references still list it.
-- **NAION (non-arteritic anterior ischaemic optic neuropathy):** EMA concluded in 2025 that it is a very rare side effect (up to 1 in 10,000); stop semaglutide if NAION is confirmed. Sudden vision loss needs urgent assessment.
+- **NAION (non-arteritic anterior ischaemic optic neuropathy):** EMA concluded in 2025 that it is a very rare side effect (up to 1 in 10,000); stop semaglutide if NAION is confirmed. In November 2026 the FDA also required labelling changes on eye conditions for the GLP-1 receptor agonist class: check the current US label. Sudden vision loss needs urgent assessment.
 
 ## Major interactions
 | Drug | Effect / action |

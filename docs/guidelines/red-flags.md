@@ -1,6 +1,6 @@
 ---
 title: Emergency Red Flags
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-25
 reviewed_by: pending clinical review
 sources:
   - AHA/ASA stroke guidance (BE-FAST)
@@ -36,4 +36,8 @@ If any of these are present, advise **calling local emergency services immediate
 | Pregnancy | Heavy bleeding, severe headache with visual changes, reduced fetal movement, seizures |
 | Infants | Fever ≥ 38 °C in infant < 3 months, poor feeding, lethargy, bulging fontanelle |
 | Mental health | Suicidal intent or plan, self-harm, psychosis with risk to self/others |
+| Adrenal crisis | Steroid-dependent or Addison disease with vomiting, severe weakness, low blood pressure or collapse → give emergency hydrocortisone and call emergency services ([details](../conditions/adrenal-insufficiency.md)) |
+| Alcohol withdrawal | Seizure, confusion, hallucinations or severe shaking after cutting down → emergency care ([details](../conditions/alcohol-use-disorder.md)) |
+| Pre-eclampsia (from 20 weeks and after birth) | Severe headache, vision changes, upper abdominal pain, sudden swelling, or BP ≥ 160/110 mmHg ([details](../conditions/pre-eclampsia.md)) |
+| Sickle cell disease | Fever, chest pain or breathlessness, stroke signs, sudden pallor, or uncontrolled pain ([details](../conditions/sickle-cell-disease.md)) |
 | Poisoning/overdose | Any suspected overdose — contact poison center even if asymptomatic (e.g. paracetamol toxicity is delayed) |

@@ -63,37 +63,59 @@ nav:
       - Answering protocol: guidelines/answering-protocol.md
   - Conditions:
       - Acute coronary syndrome: conditions/acute-coronary-syndrome.md
+      - Acute kidney injury: conditions/acute-kidney-injury.md
+      - Acute pancreatitis: conditions/acute-pancreatitis.md
+      - Adrenal insufficiency: conditions/adrenal-insufficiency.md
+      - Alcohol use disorder: conditions/alcohol-use-disorder.md
       - Anxiety & panic disorder: conditions/anxiety-disorders.md
       - Asthma: conditions/asthma.md
       - Atopic eczema: conditions/atopic-eczema.md
       - Atrial fibrillation: conditions/atrial-fibrillation.md
       - Bipolar disorder: conditions/bipolar-disorder.md
+      - Bronchiolitis & croup: conditions/bronchiolitis-croup.md
+      - Cellulitis: conditions/cellulitis.md
       - Chronic kidney disease: conditions/chronic-kidney-disease.md
+      - Cirrhosis: conditions/cirrhosis.md
       - COPD: conditions/copd.md
+      - COVID-19: conditions/covid-19.md
       - Dementia: conditions/dementia.md
       - Dengue: conditions/dengue.md
       - Depression: conditions/depression.md
       - Dyslipidemia: conditions/dyslipidemia.md
       - Endometriosis: conditions/endometriosis.md
       - Epilepsy & seizures: conditions/epilepsy.md
+      - Gastroenteritis: conditions/acute-gastroenteritis.md
       - Gout: conditions/gout.md
       - Heart failure: conditions/heart-failure.md
       - Hepatitis B: conditions/hepatitis-b.md
       - Hepatitis C: conditions/hepatitis-c.md
       - HIV: conditions/hiv.md
       - Hypertension: conditions/hypertension.md
+      - Hyperthyroidism: conditions/hyperthyroidism.md
       - Hypothyroidism: conditions/hypothyroidism.md
       - Inflammatory bowel disease (Crohn's & UC): conditions/inflammatory-bowel-disease.md
       - Malaria: conditions/malaria.md
+      - Influenza: conditions/influenza.md
+      - Iron deficiency anaemia: conditions/iron-deficiency-anaemia.md
+      - Kidney stones: conditions/kidney-stones.md
+      - Low back pain & sciatica: conditions/low-back-pain.md
+      - Measles: conditions/measles.md
+      - Meningitis: conditions/meningitis.md
+      - Menopause: conditions/menopause.md
       - Migraine & headache: conditions/migraine.md
+      - Obesity: conditions/obesity.md
+      - Osteoarthritis: conditions/osteoarthritis.md
       - Osteoporosis: conditions/osteoporosis.md
       - Parkinson's disease: conditions/parkinson-disease.md
       - Pneumonia (community-acquired): conditions/community-acquired-pneumonia.md
+      - Polycystic ovary syndrome (PMOS): conditions/polycystic-ovary-syndrome.md
+      - Pre-eclampsia: conditions/pre-eclampsia.md
       - Psoriasis: conditions/psoriasis.md
       - Reflux, dyspepsia & H. pylori: conditions/gord-dyspepsia.md
       - Rheumatoid arthritis: conditions/rheumatoid-arthritis.md
       - Schizophrenia & psychosis: conditions/schizophrenia-psychosis.md
       - Sepsis: conditions/sepsis.md
+      - Sickle cell disease: conditions/sickle-cell-disease.md
       - Stable angina: conditions/stable-angina.md
       - Stroke & TIA: conditions/stroke-tia.md
       - Suspected cancer referral: conditions/suspected-cancer.md
@@ -257,6 +279,7 @@ nav:
       - Lab reference ranges: clinical-reference/lab-reference-ranges.md
       - Formulas & conversions: clinical-reference/formulas.md
       - Clinical scores: clinical-reference/clinical-scores.md
+      - Healthcare AI regulation: clinical-reference/healthcare-ai-regulation.md
       - Medical coding: clinical-reference/medical-coding.md
       - Unsafe abbreviations: clinical-reference/unsafe-abbreviations.md
       - Non-sugar sweeteners: clinical-reference/non-sugar-sweeteners-evidence-2026.md

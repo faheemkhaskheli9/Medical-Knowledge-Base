@@ -59,6 +59,12 @@ SYNONYMS = {
     "hbv": ["hepatitis"], "hcv": ["hepatitis"], "uric": ["urate", "gout"],
     "epipen": ["epinephrine"], "anaphylaxis": ["epinephrine"], "symbicort": ["budesonide"],
     "spiriva": ["tiotropium"], "trelegy": ["fluticasone"], "rifampin": ["rifampicin"],
+    "flu": ["influenza"], "covid": ["covid-19"], "coronavirus": ["covid-19"], "anemia": ["anaemia"],
+    "diarrhea": ["diarrhoea"], "gastro": ["gastroenteritis"], "aki": ["kidney"], "preeclampsia": ["pre-eclampsia"],
+    "pcos": ["polycystic"], "pmos": ["polycystic"], "addison": ["adrenal"], "addisons": ["adrenal"],
+    "hrt": ["menopause"], "thyrotoxicosis": ["hyperthyroidism"], "graves": ["hyperthyroidism"],
+    "alcoholism": ["alcohol"], "alcoholic": ["alcohol"], "colic": ["stone"], "rsv": ["bronchiolitis"],
+    "sciatica": ["back"], "overweight": ["obesity"], "erysipelas": ["cellulitis"], "oa": ["osteoarthritis"],
 }
 
 # Words that say what is wanted, not which page; they must not outrank a drug or disease name.

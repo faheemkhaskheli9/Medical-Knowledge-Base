@@ -23,7 +23,7 @@ Start with [KB-INDEX.md](KB-INDEX.md) to select the relevant reference files. Re
 
 ## Interdisciplinary tasks
 
-For healthcare AI, secure medical applications and system design, use the [shared ChatGPT KB router](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/main/CHATGPT-KB-ROUTER.md) to consult matching AI, software engineering and cybersecurity reference files. This does not replace this repository's clinical safeguards, current authoritative medical sources or private-data protections.
+For healthcare AI, secure medical applications and system design, use the [shared ChatGPT KB router](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/main/CHATGPT-KB-ROUTER.md) to consult matching reference files: [AI](https://github.com/faheemkhaskheli9/AI-Knowledge-Base), [software engineering](https://github.com/faheemkhaskheli9/Software-Engineering-KnowledgeBase), [cybersecurity](https://github.com/faheemkhaskheli9/Cyber-Security-Knowledge-Base) and [game design](https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase). This does not replace this repository's clinical safeguards, current authoritative medical sources or private-data protections.
 
 ## 1. Accuracy first
 - Prefer information from this repository and the sources in [`sources.md`](docs/sources.md) over memory.

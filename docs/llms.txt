@@ -24,6 +24,7 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 
 - [Clinical Scores](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/clinical-scores.md): Risk scores (CHA₂DS₂-VASc, HAS-BLED, CURB-65, qSOFA, NEWS2, GCS, Wells)
 - [Clinical Formulas](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/formulas.md): Medical calculations
+- [Healthcare AI Regulation (EU and US)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/healthcare-ai-regulation.md): Healthcare AI regulation, FDA clinical decision support, EU AI Act dates, PCCP
 - [Adult Lab Reference Ranges](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/lab-reference-ranges.md): Lab measurements and typical reference intervals
 - [Medical Coding Systems](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/medical-coding.md): ICD-10/ICD-11, SNOMED, LOINC, ATC
 - [Non-sugar sweeteners - sucralose and acesulfame K (evidence update, 2026)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/clinical-reference/non-sugar-sweeteners-evidence-2026.md): Sucralose, acesulfame K, non-sugar sweeteners, diet drinks
@@ -32,16 +33,25 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 ## Conditions
 
 - [Acute Coronary Syndrome (heart attack, unstable angina)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-coronary-syndrome.md): Heart attack, acute coronary syndrome (ACS), STEMI, NSTEMI, unstable angina, dual antiplatelets
+- [Acute Gastroenteritis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-gastroenteritis.md): Diarrhoea, vomiting, food poisoning, dehydration, ORS, traveller's diarrhoea
+- [Acute Kidney Injury (AKI)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-kidney-injury.md): Acute kidney injury (AKI), KDIGO stage, sudden rise in creatinine, low urine output
+- [Acute Pancreatitis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/acute-pancreatitis.md): Acute pancreatitis, raised lipase, gallstone or alcohol pancreatitis
+- [Adrenal Insufficiency (including Addison Disease)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/adrenal-insufficiency.md): Adrenal insufficiency, Addison disease, adrenal crisis, steroid sick-day rules
+- [Alcohol Use Disorder](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/alcohol-use-disorder.md): Alcohol dependence, alcohol withdrawal, delirium tremens, Wernicke, relapse prevention
 - [Generalised Anxiety Disorder and Panic Disorder](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/anxiety-disorders.md): Generalised anxiety disorder (GAD), panic attacks
 - [Asthma](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/asthma.md): Asthma, wheeze, inhalers, AIR and MART
 - [Atopic Eczema (Atopic Dermatitis)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atopic-eczema.md): Atopic eczema (atopic dermatitis), emollients, topical steroids, adult systemic treatment, dupilumab, JAK inhibitors
 - [Atrial Fibrillation (AF)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/atrial-fibrillation.md): Atrial fibrillation (AF), anticoagulation, rate and rhythm control
 - [Bipolar Disorder](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/bipolar-disorder.md): Bipolar disorder, mania, hypomania, lithium, valproate restrictions
 - [Breast Cancer: Treatment Overview](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/breast-cancer.md): Breast cancer treatment, HER2, triple-negative, tamoxifen, aromatase inhibitor
+- [Bronchiolitis and Croup](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/bronchiolitis-croup.md): Bronchiolitis, RSV, croup, barking cough, stridor in children
+- [Cellulitis and Erysipelas](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/cellulitis.md): Cellulitis, erysipelas, skin infection
 - [Chronic Kidney Disease (CKD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/chronic-kidney-disease.md): Chronic kidney disease (CKD), albuminuria, eGFR stages
+- [Cirrhosis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/cirrhosis.md): Cirrhosis, ascites, variceal bleeding, hepatic encephalopathy, liver failure
 - [Colorectal (Bowel) Cancer: Treatment Overview](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/colorectal-cancer.md): Bowel, colon, rectal cancer treatment, CAPOX, stoma, MSI, RAS, BRAF
 - [Community-Acquired Pneumonia (CAP)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/community-acquired-pneumonia.md): Pneumonia (CAP), chest infection, CURB-65 treatment
 - [Chronic Obstructive Pulmonary Disease (COPD)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/copd.md): COPD, emphysema, chronic bronchitis, long-term oxygen
+- [COVID-19](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/covid-19.md): COVID-19, coronavirus, SARS-CoV-2 antivirals
 - [Dementia](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dementia.md): Dementia, Alzheimer disease, Lewy body, memory loss
 - [Dengue](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/dengue.md): Dengue, warning signs, NS1, fluids, no NSAIDs
 - [Depression (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/depression.md): Depression, low mood, antidepressant choice and stopping
@@ -55,18 +65,31 @@ Read the rules first. Check red flags on every symptom question. Verify doses, i
 - [Hepatitis C](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hepatitis-c.md): Hepatitis C (HCV), direct-acting antivirals, cure
 - [HIV](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hiv.md): HIV, testing, antiretroviral treatment (ART), PrEP, PEP
 - [Hypertension (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypertension.md): Hypertension
+- [Hyperthyroidism](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hyperthyroidism.md): Hyperthyroidism, overactive thyroid, Graves disease, thyroid storm
 - [Hypothyroidism (adults)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/hypothyroidism.md): Hypothyroidism, underactive thyroid, TSH
 - [Inflammatory Bowel Disease (Crohn's disease and ulcerative colitis)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/inflammatory-bowel-disease.md): Inflammatory bowel disease (IBD), Crohn's disease, ulcerative colitis
+- [Influenza](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/influenza.md): Influenza, seasonal flu, antivirals, oseltamivir timing
+- [Iron Deficiency Anaemia](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/iron-deficiency-anaemia.md): Iron deficiency anaemia, low haemoglobin, low ferritin
+- [Kidney Stones (Renal and Ureteric Colic)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/kidney-stones.md): Kidney stones, renal colic, ureteric stone, flank pain
+- [Low Back Pain and Sciatica](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/low-back-pain.md): Low back pain, sciatica, cauda equina
 - [Lung Cancer: Treatment Overview](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/lung-cancer.md): Lung cancer treatment, NSCLC, SCLC, SABR, EGFR, PD-L1
 - [Malaria](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/malaria.md): Malaria, fever after travel, artesunate, artemether-lumefantrine, G6PD, prophylaxis
+- [Measles](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/measles.md): Measles, vitamin A, post-exposure MMR
+- [Bacterial Meningitis and Meningococcal Disease](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/meningitis.md): Meningitis, meningococcal disease, non-blanching rash
+- [Menopause](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/menopause.md): Menopause, perimenopause, hot flushes, hormone replacement therapy (HRT)
 - [Migraine and Other Headaches](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/migraine.md): Migraine, headache types, cluster, medication-overuse headache
+- [Overweight and Obesity](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/obesity.md): Obesity, overweight, weight management, BMI, weight-loss medicines
+- [Osteoarthritis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoarthritis.md): Osteoarthritis, knee or hip pain, wear and tear
 - [Osteoporosis and Fragility Fracture](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/osteoporosis.md): Osteoporosis, fragility fracture, FRAX, DXA
 - [Parkinson's Disease](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/parkinson-disease.md): Parkinson's disease, levodopa, impulse control disorders
+- [Polycystic Ovary Syndrome (PCOS / PMOS)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/polycystic-ovary-syndrome.md): Polycystic ovary syndrome (PCOS), PMOS, irregular periods, excess hair
+- [Pre-eclampsia](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/pre-eclampsia.md): Pre-eclampsia, eclampsia, high blood pressure in pregnancy
 - [Prostate Cancer: Treatment Overview](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/prostate-cancer.md): Prostate cancer treatment, active surveillance, CPG risk group, androgen deprivation
 - [Psoriasis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/psoriasis.md): Psoriasis, topical steroid limits, biologics
 - [Rheumatoid Arthritis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/rheumatoid-arthritis.md): Rheumatoid arthritis (RA), DMARDs, biologics, JAK inhibitors
 - [Schizophrenia and Psychosis](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/schizophrenia-psychosis.md): Schizophrenia, psychosis, first episode, clozapine, antipsychotic monitoring
 - [Sepsis (age 16 and over)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sepsis.md): Sepsis, septic shock, NEWS2 risk, fluids, antibiotic timing
+- [Sickle Cell Disease](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/sickle-cell-disease.md): Sickle cell disease, vaso-occlusive crisis, hydroxyurea, splenic sequestration
 - [Stable Angina (chronic coronary disease)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stable-angina.md): Stable angina, exertional chest pain, coronary heart disease
 - [Stroke and Transient Ischaemic Attack (TIA)](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/stroke-tia.md): Stroke, TIA, mini-stroke, thrombolysis, thrombectomy
 - [Suspected Cancer: warning symptoms and referral](https://raw.githubusercontent.com/faheemkhaskheli9/medical-knowledge-base/main/docs/conditions/suspected-cancer.md): Suspected cancer, warning symptoms, lump, weight loss, FIT, PSA and CA125 thresholds
