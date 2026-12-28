@@ -1,8 +1,9 @@
 ---
 title: Propranolol
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA propranolol tablets (December 2026) labeling (openFDA) and UK propranolol tablets SmPC (emc); accessed December 2026
   - FDA propranolol tablets labeling (openFDA; accessed December 2026)
   - FDA propranolol hydrochloride tablets labeling (DailyMed; accessdata.fda.gov 2007 and Inderal 2011 labels)
   - FDA Inderal XL and InnoPran XL (propranolol extended-release capsules) labeling (accessdata.fda.gov; DailyMed), including boxed warning
@@ -20,13 +21,17 @@ region: global (US dosing shown)
 | Angina | 80–320 mg per day, given in 2, 3 or 4 divided doses |
 | Migraine prophylaxis | Start 80 mg daily in divided doses; usual effective range 160–240 mg per day. **Not for treating a migraine attack that has already started** |
 | Essential tremor | Start 40 mg twice daily; optimum effect usually at 120 mg per day; occasionally 240–320 mg per day |
+| Atrial fibrillation (rate control) | 10–30 mg three or four times daily, before meals and at bedtime |
+| After myocardial infarction | 180–240 mg per day in divided doses |
+| UK SmPC differences | Hypertension: start 80 mg twice daily, usual 160–320 mg/day. Angina, migraine, tremor: start 40 mg 2–3 times daily; usual 80–160 mg/day (migraine, tremor), 120–240 mg/day (angina). Anxiety: 40 mg daily to 40 mg three times daily. Post-MI: start between days 5 and 21, 40 mg four times daily for 2–3 days, then 80 mg twice daily. Portal hypertension: 40 mg twice daily, titrated to about 25% lower resting heart rate, max 160 mg twice daily |
 | Extended-release capsules, paediatric, renal/hepatic impairment, older adults | See label |
 
 ## Contraindications
 - Cardiogenic shock.
 - Sinus bradycardia and greater than first-degree heart block (extended-release labels add sick sinus syndrome, unless a permanent pacemaker is in place).
 - **Bronchial asthma.**
-- Hypersensitivity to propranolol (extended-release labels).
+- Hypersensitivity to propranolol.
+- UK SmPC also: history of asthma **or bronchospasm**; hypotension; metabolic acidosis; prolonged fasting or other risk of hypoglycaemia; severe peripheral arterial disease; second- or third-degree heart block; sick sinus syndrome; untreated phaeochromocytoma; uncontrolled heart failure; Prinzmetal's angina.
 - Heart failure: wording differs between labels — see label.
 
 ## Warnings / boxed warnings

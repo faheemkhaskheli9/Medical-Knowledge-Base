@@ -1,8 +1,9 @@
 ---
 title: Pioglitazone
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA Actos (December 2026) labeling (openFDA) and UK pioglitazone SmPC (emc); accessed December 2026
   - FDA Actos (December 2026) labeling (openFDA; accessed December 2026)
   - FDA pioglitazone (Actos) labeling (DailyMed / accessdata.fda.gov), including boxed warning (congestive heart failure)
 region: global (US dosing shown)
@@ -17,7 +18,7 @@ region: global (US dosing shown)
 |------------|------|
 | Adult without heart failure | Start 15 mg or 30 mg once daily; titrate in 15 mg steps based on HbA1c |
 | Maximum | 45 mg once daily |
-| NYHA Class I or II heart failure | Start 15 mg once daily |
+| NYHA Class I or II heart failure (US only; contraindicated in the UK) | Start 15 mg once daily |
 | With gemfibrozil or other strong CYP2C8 inhibitors | Maximum 15 mg daily |
 | Renal impairment, hepatic impairment, older adults, paediatric | See label |
 
@@ -26,7 +27,8 @@ Tablets: 15 mg, 30 mg, 45 mg.
 ## Contraindications
 - **Initiation in established NYHA Class III or IV heart failure.**
 - Hypersensitivity to pioglitazone.
-- Do not use in patients with **active bladder cancer** (label warning).
+- Do not use in patients with **active bladder cancer** (FDA warning).
+- **UK SmPC contraindications are wider:** cardiac failure or a history of it (**any NYHA class, I–IV**); hepatic impairment; diabetic ketoacidosis; current or past bladder cancer; uninvestigated macroscopic hematuria.
 
 ## Warnings / boxed warnings
 - **Boxed warning — congestive heart failure:** thiazolidinediones, including pioglitazone, cause or worsen heart failure in some patients. Not recommended in symptomatic heart failure. After starting or increasing the dose, monitor for fluid retention (weight gain, oedema) and heart-failure signs; if heart failure develops, manage it and consider stopping or reducing pioglitazone.

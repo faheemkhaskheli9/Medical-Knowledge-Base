@@ -3058,9 +3058,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Plavix (May 2025) labeling (openFDA) and UK Plavix SmPC (emc); accessed December 2026",
     "FDA Plavix labeling (DailyMed; accessed December 2026)",
     "FDA clopidogrel labeling (boxed warning, CYP2C19)",
     "CPIC 2022 guideline for CYP2C19 and clopidogrel",
@@ -4466,9 +4467,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Singulair (October 2026) labeling (openFDA) and UK montelukast SmPC (emc); accessed December 2026",
     "FDA Singulair labeling (openFDA; accessed December 2026)",
     "FDA montelukast (Singulair) labeling; FDA Drug Safety Communication 2020 (boxed warning, neuropsychiatric events)",
     "BNF / BNFc montelukast monograph",
@@ -4552,9 +4554,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Macrobid labeling (openFDA) and UK nitrofurantoin prolonged-release SmPCs (emc); accessed December 2026",
     "FDA Macrobid labeling (openFDA; accessed December 2026)",
     "NICE NG109 Urinary tract infection (lower): antimicrobial prescribing",
     "IDSA 2010 uncomplicated cystitis guideline",
@@ -4836,9 +4839,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Actos (December 2026) labeling (openFDA) and UK pioglitazone SmPC (emc); accessed December 2026",
     "FDA Actos (December 2026) labeling (openFDA; accessed December 2026)",
     "FDA pioglitazone (Actos) labeling (DailyMed / accessdata.fda.gov), including boxed warning (congestive heart failure)"
    ],
@@ -4863,9 +4867,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA propranolol tablets (December 2026) labeling (openFDA) and UK propranolol tablets SmPC (emc); accessed December 2026",
     "FDA propranolol tablets labeling (openFDA; accessed December 2026)",
     "FDA propranolol hydrochloride tablets labeling (DailyMed; accessdata.fda.gov 2007 and Inderal 2011 labels)",
     "FDA Inderal XL and InnoPran XL (propranolol extended-release capsules) labeling (accessdata.fda.gov; DailyMed), including boxed warning"
@@ -5282,9 +5287,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US and UK doses expressed differently)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA tamsulosin capsules (December 2026) labeling (openFDA) and UK tamsulosin SmPCs (emc); accessed December 2026",
     "FDA tamsulosin capsules labeling (openFDA; accessed December 2026)",
     "FDA tamsulosin (Flomax) labeling",
     "BNF tamsulosin hydrochloride monograph; UK SmPC (tamsulosin modified-release capsules)",
@@ -5336,9 +5342,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown; topical terbinafine is not covered)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA terbinafine tablets (November 2026) labeling (openFDA) and UK terbinafine tablets SmPC (emc); accessed December 2026",
     "FDA terbinafine tablets (November 2026) labeling (openFDA; accessed December 2026)",
     "FDA Lamisil (terbinafine hydrochloride) tablets labeling (accessdata.fda.gov, 2012, 2017 and 2019 revisions)",
     "FDA generic terbinafine tablets labeling (DailyMed)"
@@ -5532,9 +5539,10 @@
    ],
    "folder": "medicines/monographs",
    "region": "global (US dosing shown)",
-   "last_reviewed": "2026-10-24",
+   "last_reviewed": "2026-12-28",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA trazodone tablets (December 2026) labeling (openFDA) and UK trazodone SmPC (emc); accessed December 2026",
     "FDA trazodone tablets labeling (openFDA; accessed December 2026)",
     "FDA trazodone hydrochloride tablets labeling (DailyMed / accessdata.fda.gov), including boxed warning"
    ],

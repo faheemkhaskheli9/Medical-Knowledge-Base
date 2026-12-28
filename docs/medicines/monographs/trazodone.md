@@ -1,8 +1,9 @@
 ---
 title: Trazodone
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA trazodone tablets (December 2026) labeling (openFDA) and UK trazodone SmPC (emc); accessed December 2026
   - FDA trazodone tablets labeling (openFDA; accessed December 2026)
   - FDA trazodone hydrochloride tablets labeling (DailyMed / accessdata.fda.gov), including boxed warning
 region: global (US dosing shown)
@@ -20,12 +21,14 @@ region: global (US dosing shown)
 | Renal impairment, hepatic impairment, older adults | See label |
 
 - Severely depressed inpatients: up to 600 mg/day in divided doses.
-- Take shortly after a meal or light snack. Reduce gradually when stopping.
+- Take shortly after a meal or light snack; swallow whole or halved along the score, not chewed or crushed. If drowsy, give most of the daily dose at bedtime. Reduce gradually when stopping.
+- UK SmPC: start 150 mg/day in divided doses after food or as one dose at bedtime; may increase to 300 mg/day, mostly at bedtime.
 - Strong CYP3A4 inhibitor: consider a lower dose. Strong CYP3A4 inducer: a higher dose may be needed.
 
 ## Contraindications
 - **MAOIs:** do not use trazodone with an MAOI or within 14 days of stopping an MAOI; allow at least 14 days after stopping trazodone before starting an MAOI.
 - MAOIs include **linezolid** and **intravenous methylene blue**.
+- UK SmPC also: hypersensitivity; **alcohol or hypnotic intoxication**; **acute myocardial infarction**.
 
 ## Warnings / boxed warnings
 - **Boxed warning — suicidal thoughts and behaviours:** antidepressants increased the risk in paediatric and young adult patients in short-term studies; monitor all patients for clinical worsening and emergence of suicidal thoughts. See [crisis support](../../mental-health/crisis-support.md) and [red flags](../../guidelines/red-flags.md).

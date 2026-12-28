@@ -1,8 +1,9 @@
 ---
 title: Montelukast
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA Singulair (October 2026) labeling (openFDA) and UK montelukast SmPC (emc); accessed December 2026
   - FDA Singulair labeling (openFDA; accessed December 2026)
   - FDA montelukast (Singulair) labeling; FDA Drug Safety Communication 2020 (boxed warning, neuropsychiatric events)
   - BNF / BNFc montelukast monograph
@@ -22,7 +23,7 @@ region: global
 | 2–5 years | 4 mg chewable tablet or granules |
 | Exercise-induced bronchoconstriction (6 years and older) | 10 mg (15 years and older) or 5 mg chewable (6–14 years) at least 2 hours before exercise; no extra dose if already taking it daily, and no more than one dose in 24 hours (FDA) |
 
-No dose adjustment for renal impairment or mild to moderate hepatic impairment. Younger children (from 6 months for some indications): 4 mg granules — use BNFc or the label.
+No dose adjustment for renal impairment or mild to moderate hepatic impairment. Younger children: 4 mg granules once daily — asthma from 12 months, perennial allergic rhinitis from 6 months, seasonal allergic rhinitis from 2 years (FDA); use oral granules within 15 minutes of opening. With both asthma and allergic rhinitis, take one dose daily in the evening.
 
 ## Indications and place in therapy
 - Add-on asthma controller; usually less effective than inhaled corticosteroids (GINA). **Not a reliever** — does not treat an acute attack; use the prescribed reliever ([salbutamol](salbutamol.md)).
