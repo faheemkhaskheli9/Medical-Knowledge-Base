@@ -1,8 +1,9 @@
 ---
 title: Spironolactone (mineralocorticoid receptor antagonists)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA Aldactone (November 2026) labeling (openFDA) and UK Aldactone SmPC (emc); accessed December 2026
   - FDA Aldactone labeling (DailyMed; accessed December 2026)
   - ESC 2021 Heart Failure Guideline
   - NICE NG136 Hypertension (resistant hypertension step 4)
@@ -18,11 +19,12 @@ region: global
 | Indication | Dose |
 |------------|------|
 | Heart failure with reduced EF | 25 mg if potassium ≤ 5.0 mmol/L and eGFR > 50 mL/min/1.73 m². eGFR 30–50: 25 mg every other day (US label) or 12.5 mg daily; increase to 50 mg after 4–8 weeks if potassium and renal function allow |
-| Resistant hypertension | 25 mg if potassium ≤ 4.5 mmol/L (NICE); up to 50 mg |
+| Resistant hypertension | 25 mg if potassium ≤ 4.5 mmol/L (NICE); up to 50 mg. US label: 25–100 mg/day in single or divided doses, titrated every 2 weeks; above 100 mg/day rarely adds benefit |
 | Ascites in cirrhosis, primary hyperaldosteronism | Higher doses (100–400 mg/day) under specialist care |
 
 ## Contraindications
-Hyperkalemia (potassium > 5.0 mmol/L before starting for heart failure); eGFR < 30 for heart failure use; Addison's disease; anuria; **use with eplerenone** (US label).
+- **US label:** hyperkalemia; Addison's disease; **use with eplerenone**. (Heart failure dosing assumes potassium ≤ 5.0 mmol/L; below eGFR 30 it is not a label contraindication, but guidelines advise against starting.)
+- **UK SmPC:** acute renal insufficiency, significant renal compromise, anuria; Addison's disease; hyperkalaemia; hypersensitivity; use with eplerenone **or other potassium-sparing diuretics**; children with moderate to severe renal impairment. Do not give potassium supplements routinely.
 
 ## Warnings
 **Hyperkalemia**, especially with ACE inhibitors/ARBs/ARNI, CKD, diabetes and older age; can be fatal. Stop or reduce if potassium > 5.5 mmol/L (ESC).
