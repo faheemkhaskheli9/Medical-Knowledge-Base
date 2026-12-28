@@ -1,8 +1,9 @@
 ---
 title: Tamsulosin (alpha-blockers)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA tamsulosin capsules (December 2026) labeling (openFDA) and UK tamsulosin SmPCs (emc); accessed December 2026
   - FDA tamsulosin capsules labeling (openFDA; accessed December 2026)
   - FDA tamsulosin (Flomax) labeling
   - BNF tamsulosin hydrochloride monograph; UK SmPC (tamsulosin modified-release capsules)
@@ -20,6 +21,9 @@ region: global (US and UK doses expressed differently)
 | Benign prostatic hyperplasia (BPH) — US | 0.4 mg once daily, about 30 minutes after the same meal each day; may increase to 0.8 mg once daily after 2–4 weeks if response is inadequate (FDA) |
 | BPH — UK | 400 micrograms (0.4 mg) once daily, modified-release (BNF) |
 | Restarting after several days' interruption | Restart at 0.4 mg once daily (FDA) |
+| With a strong CYP3A4 inhibitor (e.g. ketoconazole) | Do not use 0.4 mg with it (FDA) |
+
+Do not crush, chew or open capsules.
 
 - Use for helping ureteric stones pass (medical expulsive therapy) is off-label in many countries.
 - Not studied in CrCl < 10 mL/min or severe hepatic impairment.

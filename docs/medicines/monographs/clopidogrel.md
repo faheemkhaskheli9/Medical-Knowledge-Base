@@ -1,8 +1,9 @@
 ---
 title: Clopidogrel (P2Y12 inhibitors)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA Plavix (May 2025) labeling (openFDA) and UK Plavix SmPC (emc); accessed December 2026
   - FDA Plavix labeling (DailyMed; accessed December 2026)
   - FDA clopidogrel labeling (boxed warning, CYP2C19)
   - CPIC 2022 guideline for CYP2C19 and clopidogrel
@@ -17,8 +18,9 @@ region: global
 ## Dosing (adult, oral)
 | Indication | Dose |
 |------------|------|
-| ACS / PCI | Loading 300–600 mg, then 75 mg once daily with aspirin (dual antiplatelet therapy, duration set by cardiology) |
-| Stroke/TIA, peripheral arterial disease, aspirin intolerance | 75 mg once daily |
+| ACS (FDA) | 300 mg loading dose, then 75 mg once daily with aspirin; starting without a loading dose delays the effect by several days |
+| ACS / PCI (UK SmPC) | NSTE-ACS: 300 mg or 600 mg loading dose (600 mg may be considered under 75 years when PCI is planned), then 75 mg daily with aspirin no higher than 100 mg. STEMI with fibrinolysis: 300 mg loading (no loading dose over 75 years), then 75 mg daily for at least 4 weeks. Primary PCI, or PCI more than 24 h after fibrinolysis: 600 mg loading (caution at 75 years or older); PCI within 24 h of fibrinolysis: 300 mg. Duration set by cardiology |
+| Recent MI or stroke, peripheral arterial disease, aspirin intolerance | 75 mg once daily, no loading dose (FDA) |
 
 ## Contraindications
 Active pathological bleeding (e.g. peptic ulcer, intracranial hemorrhage); severe hepatic impairment (UK/EU); hypersensitivity to clopidogrel. Cross-reactions with prasugrel or ticlopidine can occur.

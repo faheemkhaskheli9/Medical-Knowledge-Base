@@ -1,8 +1,9 @@
 ---
 title: Terbinafine (oral)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA terbinafine tablets (November 2026) labeling (openFDA) and UK terbinafine tablets SmPC (emc); accessed December 2026
   - FDA terbinafine tablets (November 2026) labeling (openFDA; accessed December 2026)
   - FDA Lamisil (terbinafine hydrochloride) tablets labeling (accessdata.fda.gov, 2012, 2017 and 2019 revisions)
   - FDA generic terbinafine tablets labeling (DailyMed)
@@ -17,14 +18,14 @@ region: global (US dosing shown; topical terbinafine is not covered)
 | Population | Dose |
 |------------|------|
 | Fingernail onychomycosis | 250 mg PO once daily for 6 weeks |
-| Toenail onychomycosis | 250 mg PO once daily for 12 weeks |
+| Toenail onychomycosis | 250 mg PO once daily for 12 weeks (UK SmPC: usually 3 months; a few patients need 6 months or longer). Full effect appears months after treatment ends, as healthy nail grows out |
 | Before starting | Evaluate for chronic or active liver disease; check liver function tests |
 | Renal impairment (creatinine clearance 50 mL/min or less), hepatic cirrhosis | Not adequately studied in renal impairment; clearance reduced by about 50%. Contraindicated in chronic or active liver disease |
 | Paediatric, other indications, older adults | See label |
 
 ## Contraindications
 - Previous allergic reaction to oral terbinafine (anaphylaxis risk).
-- **Chronic or active liver disease:** current generic labels list this as a contraindication; some Lamisil label versions say "not recommended" — see label.
+- **Chronic or active liver disease** (current FDA labels). Evaluate for liver disease before starting.
 
 ## Warnings / boxed warnings
 - **Hepatotoxicity:** liver failure, some leading to transplant or death, has occurred in people with and without pre-existing liver disease. Assess liver function before and periodically during treatment; stop if liver injury develops.
