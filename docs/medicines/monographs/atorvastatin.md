@@ -1,8 +1,9 @@
 ---
 title: Atorvastatin
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA Lipitor (April 2024) labeling (openFDA) and UK Lipitor SmPC (emc); accessed December 2026
   - FDA Lipitor labeling (openFDA; accessed December 2026)
   - FDA atorvastatin labeling
   - 2018 AHA/ACC Cholesterol Guideline
@@ -20,10 +21,10 @@ region: global
 | Moderate | 10–20 mg |
 | High | 40–80 mg |
 
-No renal dose adjustment.
+US: start 10 or 20 mg once daily (40 mg if LDL-C needs to fall by more than 45%); range 10–80 mg. UK SmPC: usual start 10 mg; adjust at intervals of 4 weeks or more; max 80 mg. Children 10 years and older (US): HeFH 10–20 mg; HoFH 10–80 mg. Missed dose: skip it and take the next dose as scheduled. No renal dose adjustment.
 
 ## Contraindications
-US label: **acute liver failure or decompensated cirrhosis**; hypersensitivity. Older and UK/EU labels: active liver disease or unexplained persistent transaminase elevation. **Pregnancy:** FDA (2021) removed the blanket contraindication but advises stopping in most pregnant patients; not recommended while breastfeeding.
+US label: **acute liver failure or decompensated cirrhosis**; hypersensitivity. UK SmPC: active liver disease or unexplained persistent transaminases above 3 times the upper limit of normal; **pregnancy, breastfeeding, and women of childbearing potential not using contraception**; use with **glecaprevir/pibrentasvir**. **Pregnancy:** FDA (2021) removed the blanket contraindication but advises stopping in most pregnant patients; not recommended while breastfeeding.
 
 ## Major interactions
 | Drug | Action |

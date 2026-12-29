@@ -1,8 +1,9 @@
 ---
 title: Bisoprolol (beta-blockers)
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-28
 reviewed_by: pending clinical review
 sources:
+  - FDA bisoprolol fumarate tablets (November 2026) labeling (openFDA) and UK bisoprolol SmPC (emc); accessed December 2026
   - FDA bisoprolol fumarate labeling (openFDA; accessed December 2026)
   - EMA/MHRA bisoprolol SmPC
   - ESC 2021 Heart Failure Guideline
@@ -19,12 +20,13 @@ region: global
 |------------|------|
 | Heart failure with reduced EF (stable) | Start 1.25 mg; double every 1–2 weeks as tolerated to target 10 mg |
 | Angina, AF rate control | 5–10 mg; max 20 mg |
-| Hypertension | 5–10 mg; max 20 mg. Not first-line alone without another indication (NICE) |
+| Hypertension | Start 5 mg (2.5 mg in some patients, e.g. bronchospastic disease); increase to 10 mg, then 20 mg if needed (US label). Not first-line alone without another indication (NICE) |
 
 **Renal (CrCl < 40 mL/min) or hepatic impairment, hypertension (US label):** start 2.5 mg once daily and titrate with caution.
 
 ## Contraindications
-Acute or decompensated heart failure needing IV inotropes; cardiogenic shock; second- or third-degree AV block or sick sinus syndrome without a pacemaker; symptomatic bradycardia or hypotension; severe asthma; severe peripheral arterial disease or Raynaud's.
+- **US label:** cardiogenic shock; overt cardiac failure; second- or third-degree AV block; marked sinus bradycardia.
+- **UK SmPC:** acute heart failure or decompensation needing IV inotropes; cardiogenic shock; second- or third-degree AV block; sick sinus syndrome; sinoatrial block; symptomatic bradycardia or hypotension; severe bronchial asthma; severe peripheral arterial occlusive disease or severe Raynaud's; **untreated phaeochromocytoma; metabolic acidosis**; hypersensitivity.
 
 ## Warnings
 - **Do not stop abruptly** — rebound angina, MI, arrhythmia. Taper over 1–2 weeks.
