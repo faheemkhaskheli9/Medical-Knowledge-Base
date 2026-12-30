@@ -55,3 +55,7 @@ For healthcare AI, secure medical applications and system design, use the [share
 ## 5. Uncertainty and limits
 - Say "I don't know" or "this needs verification" rather than guessing.
 - Note the knowledge date of the information when guidance changes frequently (vaccines, antimicrobial resistance, new drug approvals).
+
+## Chemistry and scientific data
+
+For molecular structure, physical chemistry, analytical measurements or biochemistry, consult the [Chemistry Knowledge Base](https://github.com/faheemkhaskheli9/Chemistry-Knowledge-Base/blob/main/INDEX.md) as an educational companion. Chemical properties and in vitro measurements do not establish clinical efficacy, safety, dose, or interaction risk; verify these in current clinical primary sources. Preserve the exact chemical form, units, analytical method and applicable region when interpreting evidence.
