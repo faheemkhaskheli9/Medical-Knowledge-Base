@@ -85,3 +85,5 @@ mkdocs build        # static site in site/
 ```
 
 Publishing: enable **Settings → Pages → Source: GitHub Actions**; [`.github/workflows/docs.yml`](.github/workflows/docs.yml) deploys on every push to `main`.
+
+Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9/KnowledgeBase) for other disciplines.
