@@ -4,6 +4,12 @@ A curated, source-cited medical reference designed to be loaded as context by AI
 
 > **Disclaimer:** This repository is for informational and educational use. It is not a substitute for professional medical advice, diagnosis, or treatment. Doses and recommendations vary by country, formulary, and patient; always verify against current official labeling and local guidelines.
 
+## Medical reference and healthcare AI resources
+
+Explore source-cited educational material on pharmacology, medication monographs, drug interactions, medical conditions, clinical guidelines, laboratory reference ranges, clinical terminology and medical knowledge retrieval for healthcare AI agents. The material is pending clinical review and should be verified against current authoritative clinical sources.
+
+Related: [Life Sciences Knowledge Base](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base) for genetics and biology, and [AI Knowledge Base](https://github.com/faheemkhaskheli9/AI-Knowledge-Base) for model evaluation, retrieval-augmented generation and AI engineering.
+
 ## ChatGPT integration
 
 For consistent use in ChatGPT, see **[CHATGPT.md](CHATGPT.md)** for setup and Project instructions, and **[KB-INDEX.md](KB-INDEX.md)** for a topic-to-file retrieval map. These files improve discoverability but do not cause automatic background synchronization or guarantee retrieval when ChatGPT lacks repository access.
