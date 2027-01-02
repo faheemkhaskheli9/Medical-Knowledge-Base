@@ -2142,9 +2142,10 @@
    ],
    "folder": "interactions",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2027-01-02",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Zocor (March 2025), Imuran and Viagra labeling (openFDA; accessed January 2027)",
     "FDA labeling for listed drugs",
     "Stockley's Drug Interactions",
     "FDA Drug Safety Communication 2016 (opioids + benzodiazepines)"
@@ -5768,9 +5769,10 @@
    ],
    "folder": "pharmacogenomics",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2027-01-02",
    "reviewed_by": "pending clinical review",
    "sources": [
+    "FDA Xeloda (November 2026) and fluorouracil injection (October 2026) labeling, boxed warning on DPD deficiency (openFDA; accessed January 2027)",
     "CPIC guidelines (cpicpgx.org)",
     "FDA Table of Pharmacogenetic Associations"
    ],
@@ -5869,7 +5871,7 @@
    ],
    "folder": "special-populations",
    "region": "global",
-   "last_reviewed": "2026-10-19",
+   "last_reviewed": "2027-01-02",
    "reviewed_by": "pending clinical review",
    "sources": [
     "FDA Pregnancy and Lactation Labeling Rule (PLLR, 2015)",

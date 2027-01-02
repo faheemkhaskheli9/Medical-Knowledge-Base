@@ -1,6 +1,6 @@
 ---
 title: Pregnancy and Lactation
-last_reviewed: 2026-10-19
+last_reviewed: 2027-01-02
 reviewed_by: pending clinical review
 sources:
   - FDA Pregnancy and Lactation Labeling Rule (PLLR, 2015)
@@ -19,6 +19,9 @@ region: global
 |------|---------|
 | Isotretinoin, acitretin | Severe birth defects; pregnancy prevention programs required |
 | Valproate | Neural tube defects, neurodevelopmental disorders |
+| Topiramate | Major malformations, lower birth weight, possible neurodevelopmental effects; UK: contraindicated for migraine in pregnancy, and in women of childbearing potential unless the Pregnancy Prevention Programme is met ([topiramate](../medicines/monographs/topiramate.md)) |
+| Carbamazepine, phenytoin | Major malformations (carbamazepine: spina bifida; phenytoin: fetal hydantoin syndrome); plan with a specialist, do not stop suddenly ([carbamazepine](../medicines/monographs/carbamazepine.md), [phenytoin](../medicines/monographs/phenytoin.md)) |
+| Trimethoprim, co-trimoxazole | Folate antagonist; UK SmPC contraindicates in the first trimester ([trimethoprim](../medicines/monographs/trimethoprim.md)) |
 | Warfarin | Embryopathy |
 | ACE inhibitors, ARBs | Fetal renal toxicity (2nd/3rd trimester); generally avoid throughout |
 | Methotrexate | Abortifacient, teratogen |
