@@ -1,8 +1,9 @@
 ---
 title: Major Drug–Drug Interactions
-last_reviewed: 2026-10-19
+last_reviewed: 2027-01-02
 reviewed_by: pending clinical review
 sources:
+  - FDA Zocor (March 2025), Imuran and Viagra labeling (openFDA; accessed January 2027)
   - FDA labeling for listed drugs
   - Stockley's Drug Interactions
   - FDA Drug Safety Communication 2016 (opioids + benzodiazepines)
@@ -15,16 +16,18 @@ Not exhaustive. Always check a live interaction checker for the full medication 
 
 | Combination | Risk | Management |
 |-------------|------|------------|
-| Nitrates + PDE5 inhibitors (sildenafil, tadalafil) | Severe hypotension | Contraindicated |
+| Nitrates or other nitric oxide donors (including amyl nitrite) + PDE5 inhibitors (sildenafil, tadalafil) | Severe hypotension | Contraindicated. PDE5 inhibitors are also contraindicated with guanylate cyclase stimulators (riociguat) |
 | MAOIs + SSRIs/SNRIs/tramadol/linezolid/pethidine | Serotonin syndrome | Contraindicated; washout required |
 | SSRIs + tramadol/triptans/fentanyl/linezolid | Serotonin syndrome | Avoid or monitor closely |
 | Opioids + benzodiazepines/other CNS depressants | Respiratory depression, death | Avoid; lowest doses if unavoidable |
-| Simvastatin/lovastatin + strong CYP3A4 inhibitors (clarithromycin, itraconazole, ketoconazole, HIV protease inhibitors) | Rhabdomyolysis | Contraindicated |
-| Simvastatin + amiodarone or amlodipine | Myopathy | Simvastatin max 20 mg/day |
-| Simvastatin + diltiazem or verapamil | Myopathy | Simvastatin max 10 mg/day |
+| Simvastatin/lovastatin + strong CYP3A4 inhibitors (clarithromycin, itraconazole, ketoconazole, HIV protease inhibitors, nefazodone) | Rhabdomyolysis | Contraindicated |
+| Simvastatin + ciclosporin, danazol or gemfibrozil | Rhabdomyolysis | Contraindicated (FDA) |
+| Simvastatin + amiodarone, amlodipine or ranolazine | Myopathy | Simvastatin max 20 mg/day (FDA) |
+| Simvastatin + diltiazem, verapamil or dronedarone | Myopathy | Simvastatin max 10 mg/day (FDA) |
+| Simvastatin + lomitapide | Myopathy | Halve the simvastatin dose; max 20 mg/day (FDA) |
 | Colchicine + strong CYP3A4/P-gp inhibitors (clarithromycin, cyclosporine) | Fatal colchicine toxicity | Avoid, esp. with renal/hepatic impairment |
 | Methotrexate + trimethoprim/co-trimoxazole | Bone marrow suppression | Avoid |
-| Allopurinol + azathioprine/mercaptopurine | Myelotoxicity | Avoid or reduce thiopurine dose to ~25% with close monitoring |
+| Allopurinol (or febuxostat) + azathioprine/mercaptopurine | Myelotoxicity | Allopurinol: reduce azathioprine to about one-third to one-quarter of the usual dose, with close blood-count monitoring (FDA). Febuxostat: not recommended |
 | ACE inhibitor/ARB + potassium-sparing diuretic/potassium supplements | Hyperkalemia | Monitor K⁺ and renal function |
 | ACE inhibitor/ARB + diuretic + NSAID | Acute kidney injury | Avoid triple combination |
 | Lithium + NSAIDs/ACE inhibitors/ARBs/thiazides | Lithium toxicity | Monitor levels; avoid if possible |
